@@ -164,7 +164,7 @@ export async function onRequestGet(context) {
         <div>${teamLogo(match.away)}<strong>${teamLink(match.away)}</strong></div>
       </div>
     </section>`;
-  const sections = [['resume', 'Résumé', matchSummary(match, status, published ?? editorials?.[id])]];
+  const sections = [['resume', 'Résumé', matchSummary(match, status, published ?? editorials?.[id], history, details?.[id])]];
   sections.push(...detailSections(details?.[id], match));
   if (history.home.length || history.away.length) {
     sections.push(['forme', 'Forme', `<section id="forme" class="mc-section">
