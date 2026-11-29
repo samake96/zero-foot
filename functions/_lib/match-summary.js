@@ -1,5 +1,5 @@
 import {teamKey} from './match-center.js';
-import {escape} from './public-football.js';
+import {dateLabel, escape} from './public-football.js';
 
 export function recentComparison(match, history) {
   const sides = [history.home, history.away];
@@ -39,7 +39,31 @@ function editorialArticle(editorial, upcoming) {
   </article>`;
 }
 
-export function matchSummary(match, status, editorial) {
+function previewContext(match, history) {
+  const latestResults = [[match.home.name, history.home], [match.away.name, history.away]]
+    .filter(([, rows]) => rows.length)
+    .map(([name, rows]) => {
+      const key = teamKey(name);
+      const [latest] = rows;
+      const index = latest.teams.indexOf(key);
+      const opponent = index === 0 ? latest.away : latest.home;
+      const [scored, conceded] = [latest.goals[index], latest.goals[1 - index]];
+      const action = scored > conceded ? 'a battu' : scored < conceded ? 's’est incliné face à' : 'a fait match nul face à';
+      const wins = rows.filter(row => {
+        const side = row.teams.indexOf(key);
+        return row.goals[side] > row.goals[1 - side];
+      }).length;
+      const run = rows.length >= 3
+        ? ` Son bilan sur les ${rows.length} derniers matchs recensés est de ${wins} victoire${wins > 1 ? 's' : ''}.`
+        : '';
+      return `<li><strong>${escape(name)}</strong> ${action} ${escape(opponent)} (${scored}–${conceded}) le ${escape(dateLabel(latest.date))}.${run}</li>`;
+    }).join('');
+  const [meeting] = history.meetings;
+  return (latestResults ? `<h3>Forme avant le coup d’envoi</h3><ul>${latestResults}</ul>` : '') +
+    (meeting ? `<p>Dernier face-à-face recensé le ${escape(dateLabel(meeting.date))} : ${escape(meeting.home)} ${meeting.goals.join('–')} ${escape(meeting.away)}.</p>` : '');
+}
+
+export function matchSummary(match, status, editorial, history, detail) {
   const home = match.home.name;
   const away = match.away.name;
   const goals = [match.home.goals, match.away.goals];
@@ -56,5 +80,15 @@ export function matchSummary(match, status, editorial) {
   const context = upcoming && !article
     ? `<p><strong>${escape(home)}</strong> reçoit <strong>${escape(away)}</strong>${match.league?.name ? ' en ' + escape(match.league.name) : ''}.</p>`
     : '';
-  return `<section id="resume" class="mc-section mc-summary"><h2>${title}</h2>${lead}${article}${context}</section>`;
+  const form = upcoming && !article ? previewContext(match, history) : '';
+  const goalscorers = final ? (detail?.events ?? []).filter(event =>
+    event.type === 'Goal' && event.detail !== 'Missed Penalty' && event.player?.name && Number.isInteger(event.time?.elapsed))
+    .map(event => {
+      const minute = event.time.elapsed + (event.time.extra ? '+' + event.time.extra : '') + '′';
+      const name = escape(event.player.name);
+      const qualifier = event.detail === 'Own Goal' ? ' (c.s.c.)' : event.detail === 'Penalty' ? ' (pen.)' : '';
+      return `<li>${escape(minute)} · ${name}${qualifier}${event.team?.name ? ' · ' + escape(event.team.name) : ''}</li>`;
+    }).join('') : '';
+  const scorers = goalscorers ? `<h3>Buts</h3><ul>${goalscorers}</ul>` : '';
+  return `<section id="resume" class="mc-section mc-summary"><h2>${title}</h2>${lead}${scorers}${article}${context}${form}</section>`;
 }
