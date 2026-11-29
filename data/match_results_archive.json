@@ -1,8 +1,470 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-11-29T01:19:35.317244+00:00",
-  "total": 3843,
+  "updated_at": "2026-11-29T04:03:43.765878+00:00",
+  "total": 3867,
   "matches": [
+    {
+      "id": 1649502,
+      "kickoff": "2026-11-29T01:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 253,
+        "name": "Major League Soccer",
+        "country": "USA"
+      },
+      "home": {
+        "name": "Los Angeles FC",
+        "logo": "https://media.api-sports.io/football/teams/1616.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "St. Louis City",
+        "logo": "https://media.api-sports.io/football/teams/20787.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1651112,
+      "kickoff": "2026-11-29T01:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 304,
+        "name": "Liga Panameña de Fútbol",
+        "country": "Panama"
+      },
+      "home": {
+        "name": "Plaza Amador",
+        "logo": "https://media.api-sports.io/football/teams/2883.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Tauro FC",
+        "logo": "https://media.api-sports.io/football/teams/2885.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1651501,
+      "kickoff": "2026-11-29T01:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 370,
+        "name": "Primera Division",
+        "country": "El-Salvador"
+      },
+      "home": {
+        "name": "FAS",
+        "logo": "https://media.api-sports.io/football/teams/4302.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Platense",
+        "logo": "https://media.api-sports.io/football/teams/19763.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1551732,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 162,
+        "name": "Primera División",
+        "country": "Costa-Rica"
+      },
+      "home": {
+        "name": "CS Cartagines",
+        "logo": "https://media.api-sports.io/football/teams/820.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Perez Zeledon",
+        "logo": "https://media.api-sports.io/football/teams/819.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1551734,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 162,
+        "name": "Primera División",
+        "country": "Costa-Rica"
+      },
+      "home": {
+        "name": "San Carlos",
+        "logo": "https://media.api-sports.io/football/teams/823.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "LD Alajuelense",
+        "logo": "https://media.api-sports.io/football/teams/822.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1551735,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 162,
+        "name": "Primera División",
+        "country": "Costa-Rica"
+      },
+      "home": {
+        "name": "Deportivo Saprissa",
+        "logo": "https://media.api-sports.io/football/teams/816.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Inter San Carlos",
+        "logo": "https://media.api-sports.io/football/teams/24391.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1551736,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 162,
+        "name": "Primera División",
+        "country": "Costa-Rica"
+      },
+      "home": {
+        "name": "Sporting San Jose",
+        "logo": "https://media.api-sports.io/football/teams/2047.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Puntarenas FC",
+        "logo": "https://media.api-sports.io/football/teams/2045.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1631833,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 722,
+        "name": "Liga Premier Serie A",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "La Tribu de Cd. Juarez",
+        "logo": "https://media.api-sports.io/football/teams/28306.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "Mineros de Fresnillo",
+        "logo": "https://media.api-sports.io/football/teams/15935.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1636057,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1242,
+        "name": "Primera Premier",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "Celaya",
+        "logo": "https://media.api-sports.io/football/teams/2308.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "Inter Playa del Carmen",
+        "logo": "https://media.api-sports.io/football/teams/12793.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1639063,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 955,
+        "name": "National League - National",
+        "country": "New-Zealand"
+      },
+      "home": {
+        "name": "Cashmere Technical",
+        "logo": "https://media.api-sports.io/football/teams/20651.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Auckland United",
+        "logo": "https://media.api-sports.io/football/teams/20649.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1639064,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 955,
+        "name": "National League - National",
+        "country": "New-Zealand"
+      },
+      "home": {
+        "name": "Napier City Rovers",
+        "logo": "https://media.api-sports.io/football/teams/20642.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Eastern Suburbs",
+        "logo": "https://media.api-sports.io/football/teams/13977.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1642322,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 234,
+        "name": "Liga Nacional",
+        "country": "Honduras"
+      },
+      "home": {
+        "name": "Atletico Independiente",
+        "logo": "https://media.api-sports.io/football/teams/28005.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Platense FC",
+        "logo": "https://media.api-sports.io/football/teams/1057.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1642323,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 234,
+        "name": "Liga Nacional",
+        "country": "Honduras"
+      },
+      "home": {
+        "name": "Atlético Choloma",
+        "logo": "https://media.api-sports.io/football/teams/11685.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Real Espana",
+        "logo": "https://media.api-sports.io/football/teams/1058.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1642324,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 234,
+        "name": "Liga Nacional",
+        "country": "Honduras"
+      },
+      "home": {
+        "name": "CD Marathon",
+        "logo": "https://media.api-sports.io/football/teams/1050.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Génesis",
+        "logo": "https://media.api-sports.io/football/teams/21858.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1642325,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 234,
+        "name": "Liga Nacional",
+        "country": "Honduras"
+      },
+      "home": {
+        "name": "Olancho",
+        "logo": "https://media.api-sports.io/football/teams/19456.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "CD Motagua",
+        "logo": "https://media.api-sports.io/football/teams/1055.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1642326,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 234,
+        "name": "Liga Nacional",
+        "country": "Honduras"
+      },
+      "home": {
+        "name": "CD Olimpia",
+        "logo": "https://media.api-sports.io/football/teams/1051.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Estrella Roja",
+        "logo": "https://media.api-sports.io/football/teams/28541.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1642327,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 234,
+        "name": "Liga Nacional",
+        "country": "Honduras"
+      },
+      "home": {
+        "name": "Lobos Upnfm",
+        "logo": "https://media.api-sports.io/football/teams/1059.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Juticalpa",
+        "logo": "https://media.api-sports.io/football/teams/1053.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1651506,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 262,
+        "name": "Liga MX",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "Atlas",
+        "logo": "https://media.api-sports.io/football/teams/2283.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Toluca",
+        "logo": "https://media.api-sports.io/football/teams/2281.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1651630,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 128,
+        "name": "Liga Profesional Argentina",
+        "country": "Argentina"
+      },
+      "home": {
+        "name": "Instituto Cordoba",
+        "logo": "https://media.api-sports.io/football/teams/478.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "River Plate",
+        "logo": "https://media.api-sports.io/football/teams/435.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1652982,
+      "kickoff": "2026-11-29T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 396,
+        "name": "Primera Division",
+        "country": "Nicaragua"
+      },
+      "home": {
+        "name": "Real Estelí",
+        "logo": "https://media.api-sports.io/football/teams/4645.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "H&H Export",
+        "logo": "https://media.api-sports.io/football/teams/17135.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1647135,
+      "kickoff": "2026-11-29T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 421,
+        "name": "Division di Honor",
+        "country": "Aruba"
+      },
+      "home": {
+        "name": "Britannia",
+        "logo": "https://media.api-sports.io/football/teams/8234.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Estrella",
+        "logo": "https://media.api-sports.io/football/teams/8238.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1651153,
+      "kickoff": "2026-11-29T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 239,
+        "name": "Primera A",
+        "country": "Colombia"
+      },
+      "home": {
+        "name": "Santa Fe",
+        "logo": "https://media.api-sports.io/football/teams/1139.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Atletico Nacional",
+        "logo": "https://media.api-sports.io/football/teams/1137.png",
+        "goals": 1
+      }
+    },
     {
       "id": 1631832,
       "kickoff": "2026-11-29T00:00:00+00:00",
@@ -22,6 +484,48 @@
         "name": "Calor de San Pedro",
         "logo": "https://media.api-sports.io/football/teams/17804.png",
         "goals": 7
+      }
+    },
+    {
+      "id": 1492471,
+      "kickoff": "2026-11-29T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Botafogo",
+        "logo": "https://media.api-sports.io/football/teams/120.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Bahia",
+        "logo": "https://media.api-sports.io/football/teams/118.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1636055,
+      "kickoff": "2026-11-29T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1242,
+        "name": "Primera Premier",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "Jaguares de Chiapas",
+        "logo": "https://media.api-sports.io/football/teams/2293.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Tapachula",
+        "logo": "https://media.api-sports.io/football/teams/24954.png",
+        "goals": 2
       }
     },
     {
