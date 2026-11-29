@@ -93,3 +93,21 @@ body { line-height: 1.5; }
   border: 0; background: transparent; color: var(--green); font: inherit; font-size: .75rem;
 }
 #matchList .match { border-bottom: 0; }
+
+#matches .match-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+}
+#matches .match-filters label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  color: var(--text);
+  font-size: .875rem;
+}
+#matches .match-filters select { width: 100%; }
+@media (max-width: 600px) {
+  #matches .match-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #matches .match-filters > #continent { grid-column: 1 / -1; grid-row: 2; }
+}
