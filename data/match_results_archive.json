@@ -1,8 +1,659 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-11-29T04:03:43.765878+00:00",
-  "total": 3867,
+  "updated_at": "2026-11-29T07:21:10.334798+00:00",
+  "total": 3898,
   "matches": [
+    {
+      "id": 1510507,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 293,
+        "name": "K League 2",
+        "country": "South-Korea"
+      },
+      "home": {
+        "name": "Asan Mugunghwa",
+        "logo": "https://media.api-sports.io/football/teams/2753.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Busan I Park",
+        "logo": "https://media.api-sports.io/football/teams/2752.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1510508,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 293,
+        "name": "K League 2",
+        "country": "South-Korea"
+      },
+      "home": {
+        "name": "Cheonan City",
+        "logo": "https://media.api-sports.io/football/teams/7060.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Daegu FC",
+        "logo": "https://media.api-sports.io/football/teams/2747.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1510510,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 293,
+        "name": "K League 2",
+        "country": "South-Korea"
+      },
+      "home": {
+        "name": "Gimpo Citizen",
+        "logo": "https://media.api-sports.io/football/teams/7078.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Hwaseong",
+        "logo": "https://media.api-sports.io/football/teams/7087.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1510511,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 293,
+        "name": "K League 2",
+        "country": "South-Korea"
+      },
+      "home": {
+        "name": "Gyeongnam FC",
+        "logo": "https://media.api-sports.io/football/teams/2751.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Seoul E-Land FC",
+        "logo": "https://media.api-sports.io/football/teams/2749.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1510512,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 293,
+        "name": "K League 2",
+        "country": "South-Korea"
+      },
+      "home": {
+        "name": "Jeonnam Dragons",
+        "logo": "https://media.api-sports.io/football/teams/2760.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Suwon Bluewings",
+        "logo": "https://media.api-sports.io/football/teams/2765.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1510513,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 293,
+        "name": "K League 2",
+        "country": "South-Korea"
+      },
+      "home": {
+        "name": "Suwon City FC",
+        "logo": "https://media.api-sports.io/football/teams/2756.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Cheongju",
+        "logo": "https://media.api-sports.io/football/teams/7061.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1555831,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Fukushima United",
+        "logo": "https://media.api-sports.io/football/teams/4318.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Gainare Tottori",
+        "logo": "https://media.api-sports.io/football/teams/4319.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1555832,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Kagoshima United",
+        "logo": "https://media.api-sports.io/football/teams/2236.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Kamatamare Sanuki",
+        "logo": "https://media.api-sports.io/football/teams/317.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1555833,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Kanazawa",
+        "logo": "https://media.api-sports.io/football/teams/300.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "FC Gifu",
+        "logo": "https://media.api-sports.io/football/teams/297.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1555836,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Thespakusatsu Gunma",
+        "logo": "https://media.api-sports.io/football/teams/756.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Matsumoto Yamaga",
+        "logo": "https://media.api-sports.io/football/teams/304.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1555837,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Parceiro Nagano",
+        "logo": "https://media.api-sports.io/football/teams/4323.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Kitakyushu",
+        "logo": "https://media.api-sports.io/football/teams/805.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1555838,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Biwako Shiga",
+        "logo": "https://media.api-sports.io/football/teams/7117.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Ehime FC",
+        "logo": "https://media.api-sports.io/football/teams/318.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1555840,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Tochigi SC",
+        "logo": "https://media.api-sports.io/football/teams/315.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Sagamihara",
+        "logo": "https://media.api-sports.io/football/teams/4324.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1556166,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 98,
+        "name": "J1 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Mito Hollyhock",
+        "logo": "https://media.api-sports.io/football/teams/305.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "V-varen Nagasaki",
+        "logo": "https://media.api-sports.io/football/teams/285.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1556170,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 98,
+        "name": "J1 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Yokohama F. Marinos",
+        "logo": "https://media.api-sports.io/football/teams/296.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "FC Tokyo",
+        "logo": "https://media.api-sports.io/football/teams/292.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1606788,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Vegalta Sendai",
+        "logo": "https://media.api-sports.io/football/teams/286.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Montedio Yamagata",
+        "logo": "https://media.api-sports.io/football/teams/312.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1606789,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Shonan Bellmare",
+        "logo": "https://media.api-sports.io/football/teams/284.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Kataller Toyama",
+        "logo": "https://media.api-sports.io/football/teams/4322.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1606790,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Jubilo Iwata",
+        "logo": "https://media.api-sports.io/football/teams/280.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Tochigi City",
+        "logo": "https://media.api-sports.io/football/teams/7145.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1606791,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Tegevajaro Miyazaki",
+        "logo": "https://media.api-sports.io/football/teams/10409.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Sagan Tosu",
+        "logo": "https://media.api-sports.io/football/teams/295.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1606792,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Oita Trinita",
+        "logo": "https://media.api-sports.io/football/teams/298.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Tokushima Vortis",
+        "logo": "https://media.api-sports.io/football/teams/299.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1606793,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Albirex Niigata",
+        "logo": "https://media.api-sports.io/football/teams/311.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "Ventforet Kofu",
+        "logo": "https://media.api-sports.io/football/teams/308.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1606794,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Blaublitz Akita",
+        "logo": "https://media.api-sports.io/football/teams/4315.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Yokohama FC",
+        "logo": "https://media.api-sports.io/football/teams/307.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1647385,
+      "kickoff": "2026-11-29T05:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 292,
+        "name": "K League 1",
+        "country": "South-Korea"
+      },
+      "home": {
+        "name": "Ulsan Hyundai FC",
+        "logo": "https://media.api-sports.io/football/teams/2767.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Jeonbuk Motors",
+        "logo": "https://media.api-sports.io/football/teams/2762.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1641091,
+      "kickoff": "2026-11-29T04:55:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "Japan W",
+        "logo": "https://media.api-sports.io/football/teams/1720.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Brazil W",
+        "logo": "https://media.api-sports.io/football/teams/1726.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1555835,
+      "kickoff": "2026-11-29T04:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Roasso Kumamoto",
+        "logo": "https://media.api-sports.io/football/teams/314.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Osaka",
+        "logo": "https://media.api-sports.io/football/teams/7138.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1606787,
+      "kickoff": "2026-11-29T04:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Vanraure Hachinohe",
+        "logo": "https://media.api-sports.io/football/teams/4326.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Fujieda MYFC",
+        "logo": "https://media.api-sports.io/football/teams/4317.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1649504,
+      "kickoff": "2026-11-29T03:30:00+00:00",
+      "status": "PEN",
+      "elapsed": 120,
+      "league": {
+        "id": 253,
+        "name": "Major League Soccer",
+        "country": "USA"
+      },
+      "home": {
+        "name": "Portland Timbers",
+        "logo": "https://media.api-sports.io/football/teams/1617.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "FC Dallas",
+        "logo": "https://media.api-sports.io/football/teams/1597.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1651507,
+      "kickoff": "2026-11-29T03:10:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 262,
+        "name": "Liga MX",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "Club America",
+        "logo": "https://media.api-sports.io/football/teams/2287.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Monterrey",
+        "logo": "https://media.api-sports.io/football/teams/2282.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1639065,
+      "kickoff": "2026-11-29T03:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 955,
+        "name": "National League - National",
+        "country": "New-Zealand"
+      },
+      "home": {
+        "name": "Birkenhead United",
+        "logo": "https://media.api-sports.io/football/teams/20650.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Miramar",
+        "logo": "https://media.api-sports.io/football/teams/20672.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1647629,
+      "kickoff": "2026-11-29T03:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "New Zealand W",
+        "logo": "https://media.api-sports.io/football/teams/1716.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Philippines W",
+        "logo": "https://media.api-sports.io/football/teams/17892.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1650223,
+      "kickoff": "2026-11-29T03:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 263,
+        "name": "Liga de Expansión MX",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "CA La Paz",
+        "logo": "https://media.api-sports.io/football/teams/19024.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Monarcas",
+        "logo": "https://media.api-sports.io/football/teams/2284.png",
+        "goals": 1
+      }
+    },
     {
       "id": 1649502,
       "kickoff": "2026-11-29T01:30:00+00:00",
@@ -478,12 +1129,12 @@
       "home": {
         "name": "Dragones de Oaxaca",
         "logo": "https://media.api-sports.io/football/teams/26393.png",
-        "goals": 0
+        "goals": 2
       },
       "away": {
         "name": "Calor de San Pedro",
         "logo": "https://media.api-sports.io/football/teams/17804.png",
-        "goals": 7
+        "goals": 0
       }
     },
     {
