@@ -1,125 +1,7 @@
 {
-  "total_unmatched": 20,
+  "total_unmatched": 21,
   "potentially_resolved": 0,
   "diagnosis": [
-    {
-      "match_id": 1550215,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Udinese",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Fiorentina",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1570472,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Valencia",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Valencia CF"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Osasuna",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1550213,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Sassuolo",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Napoli",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "SSC Napoli"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1570465,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Deportivo La Coruna",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Barcelona",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1552836,
-      "competition": "FL1",
-      "home": {
-        "fixture_name": "Toulouse",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Toulouse FC"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Rennes",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1550207,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "AS Roma",
-        "exact_normalized_matches": [
-          "AS Roma"
-        ],
-        "model_identity_matches": [
-          "AS Roma"
-        ],
-        "found_exact": true,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Monza",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
     {
       "match_id": 1550212,
       "competition": "SA",
@@ -398,6 +280,150 @@
         ],
         "found_exact": false,
         "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1550221,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Genoa",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Torino",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Torino FC"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1570478,
+      "competition": "PD",
+      "home": {
+        "fixture_name": "Osasuna",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Elche",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Elche CF"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1550223,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Lazio",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "SS Lazio"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Atalanta",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1552845,
+      "competition": "FL1",
+      "home": {
+        "fixture_name": "Estac Troyes",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Lyon",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Olympique Lyonnais"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1552842,
+      "competition": "FL1",
+      "home": {
+        "fixture_name": "Rennes",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Stade Brestois 29",
+        "exact_normalized_matches": [
+          "Stade Brestois 29"
+        ],
+        "model_identity_matches": [
+          "Stade Brestois 29"
+        ],
+        "found_exact": true,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1575247,
+      "competition": "BL1",
+      "home": {
+        "fixture_name": "SV Elversberg",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "VfB Stuttgart",
+        "exact_normalized_matches": [
+          "VfB Stuttgart"
+        ],
+        "model_identity_matches": [
+          "VfB Stuttgart"
+        ],
+        "found_exact": true,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1550222,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Juventus",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Juventus FC"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Udinese",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
       }
     }
   ],
