@@ -1,8 +1,281 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-11-30T10:31:45.663690+00:00",
-  "total": 4594,
+  "updated_at": "2026-11-30T13:29:50.193865+00:00",
+  "total": 4609,
   "matches": [
+    {
+      "id": 1651436,
+      "kickoff": "2026-11-30T11:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1254,
+        "name": "Premier League 2",
+        "country": "Singapore"
+      },
+      "home": {
+        "name": "FC Jurong II",
+        "logo": "https://media.api-sports.io/football/teams/28724.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Lion City II",
+        "logo": "https://media.api-sports.io/football/teams/28727.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1651437,
+      "kickoff": "2026-11-30T11:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1254,
+        "name": "Premier League 2",
+        "country": "Singapore"
+      },
+      "home": {
+        "name": "Young Lions II",
+        "logo": "https://media.api-sports.io/football/teams/28730.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Tampines II",
+        "logo": "https://media.api-sports.io/football/teams/28728.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1565541,
+      "kickoff": "2026-11-30T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 333,
+        "name": "Premier League",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Kudrivka",
+        "logo": "https://media.api-sports.io/football/teams/21953.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "FC Kharkiv",
+        "logo": "https://media.api-sports.io/football/teams/3628.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1581572,
+      "kickoff": "2026-11-30T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 342,
+        "name": "Premier League",
+        "country": "Armenia"
+      },
+      "home": {
+        "name": "Sardarapat",
+        "logo": "https://media.api-sports.io/football/teams/26198.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Ararat-Armenia",
+        "logo": "https://media.api-sports.io/football/teams/3683.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1650666,
+      "kickoff": "2026-11-30T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1252,
+        "name": "Premier League U22",
+        "country": "Hong-Kong"
+      },
+      "home": {
+        "name": "Eastern District U22",
+        "logo": "https://media.api-sports.io/football/teams/28698.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Hong Kong FC U22",
+        "logo": "https://media.api-sports.io/football/teams/28699.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1652056,
+      "kickoff": "2026-11-30T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 277,
+        "name": "Super League",
+        "country": "Kenya"
+      },
+      "home": {
+        "name": "Spitfire FC",
+        "logo": "https://media.api-sports.io/football/teams/28563.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Kabati Youth FC",
+        "logo": "https://media.api-sports.io/football/teams/26663.png",
+        "goals": 5
+      }
+    },
+    {
+      "id": 1629147,
+      "kickoff": "2026-11-30T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 276,
+        "name": "FKF Premier League",
+        "country": "Kenya"
+      },
+      "home": {
+        "name": "Kenya Police",
+        "logo": "https://media.api-sports.io/football/teams/2485.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Murang'a SEAL",
+        "logo": "https://media.api-sports.io/football/teams/19486.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1646639,
+      "kickoff": "2026-11-30T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 324,
+        "name": "I-League",
+        "country": "India"
+      },
+      "home": {
+        "name": "Sreenidi Deccan",
+        "logo": "https://media.api-sports.io/football/teams/18305.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Gokulam",
+        "logo": "https://media.api-sports.io/football/teams/3464.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1581985,
+      "kickoff": "2026-11-30T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 334,
+        "name": "Persha Liga",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Ahrobiznes Volochysk",
+        "logo": "https://media.api-sports.io/football/teams/3620.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Kolos Kovalivka II",
+        "logo": "https://media.api-sports.io/football/teams/24585.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1581986,
+      "kickoff": "2026-11-30T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 334,
+        "name": "Persha Liga",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Chernihiv",
+        "logo": "https://media.api-sports.io/football/teams/14433.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Probiy Horodenka",
+        "logo": "https://media.api-sports.io/football/teams/24568.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1507266,
+      "kickoff": "2026-11-30T09:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 326,
+        "name": "Erovnuli Liga 2",
+        "country": "Georgia"
+      },
+      "home": {
+        "name": "Odishi 1919",
+        "logo": "https://media.api-sports.io/football/teams/13856.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Aragvi Dusheti",
+        "logo": "https://media.api-sports.io/football/teams/10015.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1634870,
+      "kickoff": "2026-11-30T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 588,
+        "name": "National League",
+        "country": "Myanmar"
+      },
+      "home": {
+        "name": "Thitsar Arman",
+        "logo": "https://media.api-sports.io/football/teams/24091.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Yadanarbon",
+        "logo": "https://media.api-sports.io/football/teams/8017.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1651394,
+      "kickoff": "2026-11-30T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "Cyprus W",
+        "logo": "https://media.api-sports.io/football/teams/16063.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Luxembourg W",
+        "logo": "https://media.api-sports.io/football/teams/1758.png",
+        "goals": 2
+      }
+    },
     {
       "id": 1650717,
       "kickoff": "2026-11-30T08:30:00+00:00",
@@ -106,6 +379,48 @@
         "name": "Persiba Bantul",
         "logo": "https://media.api-sports.io/football/teams/15809.png",
         "goals": 3
+      }
+    },
+    {
+      "id": 1637729,
+      "kickoff": "2026-11-30T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 275,
+        "name": "Liga 2",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persiku Kudus",
+        "logo": "https://media.api-sports.io/football/teams/24997.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "PSMS Medan",
+        "logo": "https://media.api-sports.io/football/teams/2447.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1650722,
+      "kickoff": "2026-11-30T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1253,
+        "name": "Liga Nusantara",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Pesinga Ngawi",
+        "logo": "https://media.api-sports.io/football/teams/28720.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Persibo",
+        "logo": "https://media.api-sports.io/football/teams/15814.png",
+        "goals": 1
       }
     },
     {
