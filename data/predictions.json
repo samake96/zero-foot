@@ -1,94 +1,94 @@
 {
   "source": "ZEROFOOT",
-  "updated_at": "2026-11-29T20:27:18.568544+00:00",
-  "matches_updated_at": "2026-11-29T19:00:06.381465+00:00",
-  "standings_updated_at": "2026-11-29T19:14:11.427321+00:00",
+  "updated_at": "2026-11-30T09:09:01.947013+00:00",
+  "matches_updated_at": "2026-11-30T07:44:31.484366+00:00",
+  "standings_updated_at": "2026-11-30T07:55:54.220055+00:00",
   "method": "Descriptive standings comparison; no prediction model validated",
   "previews": [
     {
-      "match_id": 1550209,
-      "kickoff": "2026-11-29T19:45:00+00:00",
+      "match_id": 1550212,
+      "kickoff": "2026-11-30T17:30:00+00:00",
       "league_id": 135,
       "league": "Serie A",
       "country": "Italy",
       "home": {
-        "name": "Como",
-        "logo": "https://media.api-sports.io/football/teams/895.png",
+        "name": "Lecce",
+        "logo": "https://media.api-sports.io/football/teams/867.png",
         "stats": null
       },
       "away": {
-        "name": "Juventus",
-        "logo": "https://media.api-sports.io/football/teams/496.png",
-        "stats": {
-          "rank": 7,
-          "played": 12,
-          "points": 21,
-          "win": 6,
-          "draw": 3,
-          "lose": 3,
-          "goals_for": 19,
-          "goals_against": 12,
-          "goal_diff": 7
-        }
+        "name": "Atalanta",
+        "logo": "https://media.api-sports.io/football/teams/499.png",
+        "stats": null
       },
       "analysis_status": "insufficient_data",
       "probabilities": null,
       "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
     },
     {
-      "match_id": 1552833,
-      "kickoff": "2026-11-29T19:45:00+00:00",
-      "league_id": 61,
-      "league": "Ligue 1",
-      "country": "France",
+      "match_id": 1550208,
+      "kickoff": "2026-11-30T19:45:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "country": "Italy",
       "home": {
-        "name": "Lyon",
-        "logo": "https://media.api-sports.io/football/teams/80.png",
-        "stats": null
-      },
-      "away": {
-        "name": "Monaco",
-        "logo": "https://media.api-sports.io/football/teams/91.png",
+        "name": "Cagliari",
+        "logo": "https://media.api-sports.io/football/teams/490.png",
         "stats": {
-          "rank": 10,
-          "played": 11,
-          "points": 17,
-          "win": 4,
-          "draw": 5,
-          "lose": 2,
-          "goals_for": 14,
-          "goals_against": 12,
-          "goal_diff": 2
+          "rank": 11,
+          "played": 12,
+          "points": 16,
+          "win": 5,
+          "draw": 1,
+          "lose": 6,
+          "goals_for": 10,
+          "goals_against": 17,
+          "goal_diff": -7
         }
       },
-      "analysis_status": "insufficient_data",
+      "away": {
+        "name": "AC Milan",
+        "logo": "https://media.api-sports.io/football/teams/489.png",
+        "stats": {
+          "rank": 5,
+          "played": 12,
+          "points": 27,
+          "win": 8,
+          "draw": 3,
+          "lose": 1,
+          "goals_for": 28,
+          "goals_against": 14,
+          "goal_diff": 14
+        }
+      },
+      "analysis_status": "standings_comparison",
       "probabilities": null,
       "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
     },
     {
-      "match_id": 1570471,
-      "kickoff": "2026-11-29T20:00:00+00:00",
+      "match_id": 1570467,
+      "kickoff": "2026-11-30T20:00:00+00:00",
       "league_id": 140,
       "league": "La Liga",
       "country": "Spain",
       "home": {
-        "name": "Real Sociedad",
-        "logo": "https://media.api-sports.io/football/teams/548.png",
+        "name": "Espanyol",
+        "logo": "https://media.api-sports.io/football/teams/540.png",
         "stats": null
       },
       "away": {
-        "name": "Sevilla",
-        "logo": "https://media.api-sports.io/football/teams/536.png",
+        "name": "Getafe",
+        "logo": "https://media.api-sports.io/football/teams/546.png",
         "stats": {
-          "rank": 9,
+          "rank": 18,
           "played": 13,
-          "points": 19,
-          "win": 5,
-          "draw": 4,
-          "lose": 4,
-          "goals_for": 18,
-          "goals_against": 20,
-          "goal_diff": -2
+          "points": 12,
+          "win": 3,
+          "draw": 3,
+          "lose": 7,
+          "goals_for": 8,
+          "goals_against": 21,
+          "goal_diff": -13
         }
       },
       "analysis_status": "insufficient_data",
