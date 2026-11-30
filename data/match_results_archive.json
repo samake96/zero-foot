@@ -1,8 +1,743 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-11-30T16:14:29.989028+00:00",
-  "total": 4666,
+  "updated_at": "2026-11-30T19:15:32.602032+00:00",
+  "total": 4703,
   "matches": [
+    {
+      "id": 1651397,
+      "kickoff": "2026-11-30T17:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "Germany U23 W",
+        "logo": "https://media.api-sports.io/football/teams/27116.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "USA U23 W",
+        "logo": "https://media.api-sports.io/football/teams/27208.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1555212,
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 382,
+        "name": "Liga Leumit",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Afula",
+        "logo": "https://media.api-sports.io/football/teams/4483.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Bnei Yehuda",
+        "logo": "https://media.api-sports.io/football/teams/4508.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1555214,
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 382,
+        "name": "Liga Leumit",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Rishon LeZion",
+        "logo": "https://media.api-sports.io/football/teams/4491.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "Ironi Modi'in",
+        "logo": "https://media.api-sports.io/football/teams/6179.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1555215,
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 382,
+        "name": "Liga Leumit",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Ra'anana",
+        "logo": "https://media.api-sports.io/football/teams/4509.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Ashdod",
+        "logo": "https://media.api-sports.io/football/teams/4507.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1603617,
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 318,
+        "name": "1. Division",
+        "country": "Cyprus"
+      },
+      "home": {
+        "name": "Nea Salamis",
+        "logo": "https://media.api-sports.io/football/teams/3401.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Omonia Nicosia",
+        "logo": "https://media.api-sports.io/football/teams/3402.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1650866,
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "Algeria W",
+        "logo": "https://media.api-sports.io/football/teams/18257.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Nigeria W",
+        "logo": "https://media.api-sports.io/football/teams/1730.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1652996,
+      "kickoff": "2026-11-30T17:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "Mauritania W",
+        "logo": "https://media.api-sports.io/football/teams/26918.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Gambia W",
+        "logo": "https://media.api-sports.io/football/teams/19419.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1622670,
+      "kickoff": "2026-11-30T16:35:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 330,
+        "name": "Premier League",
+        "country": "Kuwait"
+      },
+      "home": {
+        "name": "Kazma",
+        "logo": "https://media.api-sports.io/football/teams/3540.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Al Fahaheel",
+        "logo": "https://media.api-sports.io/football/teams/3533.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1561453,
+      "kickoff": "2026-11-30T16:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 235,
+        "name": "Premier League",
+        "country": "Russia"
+      },
+      "home": {
+        "name": "Fakel",
+        "logo": "https://media.api-sports.io/football/teams/1993.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Spartak Moscow",
+        "logo": "https://media.api-sports.io/football/teams/558.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1606567,
+      "kickoff": "2026-11-30T16:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 306,
+        "name": "Second Division",
+        "country": "Qatar"
+      },
+      "home": {
+        "name": "Al-Gharafa B",
+        "logo": "https://media.api-sports.io/football/teams/2911.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Al Waab",
+        "logo": "https://media.api-sports.io/football/teams/7577.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1558286,
+      "kickoff": "2026-11-30T16:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 107,
+        "name": "I Liga",
+        "country": "Poland"
+      },
+      "home": {
+        "name": "Miedz Legnica",
+        "logo": "https://media.api-sports.io/football/teams/335.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Polonia Bytom",
+        "logo": "https://media.api-sports.io/football/teams/12835.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1565544,
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 333,
+        "name": "Premier League",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Shakhtar Donetsk",
+        "logo": "https://media.api-sports.io/football/teams/550.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Bukovyna",
+        "logo": "https://media.api-sports.io/football/teams/6486.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1584481,
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 203,
+        "name": "Süper Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Göztepe",
+        "logo": "https://media.api-sports.io/football/teams/994.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "logo": "https://media.api-sports.io/football/teams/998.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653484,
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "BEA Mountain",
+        "logo": "https://media.api-sports.io/football/teams/16143.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Wologizi",
+        "logo": "https://media.api-sports.io/football/teams/26907.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653485,
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "District 17",
+        "logo": "https://media.api-sports.io/football/teams/28536.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Shaita",
+        "logo": "https://media.api-sports.io/football/teams/25193.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1653486,
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "LISCR",
+        "logo": "https://media.api-sports.io/football/teams/8062.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Golden Dream",
+        "logo": "https://media.api-sports.io/football/teams/28535.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653487,
+      "kickoff": "2026-11-30T16:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "Watanga",
+        "logo": "https://media.api-sports.io/football/teams/16151.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "NPA Anchors",
+        "logo": "https://media.api-sports.io/football/teams/16146.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1577603,
+      "kickoff": "2026-11-30T15:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 236,
+        "name": "First League",
+        "country": "Russia"
+      },
+      "home": {
+        "name": "Arsenal Tula",
+        "logo": "https://media.api-sports.io/football/teams/1077.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "FC Sochi",
+        "logo": "https://media.api-sports.io/football/teams/2012.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1598754,
+      "kickoff": "2026-11-30T15:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 701,
+        "name": "Liga Revelação U23",
+        "country": "Portugal"
+      },
+      "home": {
+        "name": "Benfica U23",
+        "logo": "https://media.api-sports.io/football/teams/15460.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Famalicão U23",
+        "logo": "https://media.api-sports.io/football/teams/15464.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1653247,
+      "kickoff": "2026-11-30T15:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 587,
+        "name": "World Cup - U17",
+        "country": "World"
+      },
+      "home": {
+        "name": "Chile U17",
+        "logo": "https://media.api-sports.io/football/teams/12505.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Morocco U17",
+        "logo": "https://media.api-sports.io/football/teams/21302.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1653248,
+      "kickoff": "2026-11-30T15:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 587,
+        "name": "World Cup - U17",
+        "country": "World"
+      },
+      "home": {
+        "name": "Spain U17",
+        "logo": "https://media.api-sports.io/football/teams/12520.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Uzbekistan U17",
+        "logo": "https://media.api-sports.io/football/teams/21446.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1604077,
+      "kickoff": "2026-11-30T15:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 308,
+        "name": "Division 1",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al Wehda Club",
+        "logo": "https://media.api-sports.io/football/teams/2937.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Al Najma",
+        "logo": "https://media.api-sports.io/football/teams/2992.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1507264,
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 326,
+        "name": "Erovnuli Liga 2",
+        "country": "Georgia"
+      },
+      "home": {
+        "name": "Sioni",
+        "logo": "https://media.api-sports.io/football/teams/3503.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Merani Martvili",
+        "logo": "https://media.api-sports.io/football/teams/10016.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1509226,
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 327,
+        "name": "Erovnuli Liga",
+        "country": "Georgia"
+      },
+      "home": {
+        "name": "Rustavi",
+        "logo": "https://media.api-sports.io/football/teams/3501.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Spaeri",
+        "logo": "https://media.api-sports.io/football/teams/14864.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1509227,
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 327,
+        "name": "Erovnuli Liga",
+        "country": "Georgia"
+      },
+      "home": {
+        "name": "Torpedo Kutaisi",
+        "logo": "https://media.api-sports.io/football/teams/685.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Gagra",
+        "logo": "https://media.api-sports.io/football/teams/3505.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1577609,
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 236,
+        "name": "First League",
+        "country": "Russia"
+      },
+      "home": {
+        "name": "Tekstilshchik",
+        "logo": "https://media.api-sports.io/football/teams/3984.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Enisey",
+        "logo": "https://media.api-sports.io/football/teams/1089.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1581569,
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 342,
+        "name": "Premier League",
+        "country": "Armenia"
+      },
+      "home": {
+        "name": "Gandzasar",
+        "logo": "https://media.api-sports.io/football/teams/688.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Alashkert",
+        "logo": "https://media.api-sports.io/football/teams/582.png",
+        "goals": 6
+      }
+    },
+    {
+      "id": 1602564,
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 284,
+        "name": "Liga II",
+        "country": "Romania"
+      },
+      "home": {
+        "name": "Chindia Targoviste",
+        "logo": "https://media.api-sports.io/football/teams/2586.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "CSM Ramnicu Valcea",
+        "logo": "https://media.api-sports.io/football/teams/2616.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1641363,
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 363,
+        "name": "Premier League",
+        "country": "Ethiopia"
+      },
+      "home": {
+        "name": "Sheger Ketema",
+        "logo": "https://media.api-sports.io/football/teams/26880.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Gamo Chencha",
+        "logo": "https://media.api-sports.io/football/teams/28447.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653246,
+      "kickoff": "2026-11-30T15:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 587,
+        "name": "World Cup - U17",
+        "country": "World"
+      },
+      "home": {
+        "name": "Mexico U17",
+        "logo": "https://media.api-sports.io/football/teams/25551.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Argentina U17",
+        "logo": "https://media.api-sports.io/football/teams/12500.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1645888,
+      "kickoff": "2026-11-30T14:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon"
+      },
+      "home": {
+        "name": "Aigle Royal",
+        "logo": "https://media.api-sports.io/football/teams/5556.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "APEJES Academy",
+        "logo": "https://media.api-sports.io/football/teams/5398.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1645892,
+      "kickoff": "2026-11-30T14:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon"
+      },
+      "home": {
+        "name": "Stade Renard",
+        "logo": "https://media.api-sports.io/football/teams/5410.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Dynamo de Douala",
+        "logo": "https://media.api-sports.io/football/teams/16524.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1645893,
+      "kickoff": "2026-11-30T14:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon"
+      },
+      "home": {
+        "name": "Union Abong-Mbang",
+        "logo": "https://media.api-sports.io/football/teams/25430.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Victoria United",
+        "logo": "https://media.api-sports.io/football/teams/20800.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1653245,
+      "kickoff": "2026-11-30T14:30:00+00:00",
+      "status": "PEN",
+      "elapsed": 120,
+      "league": {
+        "id": 587,
+        "name": "World Cup - U17",
+        "country": "World"
+      },
+      "home": {
+        "name": "Republic of Ireland U17",
+        "logo": "https://media.api-sports.io/football/teams/17972.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Côte d'Ivoire U17",
+        "logo": "https://media.api-sports.io/football/teams/25818.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1634796,
+      "kickoff": "2026-11-30T14:20:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 330,
+        "name": "Premier League",
+        "country": "Kuwait"
+      },
+      "home": {
+        "name": "Al Sulaibikhat",
+        "logo": "https://media.api-sports.io/football/teams/3543.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Al Qadsia",
+        "logo": "https://media.api-sports.io/football/teams/3537.png",
+        "goals": 4
+      }
+    },
     {
       "id": 1606570,
       "kickoff": "2026-11-30T14:15:00+00:00",
@@ -694,6 +1429,48 @@
         "name": "Paynesville",
         "logo": "https://media.api-sports.io/football/teams/22358.png",
         "goals": 1
+      }
+    },
+    {
+      "id": 1644932,
+      "kickoff": "2026-11-30T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 424,
+        "name": "Ligue 1",
+        "country": "Congo-DR"
+      },
+      "home": {
+        "name": "AS New Soger",
+        "logo": "https://media.api-sports.io/football/teams/26887.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Sanga Balende",
+        "logo": "https://media.api-sports.io/football/teams/8112.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653483,
+      "kickoff": "2026-11-30T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "Gardnersville",
+        "logo": "https://media.api-sports.io/football/teams/26910.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Freeport",
+        "logo": "https://media.api-sports.io/football/teams/16144.png",
+        "goals": 4
       }
     },
     {
