@@ -1,8 +1,29 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-01T05:11:27.654376+00:00",
+  "updated_at": "2026-12-01T08:32:50.446269+00:00",
   "date_utc": "2026-12-01",
   "matches": [
+    {
+      "id": 1653630,
+      "kickoff": "2026-12-01T00:00:00+00:00",
+      "status": "PEN",
+      "elapsed": 120,
+      "league": {
+        "id": 1205,
+        "name": "Kings Cup",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Dendele",
+        "logo": "https://media.api-sports.io/football/teams/26897.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Funkbol",
+        "logo": "https://media.api-sports.io/football/teams/26900.png",
+        "goals": 2
+      }
+    },
     {
       "id": 1647137,
       "kickoff": "2026-12-01T00:30:00+00:00",
@@ -48,8 +69,8 @@
     {
       "id": 1650867,
       "kickoff": "2026-12-01T07:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 74,
       "league": {
         "id": 666,
         "name": "Friendlies Women",
@@ -58,19 +79,19 @@
       "home": {
         "name": "Thailand W",
         "logo": "https://media.api-sports.io/football/teams/1735.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Malawi W",
         "logo": "https://media.api-sports.io/football/teams/22550.png",
-        "goals": null
+        "goals": 4
       }
     },
     {
       "id": 1635025,
       "kickoff": "2026-12-01T08:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 4,
       "league": {
         "id": 637,
         "name": "V.League 2",
@@ -79,19 +100,19 @@
       "home": {
         "name": "Bóng đá Huế",
         "logo": "https://media.api-sports.io/football/teams/9162.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Pho Hien",
         "logo": "https://media.api-sports.io/football/teams/9166.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1635026,
       "kickoff": "2026-12-01T08:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 4,
       "league": {
         "id": 637,
         "name": "V.League 2",
@@ -100,19 +121,19 @@
       "home": {
         "name": "Long An",
         "logo": "https://media.api-sports.io/football/teams/9165.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Lam Dong",
         "logo": "https://media.api-sports.io/football/teams/28215.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1640235,
       "kickoff": "2026-12-01T08:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 2,
       "league": {
         "id": 811,
         "name": "Federation Cup",
@@ -121,19 +142,19 @@
       "home": {
         "name": "Bangladesh Police",
         "logo": "https://media.api-sports.io/football/teams/10106.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Mohammedan Dhaka",
         "logo": "https://media.api-sports.io/football/teams/5014.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1640236,
       "kickoff": "2026-12-01T08:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 1,
       "league": {
         "id": 811,
         "name": "Federation Cup",
@@ -142,12 +163,12 @@
       "home": {
         "name": "Bashundhara Kings",
         "logo": "https://media.api-sports.io/football/teams/5012.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Arambagh",
         "logo": "https://media.api-sports.io/football/teams/5011.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -802,6 +823,27 @@
       }
     },
     {
+      "id": 1645683,
+      "kickoff": "2026-12-01T12:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 425,
+        "name": "Premier League",
+        "country": "Syria"
+      },
+      "home": {
+        "name": "Wathba",
+        "logo": "https://media.api-sports.io/football/teams/9118.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Damascus Al-Ahli",
+        "logo": "https://media.api-sports.io/football/teams/27269.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1648388,
       "kickoff": "2026-12-01T12:00:00+00:00",
       "status": "NS",
@@ -1344,27 +1386,6 @@
       "away": {
         "name": "Simba",
         "logo": "https://media.api-sports.io/football/teams/8572.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1645683,
-      "kickoff": "2026-12-01T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 425,
-        "name": "Premier League",
-        "country": "Syria"
-      },
-      "home": {
-        "name": "Wathba",
-        "logo": "https://media.api-sports.io/football/teams/9118.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Damascus Al-Ahli",
-        "logo": "https://media.api-sports.io/football/teams/27269.png",
         "goals": null
       }
     },
@@ -3091,6 +3112,27 @@
       }
     },
     {
+      "id": 1647630,
+      "kickoff": "2026-12-01T18:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "Morocco W",
+        "logo": "https://media.api-sports.io/football/teams/14461.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Venezuela W",
+        "logo": "https://media.api-sports.io/football/teams/18264.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1651669,
       "kickoff": "2026-12-01T18:30:00+00:00",
       "status": "NS",
@@ -3528,27 +3570,6 @@
       "away": {
         "name": "Grasshoppers",
         "logo": "https://media.api-sports.io/football/teams/1013.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1647630,
-      "kickoff": "2026-12-01T19:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 666,
-        "name": "Friendlies Women",
-        "country": "World"
-      },
-      "home": {
-        "name": "Morocco W",
-        "logo": "https://media.api-sports.io/football/teams/14461.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Venezuela W",
-        "logo": "https://media.api-sports.io/football/teams/18264.png",
         "goals": null
       }
     },
@@ -4704,6 +4725,27 @@
       "away": {
         "name": "Universitario de Vinto",
         "logo": "https://media.api-sports.io/football/teams/17762.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1652932,
+      "kickoff": "2026-12-01T23:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 1113,
+        "name": "Copa Venezuela",
+        "country": "Venezuela"
+      },
+      "home": {
+        "name": "Anzoátegui FC",
+        "logo": "https://media.api-sports.io/football/teams/18806.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Deportivo Tachira FC",
+        "logo": "https://media.api-sports.io/football/teams/2807.png",
         "goals": null
       }
     }
