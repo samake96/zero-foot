@@ -1,13 +1,13 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-01T01:53:33.294900+00:00",
+  "updated_at": "2026-12-01T05:11:27.654376+00:00",
   "date_utc": "2026-12-01",
   "matches": [
     {
       "id": 1647137,
       "kickoff": "2026-12-01T00:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 421,
         "name": "Division di Honor",
@@ -16,19 +16,19 @@
       "home": {
         "name": "River Plate",
         "logo": "https://media.api-sports.io/football/teams/8242.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "La Fama",
         "logo": "https://media.api-sports.io/football/teams/8239.png",
-        "goals": null
+        "goals": 6
       }
     },
     {
       "id": 1653346,
       "kickoff": "2026-12-01T01:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 322,
         "name": "Premier League",
@@ -37,7 +37,7 @@
       "home": {
         "name": "Arnett Gardens",
         "logo": "https://media.api-sports.io/football/teams/3436.png",
-        "goals": 2
+        "goals": 3
       },
       "away": {
         "name": "Chapelton",
