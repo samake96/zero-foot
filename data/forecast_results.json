@@ -1081,6 +1081,12 @@
       "home": 0.2129,
       "draw": 0.2807,
       "away": 0.5065
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 0,
+      "away_goals": 1,
+      "outcome_1x2": "away"
     }
   },
   {
@@ -1095,6 +1101,12 @@
       "home": 0.4443,
       "draw": 0.3139,
       "away": 0.2418
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 0,
+      "away_goals": 0,
+      "outcome_1x2": "draw"
     }
   },
   {
@@ -1613,6 +1625,20 @@
       "home": 0.5513,
       "draw": 0.2323,
       "away": 0.2164
+    }
+  },
+  {
+    "match_id": 1570481,
+    "kickoff": "2026-12-07T20:00:00+00:00",
+    "recorded_at": "2026-12-01T09:58:09.774337+00:00",
+    "competition": "PD",
+    "home": "Sevilla",
+    "away": "Malaga",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.4822,
+      "draw": 0.2769,
+      "away": 0.2409
     }
   }
 ]

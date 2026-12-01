@@ -1,27 +1,7 @@
 {
-  "total_unmatched": 21,
+  "total_unmatched": 22,
   "potentially_resolved": 0,
   "diagnosis": [
-    {
-      "match_id": 1550212,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Lecce",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "US Lecce"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Atalanta",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
     {
       "match_id": 1557491,
       "competition": "PL",
@@ -424,6 +404,46 @@
         "model_identity_matches": [],
         "found_exact": false,
         "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1550226,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Venezia",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Venezia FC"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Sassuolo",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1550219,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Fiorentina",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Cagliari",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Cagliari Calcio"
+        ],
+        "found_exact": false,
+        "found_by_model": true
       }
     }
   ],
