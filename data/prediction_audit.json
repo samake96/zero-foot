@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-01T09:58:09.688154+00:00",
+  "created_at": "2026-12-02T09:45:57.907788+00:00",
   "historical_by_competition": {
     "PD": 518,
     "FL1": 413,
@@ -8,21 +8,14 @@
     "SA": 508
   },
   "invalid_historical_rows": 0,
-  "fixture_count": 69,
+  "fixture_count": 77,
   "predictions_count": 38,
-  "excluded_count": 31,
+  "excluded_count": 39,
   "exclusion_reasons": {
-    "unmatched_team": 22,
-    "unsupported_competition": 9
+    "unmatched_team": 21,
+    "unsupported_competition": 18
   },
   "exclusions": [
-    {
-      "match_id": 1557491,
-      "reason": "unmatched_team",
-      "league_id": 39,
-      "home": "Coventry",
-      "away": "Ipswich"
-    },
     {
       "match_id": 1570555,
       "reason": "unmatched_team",
@@ -232,6 +225,69 @@
       "league_id": 2,
       "home": "Napoli",
       "away": "Club Brugge KV"
+    },
+    {
+      "match_id": 1635637,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "Real Betis",
+      "away": "Como"
+    },
+    {
+      "match_id": 1635732,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk"
+    },
+    {
+      "match_id": 1635610,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "Arsenal",
+      "away": "Real Madrid"
+    },
+    {
+      "match_id": 1635650,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "Borussia Dortmund",
+      "away": "Inter"
+    },
+    {
+      "match_id": 1635676,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "Lask Linz",
+      "away": "Fenerbahçe"
+    },
+    {
+      "match_id": 1635680,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "Lens",
+      "away": "Bodo/Glimt"
+    },
+    {
+      "match_id": 1635687,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "Liverpool",
+      "away": "FC Porto"
+    },
+    {
+      "match_id": 1635706,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "PSV Eindhoven",
+      "away": "Atletico Madrid"
+    },
+    {
+      "match_id": 1635740,
+      "reason": "unsupported_competition",
+      "league_id": 2,
+      "home": "VfB Stuttgart",
+      "away": "Lille"
     }
   ]
 }
