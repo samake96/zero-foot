@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-02T05:13:20.759528+00:00",
+  "updated_at": "2026-12-02T08:33:01.863906+00:00",
   "date_utc": "2026-12-02",
   "matches": [
     {
@@ -69,8 +69,8 @@
     {
       "id": 1639114,
       "kickoff": "2026-12-02T08:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 33,
       "league": {
         "id": 765,
         "name": "PFL",
@@ -79,19 +79,19 @@
       "home": {
         "name": "Manila Digger",
         "logo": "https://media.api-sports.io/football/teams/21576.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Mendiola",
         "logo": "https://media.api-sports.io/football/teams/16192.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1648394,
       "kickoff": "2026-12-02T08:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 3,
       "league": {
         "id": 1250,
         "name": "League Cup Indonesia",
@@ -100,19 +100,19 @@
       "home": {
         "name": "PSIM Yogyakarta",
         "logo": "https://media.api-sports.io/football/teams/4235.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Persikad Depok FC",
         "logo": "https://media.api-sports.io/football/teams/26646.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1653465,
       "kickoff": "2026-12-02T08:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 3,
       "league": {
         "id": 666,
         "name": "Friendlies Women",
@@ -121,12 +121,12 @@
       "home": {
         "name": "Bhutan W",
         "logo": "https://media.api-sports.io/football/teams/20452.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Indonesia W",
         "logo": "https://media.api-sports.io/football/teams/17887.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -1281,6 +1281,27 @@
       "away": {
         "name": "Trepça Mitrovicë",
         "logo": "https://media.api-sports.io/football/teams/14403.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1653392,
+      "kickoff": "2026-12-02T11:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 665,
+        "name": "Cup",
+        "country": "Kosovo"
+      },
+      "home": {
+        "name": "Liria Prizren",
+        "logo": "https://media.api-sports.io/football/teams/14402.png",
+        "goals": null
+      },
+      "away": {
+        "name": "KF Rilindja",
+        "logo": "https://media.api-sports.io/football/teams/28745.png",
         "goals": null
       }
     },
@@ -3007,6 +3028,27 @@
       }
     },
     {
+      "id": 1648173,
+      "kickoff": "2026-12-02T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 892,
+        "name": "Coppa Italia Serie D",
+        "country": "Italy"
+      },
+      "home": {
+        "name": "Latte Dolce",
+        "logo": "https://media.api-sports.io/football/teams/9528.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Real Aversa",
+        "logo": "https://media.api-sports.io/football/teams/17858.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1649602,
       "kickoff": "2026-12-02T13:00:00+00:00",
       "status": "NS",
@@ -3196,6 +3238,27 @@
       }
     },
     {
+      "id": 1558999,
+      "kickoff": "2026-12-02T14:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 374,
+        "name": "2. SNL",
+        "country": "Slovenia"
+      },
+      "home": {
+        "name": "Brežice",
+        "logo": "https://media.api-sports.io/football/teams/4369.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Ilirija",
+        "logo": "https://media.api-sports.io/football/teams/4381.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1598757,
       "kickoff": "2026-12-02T14:00:00+00:00",
       "status": "NS",
@@ -3324,7 +3387,7 @@
     {
       "id": 1645891,
       "kickoff": "2026-12-02T14:30:00+00:00",
-      "status": "NS",
+      "status": "PST",
       "elapsed": null,
       "league": {
         "id": 411,
@@ -3339,6 +3402,27 @@
       "away": {
         "name": "Cotonsport",
         "logo": "https://media.api-sports.io/football/teams/5401.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1645899,
+      "kickoff": "2026-12-02T14:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon"
+      },
+      "home": {
+        "name": "Panthère",
+        "logo": "https://media.api-sports.io/football/teams/5564.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Gazelle",
+        "logo": "https://media.api-sports.io/football/teams/28568.png",
         "goals": null
       }
     },
@@ -3616,27 +3700,6 @@
       }
     },
     {
-      "id": 1558999,
-      "kickoff": "2026-12-02T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 374,
-        "name": "2. SNL",
-        "country": "Slovenia"
-      },
-      "home": {
-        "name": "Brežice",
-        "logo": "https://media.api-sports.io/football/teams/4369.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Ilirija",
-        "logo": "https://media.api-sports.io/football/teams/4381.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1603623,
       "kickoff": "2026-12-02T16:00:00+00:00",
       "status": "NS",
@@ -3654,27 +3717,6 @@
       "away": {
         "name": "Apoel Nicosia",
         "logo": "https://media.api-sports.io/football/teams/2247.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1645895,
-      "kickoff": "2026-12-02T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 411,
-        "name": "Elite One",
-        "country": "Cameroon"
-      },
-      "home": {
-        "name": "Unisport Bafang",
-        "logo": "https://media.api-sports.io/football/teams/5414.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Cotonsport",
-        "logo": "https://media.api-sports.io/football/teams/5401.png",
         "goals": null
       }
     },
@@ -3742,27 +3784,6 @@
       }
     },
     {
-      "id": 1645899,
-      "kickoff": "2026-12-02T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 411,
-        "name": "Elite One",
-        "country": "Cameroon"
-      },
-      "home": {
-        "name": "Panthère",
-        "logo": "https://media.api-sports.io/football/teams/5564.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Gazelle",
-        "logo": "https://media.api-sports.io/football/teams/28568.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1645900,
       "kickoff": "2026-12-02T16:00:00+00:00",
       "status": "NS",
@@ -3822,27 +3843,6 @@
       "away": {
         "name": "Tekstilac Odžaci",
         "logo": "https://media.api-sports.io/football/teams/17438.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1653392,
-      "kickoff": "2026-12-02T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 665,
-        "name": "Cup",
-        "country": "Kosovo"
-      },
-      "home": {
-        "name": "Liria Prizren",
-        "logo": "https://media.api-sports.io/football/teams/14402.png",
-        "goals": null
-      },
-      "away": {
-        "name": "KF Rilindja",
-        "logo": "https://media.api-sports.io/football/teams/28745.png",
         "goals": null
       }
     },
@@ -4162,6 +4162,27 @@
       }
     },
     {
+      "id": 1645895,
+      "kickoff": "2026-12-02T17:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon"
+      },
+      "home": {
+        "name": "Unisport Bafang",
+        "logo": "https://media.api-sports.io/football/teams/5414.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Cotonsport",
+        "logo": "https://media.api-sports.io/football/teams/5401.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1648204,
       "kickoff": "2026-12-02T17:00:00+00:00",
       "status": "NS",
@@ -4389,27 +4410,6 @@
       "away": {
         "name": "Corvinul Hunedoara",
         "logo": "https://media.api-sports.io/football/teams/20034.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1648173,
-      "kickoff": "2026-12-02T17:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 892,
-        "name": "Coppa Italia Serie D",
-        "country": "Italy"
-      },
-      "home": {
-        "name": "Latte Dolce",
-        "logo": "https://media.api-sports.io/football/teams/9528.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Real Aversa",
-        "logo": "https://media.api-sports.io/football/teams/17858.png",
         "goals": null
       }
     },
@@ -4939,6 +4939,27 @@
       }
     },
     {
+      "id": 1651641,
+      "kickoff": "2026-12-02T19:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 821,
+        "name": "FA Trophy",
+        "country": "Malta"
+      },
+      "home": {
+        "name": "Zebbug Rangers",
+        "logo": "https://media.api-sports.io/football/teams/4614.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Qala Saints",
+        "logo": "https://media.api-sports.io/football/teams/20626.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1651657,
       "kickoff": "2026-12-02T19:00:00+00:00",
       "status": "NS",
@@ -5271,27 +5292,6 @@
       "away": {
         "name": "Pietà Hotspurs",
         "logo": "https://media.api-sports.io/football/teams/4607.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1651641,
-      "kickoff": "2026-12-02T19:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 821,
-        "name": "FA Trophy",
-        "country": "Malta"
-      },
-      "home": {
-        "name": "Zebbug Rangers",
-        "logo": "https://media.api-sports.io/football/teams/4614.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Qala Saints",
-        "logo": "https://media.api-sports.io/football/teams/20626.png",
         "goals": null
       }
     },
@@ -5865,7 +5865,7 @@
     {
       "id": 1651688,
       "kickoff": "2026-12-02T21:00:00+00:00",
-      "status": "NS",
+      "status": "PST",
       "elapsed": null,
       "league": {
         "id": 591,
@@ -5886,7 +5886,7 @@
     {
       "id": 1651689,
       "kickoff": "2026-12-02T21:00:00+00:00",
-      "status": "NS",
+      "status": "PST",
       "elapsed": null,
       "league": {
         "id": 591,
@@ -5907,7 +5907,7 @@
     {
       "id": 1651692,
       "kickoff": "2026-12-02T21:00:00+00:00",
-      "status": "NS",
+      "status": "PST",
       "elapsed": null,
       "league": {
         "id": 591,
