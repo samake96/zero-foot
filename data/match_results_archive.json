@@ -1,8 +1,176 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-03T02:30:04.912491+00:00",
-  "total": 5211,
+  "updated_at": "2026-12-03T05:19:25.295392+00:00",
+  "total": 5226,
   "matches": [
+    {
+      "id": 1653396,
+      "kickoff": "2026-12-03T03:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 253,
+        "name": "Major League Soccer",
+        "country": "USA"
+      },
+      "home": {
+        "name": "San Jose Earthquakes",
+        "logo": "https://media.api-sports.io/football/teams/1596.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Houston Dynamo",
+        "logo": "https://media.api-sports.io/football/teams/1600.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653360,
+      "kickoff": "2026-12-03T02:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 339,
+        "name": "Liga Nacional",
+        "country": "Guatemala"
+      },
+      "home": {
+        "name": "Guastatoya",
+        "logo": "https://media.api-sports.io/football/teams/3662.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Xelajú",
+        "logo": "https://media.api-sports.io/football/teams/3667.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653454,
+      "kickoff": "2026-12-03T02:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 262,
+        "name": "Liga MX",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "Toluca",
+        "logo": "https://media.api-sports.io/football/teams/2281.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Cruz Azul",
+        "logo": "https://media.api-sports.io/football/teams/2295.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653641,
+      "kickoff": "2026-12-03T02:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 396,
+        "name": "Primera Division",
+        "country": "Nicaragua"
+      },
+      "home": {
+        "name": "Real Estelí",
+        "logo": "https://media.api-sports.io/football/teams/4645.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Diriangén",
+        "logo": "https://media.api-sports.io/football/teams/4641.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1651158,
+      "kickoff": "2026-12-03T01:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 239,
+        "name": "Primera A",
+        "country": "Colombia"
+      },
+      "home": {
+        "name": "Atletico Nacional",
+        "logo": "https://media.api-sports.io/football/teams/1137.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Santa Fe",
+        "logo": "https://media.api-sports.io/football/teams/1139.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653395,
+      "kickoff": "2026-12-03T01:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 253,
+        "name": "Major League Soccer",
+        "country": "USA"
+      },
+      "home": {
+        "name": "St. Louis City",
+        "logo": "https://media.api-sports.io/football/teams/20787.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Los Angeles FC",
+        "logo": "https://media.api-sports.io/football/teams/1616.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1648056,
+      "kickoff": "2026-12-03T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1028,
+        "name": "CONCACAF Central American Cup",
+        "country": "World"
+      },
+      "home": {
+        "name": "CS Cartagines",
+        "logo": "https://media.api-sports.io/football/teams/820.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "LD Alajuelense",
+        "logo": "https://media.api-sports.io/football/teams/822.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653477,
+      "kickoff": "2026-12-03T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 234,
+        "name": "Liga Nacional",
+        "country": "Honduras"
+      },
+      "home": {
+        "name": "Lobos Upnfm",
+        "logo": "https://media.api-sports.io/football/teams/1059.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "CD Motagua",
+        "logo": "https://media.api-sports.io/football/teams/1055.png",
+        "goals": 3
+      }
+    },
     {
       "id": 1492484,
       "kickoff": "2026-12-03T00:30:00+00:00",
@@ -106,6 +274,153 @@
         "name": "Antofagasta",
         "logo": "https://media.api-sports.io/football/teams/2327.png",
         "goals": 2
+      }
+    },
+    {
+      "id": 1492480,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Atletico Paranaense",
+        "logo": "https://media.api-sports.io/football/teams/134.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Sao Paulo",
+        "logo": "https://media.api-sports.io/football/teams/126.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1492481,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Bahia",
+        "logo": "https://media.api-sports.io/football/teams/118.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Atletico-MG",
+        "logo": "https://media.api-sports.io/football/teams/1062.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1492482,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "RB Bragantino",
+        "logo": "https://media.api-sports.io/football/teams/794.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Fluminense",
+        "logo": "https://media.api-sports.io/football/teams/124.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1492483,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Cruzeiro",
+        "logo": "https://media.api-sports.io/football/teams/135.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Internacional",
+        "logo": "https://media.api-sports.io/football/teams/119.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1492485,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Gremio",
+        "logo": "https://media.api-sports.io/football/teams/130.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Mirassol",
+        "logo": "https://media.api-sports.io/football/teams/7848.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1492486,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Palmeiras",
+        "logo": "https://media.api-sports.io/football/teams/121.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Coritiba",
+        "logo": "https://media.api-sports.io/football/teams/147.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1492487,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Remo",
+        "logo": "https://media.api-sports.io/football/teams/1198.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Corinthians",
+        "logo": "https://media.api-sports.io/football/teams/131.png",
+        "goals": 3
       }
     },
     {
