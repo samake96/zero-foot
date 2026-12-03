@@ -1,8 +1,155 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-02T22:57:13.145020+00:00",
-  "total": 5204,
+  "updated_at": "2026-12-03T02:30:04.912491+00:00",
+  "total": 5211,
   "matches": [
+    {
+      "id": 1492484,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Flamengo",
+        "logo": "https://media.api-sports.io/football/teams/127.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Chapecoense-sc",
+        "logo": "https://media.api-sports.io/football/teams/132.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1492488,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Santos",
+        "logo": "https://media.api-sports.io/football/teams/128.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Botafogo",
+        "logo": "https://media.api-sports.io/football/teams/120.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1492489,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 71,
+        "name": "Serie A",
+        "country": "Brazil"
+      },
+      "home": {
+        "name": "Vasco DA Gama",
+        "logo": "https://media.api-sports.io/football/teams/133.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Vitoria",
+        "logo": "https://media.api-sports.io/football/teams/136.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1645563,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 344,
+        "name": "Primera División",
+        "country": "Bolivia"
+      },
+      "home": {
+        "name": "Oriente Petrolero",
+        "logo": "https://media.api-sports.io/football/teams/3707.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Bolívar",
+        "logo": "https://media.api-sports.io/football/teams/3702.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1653474,
+      "kickoff": "2026-12-03T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 266,
+        "name": "Primera B",
+        "country": "Chile"
+      },
+      "home": {
+        "name": "San Marcos de Arica",
+        "logo": "https://media.api-sports.io/football/teams/2345.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Antofagasta",
+        "logo": "https://media.api-sports.io/football/teams/2327.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1653394,
+      "kickoff": "2026-12-03T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 253,
+        "name": "Major League Soccer",
+        "country": "USA"
+      },
+      "home": {
+        "name": "New England Revolution",
+        "logo": "https://media.api-sports.io/football/teams/1609.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Philadelphia Union",
+        "logo": "https://media.api-sports.io/football/teams/1599.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653640,
+      "kickoff": "2026-12-03T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 396,
+        "name": "Primera Division",
+        "country": "Nicaragua"
+      },
+      "home": {
+        "name": "UNAN Managua",
+        "logo": "https://media.api-sports.io/football/teams/4647.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Managua",
+        "logo": "https://media.api-sports.io/football/teams/4644.png",
+        "goals": 5
+      }
+    },
     {
       "id": 1570555,
       "kickoff": "2026-12-02T20:30:00+00:00",
