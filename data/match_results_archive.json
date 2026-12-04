@@ -1,8 +1,50 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-04T07:33:00.628236+00:00",
-  "total": 5364,
+  "updated_at": "2026-12-04T10:17:16.648147+00:00",
+  "total": 5366,
   "matches": [
+    {
+      "id": 1650729,
+      "kickoff": "2026-12-04T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1253,
+        "name": "Liga Nusantara",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persibangga Purbalingga",
+        "logo": "https://media.api-sports.io/football/teams/15810.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Persika Karanganyar",
+        "logo": "https://media.api-sports.io/football/teams/28715.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1650870,
+      "kickoff": "2026-12-04T07:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "Albania W",
+        "logo": "https://media.api-sports.io/football/teams/1751.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Thailand W",
+        "logo": "https://media.api-sports.io/football/teams/1735.png",
+        "goals": 1
+      }
+    },
     {
       "id": 1647631,
       "kickoff": "2026-12-04T04:00:00+00:00",
