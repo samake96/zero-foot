@@ -1,8 +1,139 @@
 {
   "source": "ZEROFOOT",
-  "updated_at": "2026-12-03T21:33:58.261426+00:00",
-  "matches_updated_at": "2026-12-03T20:03:11.559599+00:00",
-  "standings_updated_at": "2026-12-03T20:16:51.561714+00:00",
+  "updated_at": "2026-12-04T08:52:15.479846+00:00",
+  "matches_updated_at": "2026-12-04T07:33:00.708814+00:00",
+  "standings_updated_at": "2026-12-04T07:45:11.593153+00:00",
   "method": "Descriptive standings comparison; no prediction model validated",
-  "previews": []
+  "previews": [
+    {
+      "match_id": 1575239,
+      "kickoff": "2026-12-04T19:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "country": "Germany",
+      "home": {
+        "name": "Bayern München",
+        "logo": "https://media.api-sports.io/football/teams/157.png",
+        "stats": {
+          "rank": 2,
+          "played": 11,
+          "points": 23,
+          "win": 6,
+          "draw": 5,
+          "lose": 0,
+          "goals_for": 30,
+          "goals_against": 10,
+          "goal_diff": 20
+        }
+      },
+      "away": {
+        "name": "SC Paderborn 07",
+        "logo": "https://media.api-sports.io/football/teams/185.png",
+        "stats": {
+          "rank": 11,
+          "played": 11,
+          "points": 13,
+          "win": 3,
+          "draw": 4,
+          "lose": 4,
+          "goals_for": 16,
+          "goals_against": 16,
+          "goal_diff": 0
+        }
+      },
+      "analysis_status": "standings_comparison",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1550218,
+      "kickoff": "2026-12-04T19:45:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "country": "Italy",
+      "home": {
+        "name": "Bologna",
+        "logo": "https://media.api-sports.io/football/teams/500.png",
+        "stats": null
+      },
+      "away": {
+        "name": "AS Roma",
+        "logo": "https://media.api-sports.io/football/teams/497.png",
+        "stats": {
+          "rank": 2,
+          "played": 13,
+          "points": 33,
+          "win": 10,
+          "draw": 3,
+          "lose": 0,
+          "goals_for": 40,
+          "goals_against": 11,
+          "goal_diff": 29
+        }
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1552844,
+      "kickoff": "2026-12-04T19:45:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "country": "France",
+      "home": {
+        "name": "Toulouse",
+        "logo": "https://media.api-sports.io/football/teams/96.png",
+        "stats": {
+          "rank": 10,
+          "played": 12,
+          "points": 17,
+          "win": 4,
+          "draw": 5,
+          "lose": 3,
+          "goals_for": 19,
+          "goals_against": 17,
+          "goal_diff": 2
+        }
+      },
+      "away": {
+        "name": "Paris Saint Germain",
+        "logo": "https://media.api-sports.io/football/teams/85.png",
+        "stats": {
+          "rank": 1,
+          "played": 12,
+          "points": 29,
+          "win": 9,
+          "draw": 2,
+          "lose": 1,
+          "goals_for": 27,
+          "goals_against": 12,
+          "goal_diff": 15
+        }
+      },
+      "analysis_status": "standings_comparison",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1570473,
+      "kickoff": "2026-12-04T20:00:00+00:00",
+      "league_id": 140,
+      "league": "La Liga",
+      "country": "Spain",
+      "home": {
+        "name": "Alaves",
+        "logo": "https://media.api-sports.io/football/teams/542.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Espanyol",
+        "logo": "https://media.api-sports.io/football/teams/540.png",
+        "stats": null
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    }
+  ]
 }
