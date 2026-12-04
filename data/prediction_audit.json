@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-03T09:57:25.217913+00:00",
+  "created_at": "2026-12-04T08:40:31.859927+00:00",
   "historical_by_competition": {
     "PD": 518,
     "FL1": 413,
@@ -8,12 +8,13 @@
     "SA": 508
   },
   "invalid_historical_rows": 0,
-  "fixture_count": 67,
-  "predictions_count": 29,
-  "excluded_count": 38,
+  "fixture_count": 69,
+  "predictions_count": 28,
+  "excluded_count": 41,
   "exclusion_reasons": {
     "unmatched_team": 20,
-    "unsupported_competition": 18
+    "unsupported_competition": 18,
+    "outside_next_7_days": 3
   },
   "exclusions": [
     {
@@ -281,6 +282,27 @@
       "league_id": 2,
       "home": "VfB Stuttgart",
       "away": "Lille"
+    },
+    {
+      "match_id": 1575253,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04"
+    },
+    {
+      "match_id": 1550236,
+      "reason": "outside_next_7_days",
+      "league_id": 135,
+      "home": "Udinese",
+      "away": "Frosinone"
+    },
+    {
+      "match_id": 1552847,
+      "reason": "outside_next_7_days",
+      "league_id": 61,
+      "home": "Auxerre",
+      "away": "Toulouse"
     }
   ]
 }

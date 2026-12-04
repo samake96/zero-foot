@@ -1,8 +1,8 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-03T09:57:22.606027+00:00",
-  "from_utc": "2026-12-03",
-  "to_utc": "2026-12-10",
+  "updated_at": "2026-12-04T08:40:29.137836+00:00",
+  "from_utc": "2026-12-04",
+  "to_utc": "2026-12-11",
   "target_leagues": [
     2,
     5,
@@ -13,38 +13,17 @@
     61
   ],
   "checked_dates": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "blocked_dates": [],
   "matches": [
-    {
-      "id": 1557496,
-      "kickoff": "2026-12-03T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 39,
-        "name": "Premier League",
-        "country": "England"
-      },
-      "home": {
-        "name": "Tottenham",
-        "logo": "https://media.api-sports.io/football/teams/47.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Fulham",
-        "logo": "https://media.api-sports.io/football/teams/36.png",
-        "goals": null
-      }
-    },
     {
       "id": 1575239,
       "kickoff": "2026-12-04T19:30:00+00:00",
@@ -1428,6 +1407,69 @@
       "away": {
         "name": "Lille",
         "logo": "https://media.api-sports.io/football/teams/79.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1575253,
+      "kickoff": "2026-12-11T19:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 78,
+        "name": "Bundesliga",
+        "country": "Germany"
+      },
+      "home": {
+        "name": "Hamburger SV",
+        "logo": "https://media.api-sports.io/football/teams/175.png",
+        "goals": null
+      },
+      "away": {
+        "name": "FC Schalke 04",
+        "logo": "https://media.api-sports.io/football/teams/174.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1550236,
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 135,
+        "name": "Serie A",
+        "country": "Italy"
+      },
+      "home": {
+        "name": "Udinese",
+        "logo": "https://media.api-sports.io/football/teams/494.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Frosinone",
+        "logo": "https://media.api-sports.io/football/teams/512.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1552847,
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 61,
+        "name": "Ligue 1",
+        "country": "France"
+      },
+      "home": {
+        "name": "Auxerre",
+        "logo": "https://media.api-sports.io/football/teams/108.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Toulouse",
+        "logo": "https://media.api-sports.io/football/teams/96.png",
         "goals": null
       }
     }
