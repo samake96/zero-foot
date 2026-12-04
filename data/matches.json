@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-04T02:25:28.032063+00:00",
+  "updated_at": "2026-12-04T04:25:57.461638+00:00",
   "date_utc": "2026-12-04",
   "matches": [
     {
@@ -48,8 +48,8 @@
     {
       "id": 1653478,
       "kickoff": "2026-12-04T01:00:00+00:00",
-      "status": "2H",
-      "elapsed": 67,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 234,
         "name": "Liga Nacional",
@@ -67,31 +67,10 @@
       }
     },
     {
-      "id": 1647631,
-      "kickoff": "2026-12-04T03:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 666,
-        "name": "Friendlies Women",
-        "country": "World"
-      },
-      "home": {
-        "name": "New Zealand W",
-        "logo": "https://media.api-sports.io/football/teams/1716.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Philippines W",
-        "logo": "https://media.api-sports.io/football/teams/17892.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1653453,
       "kickoff": "2026-12-04T03:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 57,
       "league": {
         "id": 262,
         "name": "Liga MX",
@@ -100,12 +79,33 @@
       "home": {
         "name": "Monterrey",
         "logo": "https://media.api-sports.io/football/teams/2282.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Guadalajara Chivas",
         "logo": "https://media.api-sports.io/football/teams/2278.png",
-        "goals": null
+        "goals": 0
+      }
+    },
+    {
+      "id": 1647631,
+      "kickoff": "2026-12-04T04:00:00+00:00",
+      "status": "1H",
+      "elapsed": 16,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "New Zealand W",
+        "logo": "https://media.api-sports.io/football/teams/1716.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Philippines W",
+        "logo": "https://media.api-sports.io/football/teams/17892.png",
+        "goals": 0
       }
     },
     {
