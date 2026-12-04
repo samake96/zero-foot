@@ -1,8 +1,50 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-04T04:25:57.394431+00:00",
-  "total": 5362,
+  "updated_at": "2026-12-04T07:33:00.628236+00:00",
+  "total": 5364,
   "matches": [
+    {
+      "id": 1647631,
+      "kickoff": "2026-12-04T04:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "New Zealand W",
+        "logo": "https://media.api-sports.io/football/teams/1716.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Philippines W",
+        "logo": "https://media.api-sports.io/football/teams/17892.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653453,
+      "kickoff": "2026-12-04T03:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 262,
+        "name": "Liga MX",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "Monterrey",
+        "logo": "https://media.api-sports.io/football/teams/2282.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Guadalajara Chivas",
+        "logo": "https://media.api-sports.io/football/teams/2278.png",
+        "goals": 0
+      }
+    },
     {
       "id": 1653478,
       "kickoff": "2026-12-04T01:00:00+00:00",
