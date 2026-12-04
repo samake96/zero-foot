@@ -1,8 +1,50 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-03T22:50:54.508936+00:00",
-  "total": 5359,
+  "updated_at": "2026-12-04T02:25:27.958641+00:00",
+  "total": 5361,
   "matches": [
+    {
+      "id": 1645565,
+      "kickoff": "2026-12-04T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 344,
+        "name": "Primera División",
+        "country": "Bolivia"
+      },
+      "home": {
+        "name": "Aurora",
+        "logo": "https://media.api-sports.io/football/teams/3637.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Independiente Petrolero",
+        "logo": "https://media.api-sports.io/football/teams/15702.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1652986,
+      "kickoff": "2026-12-04T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 906,
+        "name": "Reserve League",
+        "country": "Argentina"
+      },
+      "home": {
+        "name": "Talleres Córdoba Res.",
+        "logo": "https://media.api-sports.io/football/teams/18699.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "River Plate Res.",
+        "logo": "https://media.api-sports.io/football/teams/18695.png",
+        "goals": 1
+      }
+    },
     {
       "id": 1557496,
       "kickoff": "2026-12-03T20:00:00+00:00",
