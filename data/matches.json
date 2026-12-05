@@ -1,13 +1,13 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-05T01:33:50.374637+00:00",
+  "updated_at": "2026-12-05T04:13:27.085854+00:00",
   "date_utc": "2026-12-05",
   "matches": [
     {
       "id": 1653402,
       "kickoff": "2026-12-05T00:00:00+00:00",
-      "status": "2H",
-      "elapsed": 70,
+      "status": "PEN",
+      "elapsed": 120,
       "league": {
         "id": 1130,
         "name": "USL Super League",
@@ -21,7 +21,7 @@
       "away": {
         "name": "Lexington W",
         "logo": "https://media.api-sports.io/football/teams/24664.png",
-        "goals": 1
+        "goals": 2
       }
     },
     {
@@ -90,8 +90,8 @@
     {
       "id": 1651629,
       "kickoff": "2026-12-05T01:30:00+00:00",
-      "status": "1H",
-      "elapsed": 4,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 281,
         "name": "Primera División",
@@ -100,19 +100,19 @@
       "home": {
         "name": "Universitario",
         "logo": "https://media.api-sports.io/football/teams/2540.png",
-        "goals": 0
+        "goals": 3
       },
       "away": {
         "name": "Sport Huancayo",
         "logo": "https://media.api-sports.io/football/teams/2555.png",
-        "goals": 0
+        "goals": 1
       }
     },
     {
       "id": 1556173,
       "kickoff": "2026-12-05T04:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 10,
       "league": {
         "id": 98,
         "name": "J1 League",
@@ -121,19 +121,19 @@
       "home": {
         "name": "JEF United Chiba",
         "logo": "https://media.api-sports.io/football/teams/301.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Kashima",
         "logo": "https://media.api-sports.io/football/teams/290.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1653364,
       "kickoff": "2026-12-05T04:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 7,
       "league": {
         "id": 1202,
         "name": "Australian Championship",
@@ -142,12 +142,12 @@
       "home": {
         "name": "Broadmeadow Magic",
         "logo": "https://media.api-sports.io/football/teams/10202.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "South Melbourne",
         "logo": "https://media.api-sports.io/football/teams/3811.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -4939,6 +4939,27 @@
       }
     },
     {
+      "id": 1646228,
+      "kickoff": "2026-12-05T12:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 424,
+        "name": "Ligue 1",
+        "country": "Congo-DR"
+      },
+      "home": {
+        "name": "Rangers",
+        "logo": "https://media.api-sports.io/football/teams/10007.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Novakin",
+        "logo": "https://media.api-sports.io/football/teams/28513.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1649004,
       "kickoff": "2026-12-05T12:00:00+00:00",
       "status": "NS",
@@ -5187,27 +5208,6 @@
       "away": {
         "name": "Al Akhaa Al Ahli",
         "logo": "https://media.api-sports.io/football/teams/4568.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1538743,
-      "kickoff": "2026-12-05T12:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 391,
-        "name": "Super League",
-        "country": "Malawi"
-      },
-      "home": {
-        "name": "Karonga United",
-        "logo": "https://media.api-sports.io/football/teams/4589.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Blue Eagles",
-        "logo": "https://media.api-sports.io/football/teams/4584.png",
         "goals": null
       }
     },
@@ -5985,6 +5985,27 @@
       "away": {
         "name": "Kamuzu Barracks",
         "logo": "https://media.api-sports.io/football/teams/4588.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1538743,
+      "kickoff": "2026-12-05T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 391,
+        "name": "Super League",
+        "country": "Malawi"
+      },
+      "home": {
+        "name": "Karonga United",
+        "logo": "https://media.api-sports.io/football/teams/4589.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Blue Eagles",
+        "logo": "https://media.api-sports.io/football/teams/4584.png",
         "goals": null
       }
     },
@@ -11071,48 +11092,6 @@
       }
     },
     {
-      "id": 1634142,
-      "kickoff": "2026-12-05T14:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 412,
-        "name": "Premier League",
-        "country": "Botswana"
-      },
-      "home": {
-        "name": "Extension Gunners",
-        "logo": "https://media.api-sports.io/football/teams/5420.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Gaborone United",
-        "logo": "https://media.api-sports.io/football/teams/5421.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1634143,
-      "kickoff": "2026-12-05T14:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 412,
-        "name": "Premier League",
-        "country": "Botswana"
-      },
-      "home": {
-        "name": "Galaxy",
-        "logo": "https://media.api-sports.io/football/teams/5422.png",
-        "goals": null
-      },
-      "away": {
-        "name": "TAFIC",
-        "logo": "https://media.api-sports.io/football/teams/5597.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1634144,
       "kickoff": "2026-12-05T14:00:00+00:00",
       "status": "NS",
@@ -11155,6 +11134,27 @@
       }
     },
     {
+      "id": 1634146,
+      "kickoff": "2026-12-05T14:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 412,
+        "name": "Premier League",
+        "country": "Botswana"
+      },
+      "home": {
+        "name": "Prisons XI",
+        "logo": "https://media.api-sports.io/football/teams/5427.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Tonota",
+        "logo": "https://media.api-sports.io/football/teams/28296.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1642209,
       "kickoff": "2026-12-05T14:00:00+00:00",
       "status": "NS",
@@ -11193,27 +11193,6 @@
       "away": {
         "name": "Portugal W",
         "logo": "https://media.api-sports.io/football/teams/1769.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1646228,
-      "kickoff": "2026-12-05T14:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 424,
-        "name": "Ligue 1",
-        "country": "Congo-DR"
-      },
-      "home": {
-        "name": "Rangers",
-        "logo": "https://media.api-sports.io/football/teams/10007.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Novakin",
-        "logo": "https://media.api-sports.io/football/teams/28513.png",
         "goals": null
       }
     },
@@ -19618,7 +19597,7 @@
       }
     },
     {
-      "id": 1634146,
+      "id": 1634142,
       "kickoff": "2026-12-05T17:00:00+00:00",
       "status": "NS",
       "elapsed": null,
@@ -19628,13 +19607,34 @@
         "country": "Botswana"
       },
       "home": {
-        "name": "Prisons XI",
-        "logo": "https://media.api-sports.io/football/teams/5427.png",
+        "name": "Extension Gunners",
+        "logo": "https://media.api-sports.io/football/teams/5420.png",
         "goals": null
       },
       "away": {
-        "name": "Tonota",
-        "logo": "https://media.api-sports.io/football/teams/28296.png",
+        "name": "Gaborone United",
+        "logo": "https://media.api-sports.io/football/teams/5421.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1634143,
+      "kickoff": "2026-12-05T17:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 412,
+        "name": "Premier League",
+        "country": "Botswana"
+      },
+      "home": {
+        "name": "Galaxy",
+        "logo": "https://media.api-sports.io/football/teams/5422.png",
+        "goals": null
+      },
+      "away": {
+        "name": "TAFIC",
+        "logo": "https://media.api-sports.io/football/teams/5597.png",
         "goals": null
       }
     },
