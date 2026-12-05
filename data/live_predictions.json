@@ -1,161 +1,17 @@
 {
   "source": "ZEROFOOT",
-  "created_at": "2026-12-04T08:40:31.859927+00:00",
+  "created_at": "2026-12-05T08:24:50.902407+00:00",
   "model": "poisson_v33_prototype",
   "warning": "Experimental forecasts based on available historical data, not validated for future betting or guaranteed returns.",
-  "input_matches": 69,
+  "input_matches": 82,
   "historical_matches": 2344,
-  "predictions_count": 28,
+  "predictions_count": 27,
   "skipped": {
     "unmatched_team": 20,
     "unsupported_competition": 18,
-    "outside_next_7_days": 3
+    "outside_next_7_days": 17
   },
   "predictions": [
-    {
-      "match_id": 1575239,
-      "kickoff": "2026-12-04T19:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "Bayern München",
-      "away": "SC Paderborn 07",
-      "probabilities_1x2": {
-        "home": 0.8482,
-        "draw": 0.0959,
-        "away": 0.0559
-      },
-      "expected_goals": {
-        "home": 3.42,
-        "away": 0.854
-      },
-      "historical_samples": {
-        "home": 22,
-        "away": 5
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Bayern München",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 3.42,
-            "away": 0.854,
-            "text_fr": "Buts attendus selon le modele : 3.42 pour Bayern München, 0.85 pour SC Paderborn 07.",
-            "text_en": "Model expected goals: Bayern München 3.42, SC Paderborn 07 0.85."
-          },
-          {
-            "type": "historical_samples",
-            "home": 22,
-            "away": 5,
-            "text_fr": "Base statistique : 22 matchs a domicile de Bayern München et 5 matchs a l'exterieur de SC Paderborn 07.",
-            "text_en": "Statistical sample: 22 home games for Bayern München and 5 away games for SC Paderborn 07."
-          }
-        ],
-        "opinion_fr": "Notre avis : Bayern München. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Bayern München to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1552844,
-      "kickoff": "2026-12-04T19:45:00+00:00",
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Toulouse",
-      "away": "Paris Saint Germain",
-      "probabilities_1x2": {
-        "home": 0.208,
-        "draw": 0.2114,
-        "away": 0.5807
-      },
-      "expected_goals": {
-        "home": 1.144,
-        "away": 2.041
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 24
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Paris Saint Germain",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.144,
-            "away": 2.041,
-            "text_fr": "Buts attendus selon le modele : 1.14 pour Toulouse, 2.04 pour Paris Saint Germain.",
-            "text_en": "Model expected goals: Toulouse 1.14, Paris Saint Germain 2.04."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 24,
-            "text_fr": "Base statistique : 23 matchs a domicile de Toulouse et 24 matchs a l'exterieur de Paris Saint Germain.",
-            "text_en": "Statistical sample: 23 home games for Toulouse and 24 away games for Paris Saint Germain."
-          }
-        ],
-        "opinion_fr": "Notre avis : Paris Saint Germain. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Paris Saint Germain to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1570473,
-      "kickoff": "2026-12-04T20:00:00+00:00",
-      "competition": "PD",
-      "league": "La Liga",
-      "home": "Alaves",
-      "away": "Espanyol",
-      "probabilities_1x2": {
-        "home": 0.426,
-        "draw": 0.2601,
-        "away": 0.314
-      },
-      "expected_goals": {
-        "home": 1.434,
-        "away": 1.193
-      },
-      "historical_samples": {
-        "home": 26,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Alaves",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.434,
-            "away": 1.193,
-            "text_fr": "Buts attendus selon le modele : 1.43 pour Alaves, 1.19 pour Espanyol.",
-            "text_en": "Model expected goals: Alaves 1.43, Espanyol 1.19."
-          },
-          {
-            "type": "historical_samples",
-            "home": 26,
-            "away": 26,
-            "text_fr": "Base statistique : 26 matchs a domicile de Alaves et 26 matchs a l'exterieur de Espanyol.",
-            "text_en": "Statistical sample: 26 home games for Alaves and 26 away games for Espanyol."
-          }
-        ],
-        "opinion_fr": "Notre avis : Alaves. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Alaves to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
     {
       "match_id": 1557500,
       "kickoff": "2026-12-05T12:30:00+00:00",
@@ -1350,6 +1206,102 @@
         ],
         "opinion_fr": "Notre avis : Sevilla. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
         "opinion_en": "Our view: Sevilla to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1575253,
+      "kickoff": "2026-12-11T19:30:00+00:00",
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04",
+      "probabilities_1x2": {
+        "home": 0.5235,
+        "draw": 0.2303,
+        "away": 0.2462
+      },
+      "expected_goals": {
+        "home": 1.814,
+        "away": 1.174
+      },
+      "historical_samples": {
+        "home": 22,
+        "away": 6
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Hamburger SV",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.814,
+            "away": 1.174,
+            "text_fr": "Buts attendus selon le modele : 1.81 pour Hamburger SV, 1.17 pour FC Schalke 04.",
+            "text_en": "Model expected goals: Hamburger SV 1.81, FC Schalke 04 1.17."
+          },
+          {
+            "type": "historical_samples",
+            "home": 22,
+            "away": 6,
+            "text_fr": "Base statistique : 22 matchs a domicile de Hamburger SV et 6 matchs a l'exterieur de FC Schalke 04.",
+            "text_en": "Statistical sample: 22 home games for Hamburger SV and 6 away games for FC Schalke 04."
+          }
+        ],
+        "opinion_fr": "Notre avis : Hamburger SV. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Hamburger SV to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1552847,
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "probabilities_1x2": {
+        "home": 0.3104,
+        "draw": 0.2815,
+        "away": 0.4082
+      },
+      "expected_goals": {
+        "home": 1.054,
+        "away": 1.252
+      },
+      "historical_samples": {
+        "home": 23,
+        "away": 22
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Toulouse",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.054,
+            "away": 1.252,
+            "text_fr": "Buts attendus selon le modele : 1.05 pour Auxerre, 1.25 pour Toulouse.",
+            "text_en": "Model expected goals: Auxerre 1.05, Toulouse 1.25."
+          },
+          {
+            "type": "historical_samples",
+            "home": 23,
+            "away": 22,
+            "text_fr": "Base statistique : 23 matchs a domicile de Auxerre et 22 matchs a l'exterieur de Toulouse.",
+            "text_en": "Statistical sample: 23 home games for Auxerre and 22 away games for Toulouse."
+          }
+        ],
+        "opinion_fr": "Notre avis : Toulouse. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: Toulouse to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
         "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
         "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
       },

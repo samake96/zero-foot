@@ -1321,6 +1321,12 @@
       "home": 0.849,
       "draw": 0.0955,
       "away": 0.0555
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 1,
+      "away_goals": 0,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -1335,6 +1341,12 @@
       "home": 0.2027,
       "draw": 0.2123,
       "away": 0.585
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 0,
+      "away_goals": 2,
+      "outcome_1x2": "away"
     }
   },
   {
@@ -1699,6 +1711,34 @@
       "home": 0.4822,
       "draw": 0.2769,
       "away": 0.2409
+    }
+  },
+  {
+    "match_id": 1575253,
+    "kickoff": "2026-12-11T19:30:00+00:00",
+    "recorded_at": "2026-12-05T08:24:51.012876+00:00",
+    "competition": "BL1",
+    "home": "Hamburger SV",
+    "away": "FC Schalke 04",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.5235,
+      "draw": 0.2303,
+      "away": 0.2462
+    }
+  },
+  {
+    "match_id": 1552847,
+    "kickoff": "2026-12-11T19:45:00+00:00",
+    "recorded_at": "2026-12-05T08:24:51.012876+00:00",
+    "competition": "FL1",
+    "home": "Auxerre",
+    "away": "Toulouse",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.3104,
+      "draw": 0.2815,
+      "away": 0.4082
     }
   }
 ]

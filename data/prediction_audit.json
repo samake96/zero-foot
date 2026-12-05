@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-04T08:40:31.859927+00:00",
+  "created_at": "2026-12-05T08:24:50.902407+00:00",
   "historical_by_competition": {
     "PD": 518,
     "FL1": 413,
@@ -8,22 +8,15 @@
     "SA": 508
   },
   "invalid_historical_rows": 0,
-  "fixture_count": 69,
-  "predictions_count": 28,
-  "excluded_count": 41,
+  "fixture_count": 82,
+  "predictions_count": 27,
+  "excluded_count": 55,
   "exclusion_reasons": {
     "unmatched_team": 20,
     "unsupported_competition": 18,
-    "outside_next_7_days": 3
+    "outside_next_7_days": 17
   },
   "exclusions": [
-    {
-      "match_id": 1550218,
-      "reason": "unmatched_team",
-      "league_id": 135,
-      "home": "Bologna",
-      "away": "AS Roma"
-    },
     {
       "match_id": 1570479,
       "reason": "unmatched_team",
@@ -284,25 +277,130 @@
       "away": "Lille"
     },
     {
-      "match_id": 1575253,
-      "reason": "outside_next_7_days",
-      "league_id": 78,
-      "home": "Hamburger SV",
-      "away": "FC Schalke 04"
-    },
-    {
       "match_id": 1550236,
-      "reason": "outside_next_7_days",
+      "reason": "unmatched_team",
       "league_id": 135,
       "home": "Udinese",
       "away": "Frosinone"
     },
     {
-      "match_id": 1552847,
+      "match_id": 1550228,
+      "reason": "outside_next_7_days",
+      "league_id": 135,
+      "home": "Cagliari",
+      "away": "Venezia"
+    },
+    {
+      "match_id": 1575250,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg"
+    },
+    {
+      "match_id": 1575251,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "VfB Stuttgart",
+      "away": "Union Berlin"
+    },
+    {
+      "match_id": 1575254,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "1. FC Köln",
+      "away": "RB Leipzig"
+    },
+    {
+      "match_id": 1575256,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "SC Paderborn 07",
+      "away": "SV Elversberg"
+    },
+    {
+      "match_id": 1557511,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Fulham",
+      "away": "Brentford"
+    },
+    {
+      "match_id": 1557513,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Ipswich",
+      "away": "Newcastle"
+    },
+    {
+      "match_id": 1557514,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Liverpool",
+      "away": "Leeds"
+    },
+    {
+      "match_id": 1552852,
       "reason": "outside_next_7_days",
       "league_id": 61,
-      "home": "Auxerre",
-      "away": "Toulouse"
+      "home": "Paris Saint Germain",
+      "away": "Paris FC"
+    },
+    {
+      "match_id": 1550233,
+      "reason": "outside_next_7_days",
+      "league_id": 135,
+      "home": "Lecce",
+      "away": "Sassuolo"
+    },
+    {
+      "match_id": 1557515,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Manchester City",
+      "away": "Chelsea"
+    },
+    {
+      "match_id": 1575249,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt"
+    },
+    {
+      "match_id": 1550229,
+      "reason": "outside_next_7_days",
+      "league_id": 135,
+      "home": "Como",
+      "away": "Bologna"
+    },
+    {
+      "match_id": 1552846,
+      "reason": "outside_next_7_days",
+      "league_id": 61,
+      "home": "Angers",
+      "away": "Strasbourg"
+    },
+    {
+      "match_id": 1552848,
+      "reason": "outside_next_7_days",
+      "league_id": 61,
+      "home": "Stade Brestois 29",
+      "away": "Estac Troyes"
+    },
+    {
+      "match_id": 1552849,
+      "reason": "outside_next_7_days",
+      "league_id": 61,
+      "home": "Le Havre",
+      "away": "Le Mans"
+    },
+    {
+      "match_id": 1552851,
+      "reason": "outside_next_7_days",
+      "league_id": 61,
+      "home": "Nice",
+      "away": "Lens"
     }
   ]
 }

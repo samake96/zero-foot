@@ -3,28 +3,6 @@
   "potentially_resolved": 0,
   "diagnosis": [
     {
-      "match_id": 1550218,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Bologna",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "AS Roma",
-        "exact_normalized_matches": [
-          "AS Roma"
-        ],
-        "model_identity_matches": [
-          "AS Roma"
-        ],
-        "found_exact": true,
-        "found_by_model": true
-      }
-    },
-    {
       "match_id": 1570479,
       "competition": "PD",
       "home": {
@@ -406,6 +384,24 @@
         ],
         "found_exact": false,
         "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1550236,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Udinese",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Frosinone",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
       }
     }
   ],
