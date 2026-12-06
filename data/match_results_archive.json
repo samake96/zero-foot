@@ -1,7 +1,7 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-06T09:59:50.702182+00:00",
-  "total": 6579,
+  "updated_at": "2026-12-06T13:07:27.405942+00:00",
+  "total": 6696,
   "matches": [
     {
       "id": 1648541,
@@ -21,6 +21,2463 @@
       "away": {
         "name": "Majestic",
         "logo": "https://media.api-sports.io/football/teams/8566.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1551505,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 371,
+        "name": "First League",
+        "country": "Macedonia"
+      },
+      "home": {
+        "name": "Aresimi",
+        "logo": "https://media.api-sports.io/football/teams/19753.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Struga",
+        "logo": "https://media.api-sports.io/football/teams/4346.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1558297,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 107,
+        "name": "I Liga",
+        "country": "Poland"
+      },
+      "home": {
+        "name": "Polonia Warszawa",
+        "logo": "https://media.api-sports.io/football/teams/16239.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Podbeskidzie",
+        "logo": "https://media.api-sports.io/football/teams/3489.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1565546,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 333,
+        "name": "Premier League",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Dynamo Kyiv",
+        "logo": "https://media.api-sports.io/football/teams/572.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "FC Kharkiv",
+        "logo": "https://media.api-sports.io/football/teams/3628.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1570857,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 435,
+        "name": "Primera División RFEF - Group 1",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Arenas Getxo",
+        "logo": "https://media.api-sports.io/football/teams/9578.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Lugo",
+        "logo": "https://media.api-sports.io/football/teams/716.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1570865,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 435,
+        "name": "Primera División RFEF - Group 1",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "UD Ourense",
+        "logo": "https://media.api-sports.io/football/teams/9617.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "CD Coria",
+        "logo": "https://media.api-sports.io/football/teams/9827.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1571240,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 436,
+        "name": "Primera División RFEF - Group 2",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Real Madrid II",
+        "logo": "https://media.api-sports.io/football/teams/9575.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Real Jaén",
+        "logo": "https://media.api-sports.io/football/teams/5274.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1572147,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 875,
+        "name": "Segunda División RFEF - Group 1",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Deportivo Alavés II",
+        "logo": "https://media.api-sports.io/football/teams/9582.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Bergantiños",
+        "logo": "https://media.api-sports.io/football/teams/9383.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1572149,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 875,
+        "name": "Segunda División RFEF - Group 1",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Gernika",
+        "logo": "https://media.api-sports.io/football/teams/5263.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Portugalete",
+        "logo": "https://media.api-sports.io/football/teams/9408.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1572153,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 875,
+        "name": "Segunda División RFEF - Group 1",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Racing Santander II",
+        "logo": "https://media.api-sports.io/football/teams/9643.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Arosa",
+        "logo": "https://media.api-sports.io/football/teams/9605.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1572460,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 876,
+        "name": "Segunda División RFEF - Group 2",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "SD Logroñés",
+        "logo": "https://media.api-sports.io/football/teams/9411.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "UD Logroñés II",
+        "logo": "https://media.api-sports.io/football/teams/9872.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1572762,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 877,
+        "name": "Segunda División RFEF - Group 3",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Mallorca II",
+        "logo": "https://media.api-sports.io/football/teams/9783.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Intercity",
+        "logo": "https://media.api-sports.io/football/teams/8160.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1572764,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 877,
+        "name": "Segunda División RFEF - Group 3",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Peña Deportiva",
+        "logo": "https://media.api-sports.io/football/teams/9405.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "La Nucía",
+        "logo": "https://media.api-sports.io/football/teams/9393.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1572766,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 877,
+        "name": "Segunda División RFEF - Group 3",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Valencia II",
+        "logo": "https://media.api-sports.io/football/teams/9594.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Atlético Baleares",
+        "logo": "https://media.api-sports.io/football/teams/9381.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1573073,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 878,
+        "name": "Segunda División RFEF - Group 4",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Tenerife II",
+        "logo": "https://media.api-sports.io/football/teams/9802.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Sanluqueño",
+        "logo": "https://media.api-sports.io/football/teams/9601.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1573371,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 879,
+        "name": "Segunda División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Albacete II",
+        "logo": "https://media.api-sports.io/football/teams/9895.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "RSD Alcalá",
+        "logo": "https://media.api-sports.io/football/teams/9714.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1573372,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 879,
+        "name": "Segunda División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "A Madrid III",
+        "logo": "https://media.api-sports.io/football/teams/26543.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Real Valladolid II",
+        "logo": "https://media.api-sports.io/football/teams/9587.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1573373,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 879,
+        "name": "Segunda División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Atlético Paso",
+        "logo": "https://media.api-sports.io/football/teams/9791.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Gimnástica Segoviana",
+        "logo": "https://media.api-sports.io/football/teams/9387.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1573377,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 879,
+        "name": "Segunda División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Navalcarnero",
+        "logo": "https://media.api-sports.io/football/teams/5271.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Calvo Sotelo",
+        "logo": "https://media.api-sports.io/football/teams/9899.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1576553,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 95,
+        "name": "Segunda Liga",
+        "country": "Portugal"
+      },
+      "home": {
+        "name": "Portimonense",
+        "logo": "https://media.api-sports.io/football/teams/216.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Felgueiras 1932",
+        "logo": "https://media.api-sports.io/football/teams/4744.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1597835,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 865,
+        "name": "Liga 3",
+        "country": "Portugal"
+      },
+      "home": {
+        "name": "CF Os Belenenses",
+        "logo": "https://media.api-sports.io/football/teams/17692.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Louletano",
+        "logo": "https://media.api-sports.io/football/teams/4758.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1598096,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 296,
+        "name": "Thai League 1",
+        "country": "Thailand"
+      },
+      "home": {
+        "name": "Chiangrai United",
+        "logo": "https://media.api-sports.io/football/teams/2771.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Ayutthaya FC",
+        "logo": "https://media.api-sports.io/football/teams/2803.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1602768,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 297,
+        "name": "Thai League 2",
+        "country": "Thailand"
+      },
+      "home": {
+        "name": "Muangthong United",
+        "logo": "https://media.api-sports.io/football/teams/2786.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Khon Kaen United",
+        "logo": "https://media.api-sports.io/football/teams/10086.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1602769,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 297,
+        "name": "Thai League 2",
+        "country": "Thailand"
+      },
+      "home": {
+        "name": "Satun",
+        "logo": "https://media.api-sports.io/football/teams/22348.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Esan Pattaya",
+        "logo": "https://media.api-sports.io/football/teams/13309.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1605966,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 460,
+        "name": "Campeonato de Portugal Prio - Group D",
+        "country": "Portugal"
+      },
+      "home": {
+        "name": "Aljustrelense",
+        "logo": "https://media.api-sports.io/football/teams/4722.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Lajense",
+        "logo": "https://media.api-sports.io/football/teams/20037.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1610673,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 410,
+        "name": "C-League",
+        "country": "Cambodia"
+      },
+      "home": {
+        "name": "Svay Rieng",
+        "logo": "https://media.api-sports.io/football/teams/5396.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Life Sihanoukville",
+        "logo": "https://media.api-sports.io/football/teams/24520.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1610675,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 410,
+        "name": "C-League",
+        "country": "Cambodia"
+      },
+      "home": {
+        "name": "Boeung Ket",
+        "logo": "https://media.api-sports.io/football/teams/5387.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Kompong Dewa",
+        "logo": "https://media.api-sports.io/football/teams/26303.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1610676,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 410,
+        "name": "C-League",
+        "country": "Cambodia"
+      },
+      "home": {
+        "name": "Phnom Penh Crown",
+        "logo": "https://media.api-sports.io/football/teams/5394.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Dangkor Senchey",
+        "logo": "https://media.api-sports.io/football/teams/21735.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1610677,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 410,
+        "name": "C-League",
+        "country": "Cambodia"
+      },
+      "home": {
+        "name": "National Defense",
+        "logo": "https://media.api-sports.io/football/teams/5391.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Kirivong Sok Sen Chey",
+        "logo": "https://media.api-sports.io/football/teams/5389.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1612821,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 439,
+        "name": "Tercera División RFEF - Group 1",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Atlético Arteixo",
+        "logo": "https://media.api-sports.io/football/teams/19650.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Silva",
+        "logo": "https://media.api-sports.io/football/teams/9615.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1612826,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 439,
+        "name": "Tercera División RFEF - Group 1",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Coruña",
+        "logo": "https://media.api-sports.io/football/teams/26534.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Sarriana",
+        "logo": "https://media.api-sports.io/football/teams/22130.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1612827,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 439,
+        "name": "Tercera División RFEF - Group 1",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Villalbés",
+        "logo": "https://media.api-sports.io/football/teams/9618.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Lalin",
+        "logo": "https://media.api-sports.io/football/teams/28095.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1613126,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 440,
+        "name": "Tercera División RFEF - Group 2",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Condal",
+        "logo": "https://media.api-sports.io/football/teams/9622.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Avilés Stadium",
+        "logo": "https://media.api-sports.io/football/teams/15333.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1613130,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 440,
+        "name": "Tercera División RFEF - Group 2",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Covadonga",
+        "logo": "https://media.api-sports.io/football/teams/9623.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "L'Entregu",
+        "logo": "https://media.api-sports.io/football/teams/9625.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1613134,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 440,
+        "name": "Tercera División RFEF - Group 2",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Ceares",
+        "logo": "https://media.api-sports.io/football/teams/9620.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Praviano",
+        "logo": "https://media.api-sports.io/football/teams/9631.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1613433,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 441,
+        "name": "Tercera División RFEF - Group 3",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Cayón",
+        "logo": "https://media.api-sports.io/football/teams/15339.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Atlético Albericia",
+        "logo": "https://media.api-sports.io/football/teams/9637.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1614048,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 443,
+        "name": "Tercera División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Martinenc",
+        "logo": "https://media.api-sports.io/football/teams/28101.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Mollerussa",
+        "logo": "https://media.api-sports.io/football/teams/18096.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1614049,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 443,
+        "name": "Tercera División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Montañesa",
+        "logo": "https://media.api-sports.io/football/teams/15345.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "L'Hospitalet",
+        "logo": "https://media.api-sports.io/football/teams/9392.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1614050,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 443,
+        "name": "Tercera División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "San Cristóbal",
+        "logo": "https://media.api-sports.io/football/teams/9678.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Atlètic Lleida",
+        "logo": "https://media.api-sports.io/football/teams/24574.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1614963,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 446,
+        "name": "Tercera División RFEF - Group 8",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Burgos Promesas",
+        "logo": "https://media.api-sports.io/football/teams/9727.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Guijuelo",
+        "logo": "https://media.api-sports.io/football/teams/9388.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1614967,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 446,
+        "name": "Tercera División RFEF - Group 8",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Palencia CF",
+        "logo": "https://media.api-sports.io/football/teams/17538.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Unionistas II",
+        "logo": "https://media.api-sports.io/football/teams/26546.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1614969,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 446,
+        "name": "Tercera División RFEF - Group 8",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "UD Santa Marta",
+        "logo": "https://media.api-sports.io/football/teams/9738.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Atlético Mansillés",
+        "logo": "https://media.api-sports.io/football/teams/17502.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1616495,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 451,
+        "name": "Tercera División RFEF - Group 13",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Cartagena LU II",
+        "logo": "https://media.api-sports.io/football/teams/17715.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Alcantarilla",
+        "logo": "https://media.api-sports.io/football/teams/20276.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1616798,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 452,
+        "name": "Tercera División RFEF - Group 14",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Castuera",
+        "logo": "https://media.api-sports.io/football/teams/22149.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Villanovense",
+        "logo": "https://media.api-sports.io/football/teams/5282.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1616801,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 452,
+        "name": "Tercera División RFEF - Group 14",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Moralo",
+        "logo": "https://media.api-sports.io/football/teams/9836.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Montijo",
+        "logo": "https://media.api-sports.io/football/teams/9835.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1616806,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 452,
+        "name": "Tercera División RFEF - Group 14",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Plasencia",
+        "logo": "https://media.api-sports.io/football/teams/9838.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Guadiana",
+        "logo": "https://media.api-sports.io/football/teams/28117.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1617719,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 455,
+        "name": "Tercera División RFEF - Group 17",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "CD Sietamo",
+        "logo": "https://media.api-sports.io/football/teams/28122.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Atlético Monzón",
+        "logo": "https://media.api-sports.io/football/teams/9878.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1618027,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 456,
+        "name": "Tercera División RFEF - Group 18",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Socuéllamos",
+        "logo": "https://media.api-sports.io/football/teams/9414.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Manchego",
+        "logo": "https://media.api-sports.io/football/teams/9905.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1629150,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 276,
+        "name": "FKF Premier League",
+        "country": "Kenya"
+      },
+      "home": {
+        "name": "3K",
+        "logo": "https://media.api-sports.io/football/teams/24667.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Mathare United",
+        "logo": "https://media.api-sports.io/football/teams/2463.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1633952,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 340,
+        "name": "V.League 1",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Phu Dong",
+        "logo": "https://media.api-sports.io/football/teams/9167.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Công An Nhân Dân",
+        "logo": "https://media.api-sports.io/football/teams/16400.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1633953,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 340,
+        "name": "V.League 1",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Song Lam Nghe An",
+        "logo": "https://media.api-sports.io/football/teams/3678.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Thanh Hóa",
+        "logo": "https://media.api-sports.io/football/teams/3680.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1635037,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 637,
+        "name": "V.League 2",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Than Quang Ninh",
+        "logo": "https://media.api-sports.io/football/teams/3679.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Binh Dinh",
+        "logo": "https://media.api-sports.io/football/teams/9160.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1635038,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 637,
+        "name": "V.League 2",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Binh Duong",
+        "logo": "https://media.api-sports.io/football/teams/3668.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Sanna Khanh Hoa",
+        "logo": "https://media.api-sports.io/football/teams/3677.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1639400,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 589,
+        "name": "Taiwan Football Premier League",
+        "country": "Chinese-Taipei"
+      },
+      "home": {
+        "name": "Kaohsiung",
+        "logo": "https://media.api-sports.io/football/teams/28419.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Taichung Futuro",
+        "logo": "https://media.api-sports.io/football/teams/12542.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1651384,
+      "kickoff": "2026-12-06T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 171,
+        "name": "FA Cup",
+        "country": "China"
+      },
+      "home": {
+        "name": "SHANGHAI SIPG",
+        "logo": "https://media.api-sports.io/football/teams/836.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "Yunnan Yukun",
+        "logo": "https://media.api-sports.io/football/teams/21265.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1551159,
+      "kickoff": "2026-12-06T10:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 172,
+        "name": "First League",
+        "country": "Bulgaria"
+      },
+      "home": {
+        "name": "Arda Kardzhali",
+        "logo": "https://media.api-sports.io/football/teams/1430.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Dunav Ruse",
+        "logo": "https://media.api-sports.io/football/teams/683.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1614047,
+      "kickoff": "2026-12-06T10:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 443,
+        "name": "Tercera División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Grama",
+        "logo": "https://media.api-sports.io/football/teams/15344.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "San Juan Atletico de Montcada",
+        "logo": "https://media.api-sports.io/football/teams/28102.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1572765,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 877,
+        "name": "Segunda División RFEF - Group 3",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Ucam Murcia",
+        "logo": "https://media.api-sports.io/football/teams/800.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Poblense",
+        "logo": "https://media.api-sports.io/football/teams/5273.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1573376,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 879,
+        "name": "Segunda División RFEF - Group 5",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Getafe II",
+        "logo": "https://media.api-sports.io/football/teams/9572.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Real Madrid III",
+        "logo": "https://media.api-sports.io/football/teams/22142.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1584487,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 203,
+        "name": "Süper Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Erzurumspor FK",
+        "logo": "https://media.api-sports.io/football/teams/1009.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "logo": "https://media.api-sports.io/football/teams/7411.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1585849,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 204,
+        "name": "1. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Batman Petrolspor",
+        "logo": "https://media.api-sports.io/football/teams/7395.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Keçiörengücü",
+        "logo": "https://media.api-sports.io/football/teams/3595.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1585855,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 204,
+        "name": "1. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Kayserispor",
+        "logo": "https://media.api-sports.io/football/teams/1001.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Bodrum FK",
+        "logo": "https://media.api-sports.io/football/teams/3583.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1601948,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 419,
+        "name": "Premyer Liqa",
+        "country": "Azerbaijan"
+      },
+      "home": {
+        "name": "Şamaxı FK",
+        "logo": "https://media.api-sports.io/football/teams/666.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Kapaz",
+        "logo": "https://media.api-sports.io/football/teams/5490.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1614352,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 444,
+        "name": "Tercera División RFEF - Group 6",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Eldense B",
+        "logo": "https://media.api-sports.io/football/teams/28103.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Crevillente",
+        "logo": "https://media.api-sports.io/football/teams/9690.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1614356,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 444,
+        "name": "Tercera División RFEF - Group 6",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Torrellano",
+        "logo": "https://media.api-sports.io/football/teams/17559.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "SC Torrevieja",
+        "logo": "https://media.api-sports.io/football/teams/28104.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1614661,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 445,
+        "name": "Tercera División RFEF - Group 7",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "RC Alcobendas",
+        "logo": "https://media.api-sports.io/football/teams/28105.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Fuenlabrada",
+        "logo": "https://media.api-sports.io/football/teams/4906.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1629757,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 392,
+        "name": "Challenge League",
+        "country": "Malta"
+      },
+      "home": {
+        "name": "Victoria Hotspurs",
+        "logo": "https://media.api-sports.io/football/teams/16541.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Zebbug Rangers",
+        "logo": "https://media.api-sports.io/football/teams/4614.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1637008,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 494,
+        "name": "Super League 2",
+        "country": "Greece"
+      },
+      "home": {
+        "name": "Niki Volos",
+        "logo": "https://media.api-sports.io/football/teams/5056.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Marko",
+        "logo": "https://media.api-sports.io/football/teams/12403.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1639399,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 589,
+        "name": "Taiwan Football Premier League",
+        "country": "Chinese-Taipei"
+      },
+      "home": {
+        "name": "Tainan City",
+        "logo": "https://media.api-sports.io/football/teams/12543.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "AC Taipei",
+        "logo": "https://media.api-sports.io/football/teams/18841.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1640900,
+      "kickoff": "2026-12-06T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 734,
+        "name": "Diski Challenge",
+        "country": "South-Africa"
+      },
+      "home": {
+        "name": "Orlando Pirates U23",
+        "logo": "https://media.api-sports.io/football/teams/15995.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Mamelodi Sundowns U23",
+        "logo": "https://media.api-sports.io/football/teams/15993.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1569454,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 705,
+        "name": "Campionato Primavera - 1",
+        "country": "Italy"
+      },
+      "home": {
+        "name": "Milan U20",
+        "logo": "https://media.api-sports.io/football/teams/24737.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Genoa U20",
+        "logo": "https://media.api-sports.io/football/teams/24732.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1569460,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 705,
+        "name": "Campionato Primavera - 1",
+        "country": "Italy"
+      },
+      "home": {
+        "name": "Lecce U20",
+        "logo": "https://media.api-sports.io/football/teams/24736.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Albinoleffe U20",
+        "logo": "https://media.api-sports.io/football/teams/27903.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1581961,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 334,
+        "name": "Persha Liga",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Chernihiv",
+        "logo": "https://media.api-sports.io/football/teams/14433.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Kolos Kovalivka II",
+        "logo": "https://media.api-sports.io/football/teams/24585.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1590497,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 552,
+        "name": "3. Lig - Group 1",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Fatsa Belediyespor",
+        "logo": "https://media.api-sports.io/football/teams/7404.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Gölcükspor",
+        "logo": "https://media.api-sports.io/football/teams/7405.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1590501,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 552,
+        "name": "3. Lig - Group 1",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Pazarspor",
+        "logo": "https://media.api-sports.io/football/teams/7420.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Yalova Yeşilovaspor",
+        "logo": "https://media.api-sports.io/football/teams/24957.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1590502,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 552,
+        "name": "3. Lig - Group 1",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Tokat Bld Plevnespor",
+        "logo": "https://media.api-sports.io/football/teams/21035.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Karadeniz Ereğli BSK",
+        "logo": "https://media.api-sports.io/football/teams/13369.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1590503,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 552,
+        "name": "3. Lig - Group 1",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Zonguldak Kömürspor",
+        "logo": "https://media.api-sports.io/football/teams/3611.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Orduspor 1967",
+        "logo": "https://media.api-sports.io/football/teams/17261.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1590805,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 553,
+        "name": "3. Lig - Group 2",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Anadolu Üniversitesi",
+        "logo": "https://media.api-sports.io/football/teams/21997.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Altay",
+        "logo": "https://media.api-sports.io/football/teams/3566.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591107,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 554,
+        "name": "3. Lig - Group 3",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Adana Adaletgucu",
+        "logo": "https://media.api-sports.io/football/teams/27999.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Yeni Mersin Idmanyurdu",
+        "logo": "https://media.api-sports.io/football/teams/6546.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1591108,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 554,
+        "name": "3. Lig - Group 3",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Bitlis Özgüzelderespor",
+        "logo": "https://media.api-sports.io/football/teams/6513.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Yozgat Bld Bozokspor",
+        "logo": "https://media.api-sports.io/football/teams/22448.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591110,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 554,
+        "name": "3. Lig - Group 3",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Karaman FK",
+        "logo": "https://media.api-sports.io/football/teams/6526.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Osmaniyespor",
+        "logo": "https://media.api-sports.io/football/teams/7418.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591111,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 554,
+        "name": "3. Lig - Group 3",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Kırşehir Belediyespor",
+        "logo": "https://media.api-sports.io/football/teams/6341.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Kırıkkale Büyük Anadolu",
+        "logo": "https://media.api-sports.io/football/teams/6531.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591112,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 554,
+        "name": "3. Lig - Group 3",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Mazıdağı Fosfatspor",
+        "logo": "https://media.api-sports.io/football/teams/20295.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Yeşilyurt Belediyespor",
+        "logo": "https://media.api-sports.io/football/teams/6541.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591113,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 554,
+        "name": "3. Lig - Group 3",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Niğde Belediyesispor",
+        "logo": "https://media.api-sports.io/football/teams/22445.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Diyarbekirspor",
+        "logo": "https://media.api-sports.io/football/teams/7398.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591114,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 554,
+        "name": "3. Lig - Group 3",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Silifke Belediyespor",
+        "logo": "https://media.api-sports.io/football/teams/21998.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Adanaspor",
+        "logo": "https://media.api-sports.io/football/teams/3564.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591415,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 205,
+        "name": "2. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Ankaraspor",
+        "logo": "https://media.api-sports.io/football/teams/780.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Arnavutköy Belediyespor",
+        "logo": "https://media.api-sports.io/football/teams/15101.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1591416,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 205,
+        "name": "2. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Güzide Gebzespor",
+        "logo": "https://media.api-sports.io/football/teams/6511.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Aliağa FAŞ",
+        "logo": "https://media.api-sports.io/football/teams/21993.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591419,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 205,
+        "name": "2. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Muş Sport Klübü",
+        "logo": "https://media.api-sports.io/football/teams/6536.png",
+        "goals": 7
+      },
+      "away": {
+        "name": "Isparta 32 Spor",
+        "logo": "https://media.api-sports.io/football/teams/6523.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1591420,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 205,
+        "name": "2. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Sebat Gençlikspor",
+        "logo": "https://media.api-sports.io/football/teams/22010.png",
+        "goals": 6
+      },
+      "away": {
+        "name": "Hatayspor",
+        "logo": "https://media.api-sports.io/football/teams/3575.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591707,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 205,
+        "name": "2. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Ankara Demirspor",
+        "logo": "https://media.api-sports.io/football/teams/3581.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Serik Spor",
+        "logo": "https://media.api-sports.io/football/teams/7421.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1591709,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 205,
+        "name": "2. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "İskenderunspor",
+        "logo": "https://media.api-sports.io/football/teams/7403.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "1461 Trabzon FK",
+        "logo": "https://media.api-sports.io/football/teams/6340.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1591711,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 205,
+        "name": "2. Lig",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Kütahyaspor",
+        "logo": "https://media.api-sports.io/football/teams/11092.png",
+        "goals": 2
+      },
+      "away": {
+        "name": " Kahramanmaraş İstiklal Spor",
+        "logo": "https://media.api-sports.io/football/teams/24601.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1595866,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 488,
+        "name": "U19 Bundesliga",
+        "country": "Germany"
+      },
+      "home": {
+        "name": "Energie Cottbus U19",
+        "logo": "https://media.api-sports.io/football/teams/10253.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Hertha BSC U19",
+        "logo": "https://media.api-sports.io/football/teams/7954.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1595868,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 488,
+        "name": "U19 Bundesliga",
+        "country": "Germany"
+      },
+      "home": {
+        "name": "Fortuna Düsseldorf U19",
+        "logo": "https://media.api-sports.io/football/teams/10254.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Schalke 04 U19",
+        "logo": "https://media.api-sports.io/football/teams/7967.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1595869,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 488,
+        "name": "U19 Bundesliga",
+        "country": "Germany"
+      },
+      "home": {
+        "name": "Elversberg U19",
+        "logo": "https://media.api-sports.io/football/teams/15740.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Saarbrücken U19",
+        "logo": "https://media.api-sports.io/football/teams/14031.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1595877,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 488,
+        "name": "U19 Bundesliga",
+        "country": "Germany"
+      },
+      "home": {
+        "name": "Mainz 05 U19",
+        "logo": "https://media.api-sports.io/football/teams/10268.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Darmstadt 98 U19",
+        "logo": "https://media.api-sports.io/football/teams/14028.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1595880,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 488,
+        "name": "U19 Bundesliga",
+        "country": "Germany"
+      },
+      "home": {
+        "name": "RW Oberhausen U19",
+        "logo": "https://media.api-sports.io/football/teams/10271.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "MSV Duisburg U19",
+        "logo": "https://media.api-sports.io/football/teams/10266.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1602578,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 284,
+        "name": "Liga II",
+        "country": "Romania"
+      },
+      "home": {
+        "name": "FC Bacau",
+        "logo": "https://media.api-sports.io/football/teams/22000.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Chindia Targoviste",
+        "logo": "https://media.api-sports.io/football/teams/2586.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1620444,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 580,
+        "name": "Gamma Ethniki - Group 5",
+        "country": "Greece"
+      },
+      "home": {
+        "name": "Nea Artaki",
+        "logo": "https://media.api-sports.io/football/teams/6312.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Diagoras Agias",
+        "logo": "https://media.api-sports.io/football/teams/28160.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1623176,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 312,
+        "name": "1a Divisió",
+        "country": "Andorra"
+      },
+      "home": {
+        "name": "Esperança d'Andorra",
+        "logo": "https://media.api-sports.io/football/teams/19195.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Atlètic Club d'Escaldes",
+        "logo": "https://media.api-sports.io/football/teams/3345.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1629505,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1240,
+        "name": "U19 league",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Genclerbirligi U19",
+        "logo": "https://media.api-sports.io/football/teams/28247.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "Eyupspor U19",
+        "logo": "https://media.api-sports.io/football/teams/28244.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1635036,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 637,
+        "name": "V.League 2",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Ho Chi Minh",
+        "logo": "https://media.api-sports.io/football/teams/3672.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Dong Thap",
+        "logo": "https://media.api-sports.io/football/teams/9164.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1640899,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 734,
+        "name": "Diski Challenge",
+        "country": "South-Africa"
+      },
+      "home": {
+        "name": "Durban City U23",
+        "logo": "https://media.api-sports.io/football/teams/15994.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "AmaZulu U23",
+        "logo": "https://media.api-sports.io/football/teams/15985.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1648813,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 393,
+        "name": "Premier League",
+        "country": "Malta"
+      },
+      "home": {
+        "name": "Gzira United",
+        "logo": "https://media.api-sports.io/football/teams/2264.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Birkirkara",
+        "logo": "https://media.api-sports.io/football/teams/2277.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1650216,
+      "kickoff": "2026-12-06T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1199,
+        "name": "League Cup",
+        "country": "Hong-Kong"
+      },
+      "home": {
+        "name": "Eastern",
+        "logo": "https://media.api-sports.io/football/teams/4451.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Shatin",
+        "logo": "https://media.api-sports.io/football/teams/4471.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1566447,
+      "kickoff": "2026-12-06T09:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 745,
+        "name": "Oberliga - Hamburg",
+        "country": "Germany"
+      },
+      "home": {
+        "name": "HEBC",
+        "logo": "https://media.api-sports.io/football/teams/16078.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Concordia",
+        "logo": "https://media.api-sports.io/football/teams/16085.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1567973,
+      "kickoff": "2026-12-06T09:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 219,
+        "name": "2. Liga",
+        "country": "Austria"
+      },
+      "home": {
+        "name": "Austria Vienna (Am)",
+        "logo": "https://media.api-sports.io/football/teams/2860.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Admira Wacker",
+        "logo": "https://media.api-sports.io/football/teams/1023.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1634874,
+      "kickoff": "2026-12-06T09:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 588,
+        "name": "National League",
+        "country": "Myanmar"
+      },
+      "home": {
+        "name": "Yadanarbon",
+        "logo": "https://media.api-sports.io/football/teams/8017.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Shan United",
+        "logo": "https://media.api-sports.io/football/teams/8015.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1654240,
+      "kickoff": "2026-12-06T09:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 369,
+        "name": "Super League",
+        "country": "Uzbekistan"
+      },
+      "home": {
+        "name": "Surkhon",
+        "logo": "https://media.api-sports.io/football/teams/4225.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Kokand-1912",
+        "logo": "https://media.api-sports.io/football/teams/4212.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1577620,
+      "kickoff": "2026-12-06T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 236,
+        "name": "First League",
+        "country": "Russia"
+      },
+      "home": {
+        "name": "Enisey",
+        "logo": "https://media.api-sports.io/football/teams/1089.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Ural",
+        "logo": "https://media.api-sports.io/football/teams/1084.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1620564,
+      "kickoff": "2026-12-06T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 581,
+        "name": "Gamma Ethniki - Group 6",
+        "country": "Greece"
+      },
+      "home": {
+        "name": "Pallixouriakos",
+        "logo": "https://media.api-sports.io/football/teams/5060.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Plataria",
+        "logo": "https://media.api-sports.io/football/teams/28164.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1634871,
+      "kickoff": "2026-12-06T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 588,
+        "name": "National League",
+        "country": "Myanmar"
+      },
+      "home": {
+        "name": "Myawady",
+        "logo": "https://media.api-sports.io/football/teams/19048.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Ayeyawady United",
+        "logo": "https://media.api-sports.io/football/teams/12523.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1642663,
+      "kickoff": "2026-12-06T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 693,
+        "name": "Gamma Ethniki - Group 9",
+        "country": "Greece"
+      },
+      "home": {
+        "name": "AE Mykonos",
+        "logo": "https://media.api-sports.io/football/teams/18057.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Acharnaikos",
+        "logo": "https://media.api-sports.io/football/teams/2086.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1622860,
+      "kickoff": "2026-12-06T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 274,
+        "name": "Liga 1",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persebaya Surabaya",
+        "logo": "https://media.api-sports.io/football/teams/2446.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Persib Bandung",
+        "logo": "https://media.api-sports.io/football/teams/2445.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1637731,
+      "kickoff": "2026-12-06T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 275,
+        "name": "Liga 2",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "PSBS Biak Numfor",
+        "logo": "https://media.api-sports.io/football/teams/4232.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Dejan",
+        "logo": "https://media.api-sports.io/football/teams/24994.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1637732,
+      "kickoff": "2026-12-06T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 275,
+        "name": "Liga 2",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Deltras",
+        "logo": "https://media.api-sports.io/football/teams/15771.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Persipura Jayapura",
+        "logo": "https://media.api-sports.io/football/teams/2440.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1637734,
+      "kickoff": "2026-12-06T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 275,
+        "name": "Liga 2",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "PSMS Medan",
+        "logo": "https://media.api-sports.io/football/teams/2447.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Bekasi City",
+        "logo": "https://media.api-sports.io/football/teams/11133.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1637735,
+      "kickoff": "2026-12-06T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 275,
+        "name": "Liga 2",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Semen Padang",
+        "logo": "https://media.api-sports.io/football/teams/2456.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Persikad Depok FC",
+        "logo": "https://media.api-sports.io/football/teams/26646.png",
         "goals": 1
       }
     },
