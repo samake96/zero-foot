@@ -1,737 +1,17 @@
 {
   "source": "ZEROFOOT",
-  "created_at": "2026-12-05T08:24:50.902407+00:00",
+  "created_at": "2026-12-06T08:22:12.887019+00:00",
   "model": "poisson_v33_prototype",
   "warning": "Experimental forecasts based on available historical data, not validated for future betting or guaranteed returns.",
   "input_matches": 82,
   "historical_matches": 2344,
-  "predictions_count": 27,
+  "predictions_count": 23,
   "skipped": {
-    "unmatched_team": 20,
+    "unmatched_team": 16,
     "unsupported_competition": 18,
-    "outside_next_7_days": 17
+    "outside_next_7_days": 25
   },
   "predictions": [
-    {
-      "match_id": 1557500,
-      "kickoff": "2026-12-05T12:30:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "probabilities_1x2": {
-        "home": 0.3491,
-        "draw": 0.2287,
-        "away": 0.4222
-      },
-      "expected_goals": {
-        "home": 1.572,
-        "away": 1.746
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Liverpool",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.572,
-            "away": 1.746,
-            "text_fr": "Buts attendus selon le modele : 1.57 pour Chelsea, 1.75 pour Liverpool.",
-            "text_en": "Model expected goals: Chelsea 1.57, Liverpool 1.75."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Chelsea et 25 matchs a l'exterieur de Liverpool.",
-            "text_en": "Statistical sample: 25 home games for Chelsea and 25 away games for Liverpool."
-          }
-        ],
-        "opinion_fr": "Notre avis : Liverpool. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Liverpool to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1575241,
-      "kickoff": "2026-12-05T14:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "Bayer Leverkusen",
-      "away": "Borussia Mönchengladbach",
-      "probabilities_1x2": {
-        "home": 0.6826,
-        "draw": 0.1769,
-        "away": 0.1405
-      },
-      "expected_goals": {
-        "home": 2.393,
-        "away": 0.997
-      },
-      "historical_samples": {
-        "home": 22,
-        "away": 23
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Bayer Leverkusen",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 2.393,
-            "away": 0.997,
-            "text_fr": "Buts attendus selon le modele : 2.39 pour Bayer Leverkusen, 1.00 pour Borussia Mönchengladbach.",
-            "text_en": "Model expected goals: Bayer Leverkusen 2.39, Borussia Mönchengladbach 1.00."
-          },
-          {
-            "type": "historical_samples",
-            "home": 22,
-            "away": 23,
-            "text_fr": "Base statistique : 22 matchs a domicile de Bayer Leverkusen et 23 matchs a l'exterieur de Borussia Mönchengladbach.",
-            "text_en": "Statistical sample: 22 home games for Bayer Leverkusen and 23 away games for Borussia Mönchengladbach."
-          }
-        ],
-        "opinion_fr": "Notre avis : Bayer Leverkusen. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Bayer Leverkusen to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1575242,
-      "kickoff": "2026-12-05T14:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "1899 Hoffenheim",
-      "probabilities_1x2": {
-        "home": 0.5261,
-        "draw": 0.2124,
-        "away": 0.2615
-      },
-      "expected_goals": {
-        "home": 2.064,
-        "away": 1.411
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 22
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "SC Freiburg",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 2.064,
-            "away": 1.411,
-            "text_fr": "Buts attendus selon le modele : 2.06 pour SC Freiburg, 1.41 pour 1899 Hoffenheim.",
-            "text_en": "Model expected goals: SC Freiburg 2.06, 1899 Hoffenheim 1.41."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 22,
-            "text_fr": "Base statistique : 23 matchs a domicile de SC Freiburg et 22 matchs a l'exterieur de 1899 Hoffenheim.",
-            "text_en": "Statistical sample: 23 home games for SC Freiburg and 22 away games for 1899 Hoffenheim."
-          }
-        ],
-        "opinion_fr": "Notre avis : SC Freiburg. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: SC Freiburg to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1575244,
-      "kickoff": "2026-12-05T14:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "1. FC Köln",
-      "probabilities_1x2": {
-        "home": 0.4861,
-        "draw": 0.2385,
-        "away": 0.2755
-      },
-      "expected_goals": {
-        "home": 1.706,
-        "away": 1.228
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 22
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "FC Augsburg",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.706,
-            "away": 1.228,
-            "text_fr": "Buts attendus selon le modele : 1.71 pour FC Augsburg, 1.23 pour 1. FC Köln.",
-            "text_en": "Model expected goals: FC Augsburg 1.71, 1. FC Köln 1.23."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 22,
-            "text_fr": "Base statistique : 23 matchs a domicile de FC Augsburg et 22 matchs a l'exterieur de 1. FC Köln.",
-            "text_en": "Statistical sample: 23 home games for FC Augsburg and 22 away games for 1. FC Köln."
-          }
-        ],
-        "opinion_fr": "Notre avis : FC Augsburg. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: FC Augsburg to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1575245,
-      "kickoff": "2026-12-05T14:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "Union Berlin",
-      "away": "Hamburger SV",
-      "probabilities_1x2": {
-        "home": 0.5181,
-        "draw": 0.2391,
-        "away": 0.2428
-      },
-      "expected_goals": {
-        "home": 1.711,
-        "away": 1.094
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 23
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Union Berlin",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.711,
-            "away": 1.094,
-            "text_fr": "Buts attendus selon le modele : 1.71 pour Union Berlin, 1.09 pour Hamburger SV.",
-            "text_en": "Model expected goals: Union Berlin 1.71, Hamburger SV 1.09."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 23,
-            "text_fr": "Base statistique : 23 matchs a domicile de Union Berlin et 23 matchs a l'exterieur de Hamburger SV.",
-            "text_en": "Statistical sample: 23 home games for Union Berlin and 23 away games for Hamburger SV."
-          }
-        ],
-        "opinion_fr": "Notre avis : Union Berlin. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Union Berlin to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1557497,
-      "kickoff": "2026-12-05T15:00:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "probabilities_1x2": {
-        "home": 0.5046,
-        "draw": 0.2464,
-        "away": 0.249
-      },
-      "expected_goals": {
-        "home": 1.632,
-        "away": 1.07
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Aston Villa",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.632,
-            "away": 1.07,
-            "text_fr": "Buts attendus selon le modele : 1.63 pour Aston Villa, 1.07 pour Crystal Palace.",
-            "text_en": "Model expected goals: Aston Villa 1.63, Crystal Palace 1.07."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Aston Villa et 25 matchs a l'exterieur de Crystal Palace.",
-            "text_en": "Statistical sample: 25 home games for Aston Villa and 25 away games for Crystal Palace."
-          }
-        ],
-        "opinion_fr": "Notre avis : Aston Villa. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Aston Villa to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1557498,
-      "kickoff": "2026-12-05T15:00:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Bournemouth",
-      "away": "Hull City",
-      "probabilities_1x2": {
-        "home": 0.4708,
-        "draw": 0.2659,
-        "away": 0.2633
-      },
-      "expected_goals": {
-        "home": 1.438,
-        "away": 1.003
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 6
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Bournemouth",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.438,
-            "away": 1.003,
-            "text_fr": "Buts attendus selon le modele : 1.44 pour Bournemouth, 1.00 pour Hull City.",
-            "text_en": "Model expected goals: Bournemouth 1.44, Hull City 1.00."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 6,
-            "text_fr": "Base statistique : 25 matchs a domicile de Bournemouth et 6 matchs a l'exterieur de Hull City.",
-            "text_en": "Statistical sample: 25 home games for Bournemouth and 6 away games for Hull City."
-          }
-        ],
-        "opinion_fr": "Notre avis : Bournemouth. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Bournemouth to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1552838,
-      "kickoff": "2026-12-05T16:15:00+00:00",
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Lille",
-      "away": "Auxerre",
-      "probabilities_1x2": {
-        "home": 0.5576,
-        "draw": 0.2422,
-        "away": 0.2003
-      },
-      "expected_goals": {
-        "home": 1.675,
-        "away": 0.896
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 23
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Lille",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.675,
-            "away": 0.896,
-            "text_fr": "Buts attendus selon le modele : 1.68 pour Lille, 0.90 pour Auxerre.",
-            "text_en": "Model expected goals: Lille 1.68, Auxerre 0.90."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 23,
-            "text_fr": "Base statistique : 23 matchs a domicile de Lille et 23 matchs a l'exterieur de Auxerre.",
-            "text_en": "Statistical sample: 23 home games for Lille and 23 away games for Auxerre."
-          }
-        ],
-        "opinion_fr": "Notre avis : Lille. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Lille to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1557505,
-      "kickoff": "2026-12-05T17:30:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Nottingham Forest",
-      "away": "Brighton",
-      "probabilities_1x2": {
-        "home": 0.3135,
-        "draw": 0.2819,
-        "away": 0.4046
-      },
-      "expected_goals": {
-        "home": 1.06,
-        "away": 1.244
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Brighton",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.06,
-            "away": 1.244,
-            "text_fr": "Buts attendus selon le modele : 1.06 pour Nottingham Forest, 1.24 pour Brighton.",
-            "text_en": "Model expected goals: Nottingham Forest 1.06, Brighton 1.24."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Nottingham Forest et 25 matchs a l'exterieur de Brighton.",
-            "text_en": "Statistical sample: 25 home games for Nottingham Forest and 25 away games for Brighton."
-          }
-        ],
-        "opinion_fr": "Notre avis : Brighton. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Brighton to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1570482,
-      "kickoff": "2026-12-05T17:30:00+00:00",
-      "competition": "PD",
-      "league": "La Liga",
-      "home": "Villarreal",
-      "away": "Real Sociedad",
-      "probabilities_1x2": {
-        "home": 0.6069,
-        "draw": 0.1951,
-        "away": 0.198
-      },
-      "expected_goals": {
-        "home": 2.275,
-        "away": 1.238
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Villarreal",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 2.275,
-            "away": 1.238,
-            "text_fr": "Buts attendus selon le modele : 2.27 pour Villarreal, 1.24 pour Real Sociedad.",
-            "text_en": "Model expected goals: Villarreal 2.27, Real Sociedad 1.24."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 26,
-            "text_fr": "Base statistique : 25 matchs a domicile de Villarreal et 26 matchs a l'exterieur de Real Sociedad.",
-            "text_en": "Statistical sample: 25 home games for Villarreal and 26 away games for Real Sociedad."
-          }
-        ],
-        "opinion_fr": "Notre avis : Villarreal. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Villarreal to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1575243,
-      "kickoff": "2026-12-05T17:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "Werder Bremen",
-      "probabilities_1x2": {
-        "home": 0.4645,
-        "draw": 0.2402,
-        "away": 0.2953
-      },
-      "expected_goals": {
-        "home": 1.67,
-        "away": 1.286
-      },
-      "historical_samples": {
-        "home": 22,
-        "away": 22
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Eintracht Frankfurt",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.67,
-            "away": 1.286,
-            "text_fr": "Buts attendus selon le modele : 1.67 pour Eintracht Frankfurt, 1.29 pour Werder Bremen.",
-            "text_en": "Model expected goals: Eintracht Frankfurt 1.67, Werder Bremen 1.29."
-          },
-          {
-            "type": "historical_samples",
-            "home": 22,
-            "away": 22,
-            "text_fr": "Base statistique : 22 matchs a domicile de Eintracht Frankfurt et 22 matchs a l'exterieur de Werder Bremen.",
-            "text_en": "Statistical sample: 22 home games for Eintracht Frankfurt and 22 away games for Werder Bremen."
-          }
-        ],
-        "opinion_fr": "Notre avis : Eintracht Frankfurt. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Eintracht Frankfurt to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1550225,
-      "kickoff": "2026-12-05T19:45:00+00:00",
-      "competition": "SA",
-      "league": "Serie A",
-      "home": "Napoli",
-      "away": "Lecce",
-      "probabilities_1x2": {
-        "home": 0.6031,
-        "draw": 0.2322,
-        "away": 0.1647
-      },
-      "expected_goals": {
-        "home": 1.747,
-        "away": 0.784
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Napoli",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.747,
-            "away": 0.784,
-            "text_fr": "Buts attendus selon le modele : 1.75 pour Napoli, 0.78 pour Lecce.",
-            "text_en": "Model expected goals: Napoli 1.75, Lecce 0.78."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 26,
-            "text_fr": "Base statistique : 25 matchs a domicile de Napoli et 26 matchs a l'exterieur de Lecce.",
-            "text_en": "Statistical sample: 25 home games for Napoli and 26 away games for Lecce."
-          }
-        ],
-        "opinion_fr": "Notre avis : Napoli. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Napoli to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1552837,
-      "kickoff": "2026-12-05T19:45:00+00:00",
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Lens",
-      "away": "Le Havre",
-      "probabilities_1x2": {
-        "home": 0.6638,
-        "draw": 0.2025,
-        "away": 0.1337
-      },
-      "expected_goals": {
-        "home": 2.007,
-        "away": 0.768
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 22
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Lens",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 2.007,
-            "away": 0.768,
-            "text_fr": "Buts attendus selon le modele : 2.01 pour Lens, 0.77 pour Le Havre.",
-            "text_en": "Model expected goals: Lens 2.01, Le Havre 0.77."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 22,
-            "text_fr": "Base statistique : 23 matchs a domicile de Lens et 22 matchs a l'exterieur de Le Havre.",
-            "text_en": "Statistical sample: 23 home games for Lens and 22 away games for Le Havre."
-          }
-        ],
-        "opinion_fr": "Notre avis : Lens. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Lens to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1552841,
-      "kickoff": "2026-12-05T19:45:00+00:00",
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Paris FC",
-      "away": "Le Mans",
-      "probabilities_1x2": {
-        "home": 0.5236,
-        "draw": 0.2147,
-        "away": 0.2617
-      },
-      "expected_goals": {
-        "home": 2.028,
-        "away": 1.388
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 6
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Paris FC",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 2.028,
-            "away": 1.388,
-            "text_fr": "Buts attendus selon le modele : 2.03 pour Paris FC, 1.39 pour Le Mans.",
-            "text_en": "Model expected goals: Paris FC 2.03, Le Mans 1.39."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 6,
-            "text_fr": "Base statistique : 23 matchs a domicile de Paris FC et 6 matchs a l'exterieur de Le Mans.",
-            "text_en": "Statistical sample: 23 home games for Paris FC and 6 away games for Le Mans."
-          }
-        ],
-        "opinion_fr": "Notre avis : Paris FC. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Paris FC to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1557499,
-      "kickoff": "2026-12-05T20:00:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Brentford",
-      "away": "Manchester City",
-      "probabilities_1x2": {
-        "home": 0.3972,
-        "draw": 0.2511,
-        "away": 0.3517
-      },
-      "expected_goals": {
-        "home": 1.463,
-        "away": 1.363
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Brentford",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.463,
-            "away": 1.363,
-            "text_fr": "Buts attendus selon le modele : 1.46 pour Brentford, 1.36 pour Manchester City.",
-            "text_en": "Model expected goals: Brentford 1.46, Manchester City 1.36."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Brentford et 25 matchs a l'exterieur de Manchester City.",
-            "text_en": "Statistical sample: 25 home games for Brentford and 25 away games for Manchester City."
-          }
-        ],
-        "opinion_fr": "Notre avis : Brentford. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Brentford to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
     {
       "match_id": 1557501,
       "kickoff": "2026-12-06T14:00:00+00:00",
@@ -1302,6 +582,534 @@
         ],
         "opinion_fr": "Notre avis : Toulouse. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
         "opinion_en": "Our view: Toulouse to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1550228,
+      "kickoff": "2026-12-12T14:00:00+00:00",
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Cagliari",
+      "away": "Venezia",
+      "probabilities_1x2": {
+        "home": 0.5125,
+        "draw": 0.2663,
+        "away": 0.2212
+      },
+      "expected_goals": {
+        "home": 1.46,
+        "away": 0.858
+      },
+      "historical_samples": {
+        "home": 24,
+        "away": 6
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Cagliari",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.46,
+            "away": 0.858,
+            "text_fr": "Buts attendus selon le modele : 1.46 pour Cagliari, 0.86 pour Venezia.",
+            "text_en": "Model expected goals: Cagliari 1.46, Venezia 0.86."
+          },
+          {
+            "type": "historical_samples",
+            "home": 24,
+            "away": 6,
+            "text_fr": "Base statistique : 24 matchs a domicile de Cagliari et 6 matchs a l'exterieur de Venezia.",
+            "text_en": "Statistical sample: 24 home games for Cagliari and 6 away games for Venezia."
+          }
+        ],
+        "opinion_fr": "Notre avis : Cagliari. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Cagliari to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1575250,
+      "kickoff": "2026-12-12T14:30:00+00:00",
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "probabilities_1x2": {
+        "home": 0.6389,
+        "draw": 0.1884,
+        "away": 0.1726
+      },
+      "expected_goals": {
+        "home": 2.319,
+        "away": 1.132
+      },
+      "historical_samples": {
+        "home": 23,
+        "away": 22
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Borussia Dortmund",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 2.319,
+            "away": 1.132,
+            "text_fr": "Buts attendus selon le modele : 2.32 pour Borussia Dortmund, 1.13 pour FC Augsburg.",
+            "text_en": "Model expected goals: Borussia Dortmund 2.32, FC Augsburg 1.13."
+          },
+          {
+            "type": "historical_samples",
+            "home": 23,
+            "away": 22,
+            "text_fr": "Base statistique : 23 matchs a domicile de Borussia Dortmund et 22 matchs a l'exterieur de FC Augsburg.",
+            "text_en": "Statistical sample: 23 home games for Borussia Dortmund and 22 away games for FC Augsburg."
+          }
+        ],
+        "opinion_fr": "Notre avis : Borussia Dortmund. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Borussia Dortmund to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1575251,
+      "kickoff": "2026-12-12T14:30:00+00:00",
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "VfB Stuttgart",
+      "away": "Union Berlin",
+      "probabilities_1x2": {
+        "home": 0.6493,
+        "draw": 0.2039,
+        "away": 0.1468
+      },
+      "expected_goals": {
+        "home": 2.024,
+        "away": 0.841
+      },
+      "historical_samples": {
+        "home": 22,
+        "away": 22
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "VfB Stuttgart",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 2.024,
+            "away": 0.841,
+            "text_fr": "Buts attendus selon le modele : 2.02 pour VfB Stuttgart, 0.84 pour Union Berlin.",
+            "text_en": "Model expected goals: VfB Stuttgart 2.02, Union Berlin 0.84."
+          },
+          {
+            "type": "historical_samples",
+            "home": 22,
+            "away": 22,
+            "text_fr": "Base statistique : 22 matchs a domicile de VfB Stuttgart et 22 matchs a l'exterieur de Union Berlin.",
+            "text_en": "Statistical sample: 22 home games for VfB Stuttgart and 22 away games for Union Berlin."
+          }
+        ],
+        "opinion_fr": "Notre avis : VfB Stuttgart. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: VfB Stuttgart to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1575254,
+      "kickoff": "2026-12-12T14:30:00+00:00",
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "1. FC Köln",
+      "away": "RB Leipzig",
+      "probabilities_1x2": {
+        "home": 0.4101,
+        "draw": 0.2243,
+        "away": 0.3656
+      },
+      "expected_goals": {
+        "home": 1.779,
+        "away": 1.671
+      },
+      "historical_samples": {
+        "home": 23,
+        "away": 23
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "1. FC Köln",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.779,
+            "away": 1.671,
+            "text_fr": "Buts attendus selon le modele : 1.78 pour 1. FC Köln, 1.67 pour RB Leipzig.",
+            "text_en": "Model expected goals: 1. FC Köln 1.78, RB Leipzig 1.67."
+          },
+          {
+            "type": "historical_samples",
+            "home": 23,
+            "away": 23,
+            "text_fr": "Base statistique : 23 matchs a domicile de 1. FC Köln et 23 matchs a l'exterieur de RB Leipzig.",
+            "text_en": "Statistical sample: 23 home games for 1. FC Köln and 23 away games for RB Leipzig."
+          }
+        ],
+        "opinion_fr": "Notre avis : 1. FC Köln. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: 1. FC Köln to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557511,
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Fulham",
+      "away": "Brentford",
+      "probabilities_1x2": {
+        "home": 0.4417,
+        "draw": 0.2503,
+        "away": 0.308
+      },
+      "expected_goals": {
+        "home": 1.542,
+        "away": 1.247
+      },
+      "historical_samples": {
+        "home": 25,
+        "away": 25
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Fulham",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.542,
+            "away": 1.247,
+            "text_fr": "Buts attendus selon le modele : 1.54 pour Fulham, 1.25 pour Brentford.",
+            "text_en": "Model expected goals: Fulham 1.54, Brentford 1.25."
+          },
+          {
+            "type": "historical_samples",
+            "home": 25,
+            "away": 25,
+            "text_fr": "Base statistique : 25 matchs a domicile de Fulham et 25 matchs a l'exterieur de Brentford.",
+            "text_en": "Statistical sample: 25 home games for Fulham and 25 away games for Brentford."
+          }
+        ],
+        "opinion_fr": "Notre avis : Fulham. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Fulham to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557514,
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Leeds",
+      "probabilities_1x2": {
+        "home": 0.5481,
+        "draw": 0.2373,
+        "away": 0.2146
+      },
+      "expected_goals": {
+        "home": 1.729,
+        "away": 0.987
+      },
+      "historical_samples": {
+        "home": 25,
+        "away": 25
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Liverpool",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.729,
+            "away": 0.987,
+            "text_fr": "Buts attendus selon le modele : 1.73 pour Liverpool, 0.99 pour Leeds.",
+            "text_en": "Model expected goals: Liverpool 1.73, Leeds 0.99."
+          },
+          {
+            "type": "historical_samples",
+            "home": 25,
+            "away": 25,
+            "text_fr": "Base statistique : 25 matchs a domicile de Liverpool et 25 matchs a l'exterieur de Leeds.",
+            "text_en": "Statistical sample: 25 home games for Liverpool and 25 away games for Leeds."
+          }
+        ],
+        "opinion_fr": "Notre avis : Liverpool. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Liverpool to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1552852,
+      "kickoff": "2026-12-12T16:15:00+00:00",
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "Paris Saint Germain",
+      "away": "Paris FC",
+      "probabilities_1x2": {
+        "home": 0.6221,
+        "draw": 0.2284,
+        "away": 0.1495
+      },
+      "expected_goals": {
+        "home": 1.764,
+        "away": 0.727
+      },
+      "historical_samples": {
+        "home": 22,
+        "away": 23
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Paris Saint Germain",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.764,
+            "away": 0.727,
+            "text_fr": "Buts attendus selon le modele : 1.76 pour Paris Saint Germain, 0.73 pour Paris FC.",
+            "text_en": "Model expected goals: Paris Saint Germain 1.76, Paris FC 0.73."
+          },
+          {
+            "type": "historical_samples",
+            "home": 22,
+            "away": 23,
+            "text_fr": "Base statistique : 22 matchs a domicile de Paris Saint Germain et 23 matchs a l'exterieur de Paris FC.",
+            "text_en": "Statistical sample: 22 home games for Paris Saint Germain and 23 away games for Paris FC."
+          }
+        ],
+        "opinion_fr": "Notre avis : Paris Saint Germain. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Paris Saint Germain to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557515,
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "probabilities_1x2": {
+        "home": 0.5798,
+        "draw": 0.2087,
+        "away": 0.2115
+      },
+      "expected_goals": {
+        "home": 2.083,
+        "away": 1.187
+      },
+      "historical_samples": {
+        "home": 25,
+        "away": 25
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Manchester City",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 2.083,
+            "away": 1.187,
+            "text_fr": "Buts attendus selon le modele : 2.08 pour Manchester City, 1.19 pour Chelsea.",
+            "text_en": "Model expected goals: Manchester City 2.08, Chelsea 1.19."
+          },
+          {
+            "type": "historical_samples",
+            "home": 25,
+            "away": 25,
+            "text_fr": "Base statistique : 25 matchs a domicile de Manchester City et 25 matchs a l'exterieur de Chelsea.",
+            "text_en": "Statistical sample: 25 home games for Manchester City and 25 away games for Chelsea."
+          }
+        ],
+        "opinion_fr": "Notre avis : Manchester City. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Manchester City to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1575249,
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt",
+      "probabilities_1x2": {
+        "home": 0.3786,
+        "draw": 0.2171,
+        "away": 0.4043
+      },
+      "expected_goals": {
+        "home": 1.801,
+        "away": 1.865
+      },
+      "historical_samples": {
+        "home": 22,
+        "away": 23
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Eintracht Frankfurt",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.801,
+            "away": 1.865,
+            "text_fr": "Buts attendus selon le modele : 1.80 pour Borussia Mönchengladbach, 1.86 pour Eintracht Frankfurt.",
+            "text_en": "Model expected goals: Borussia Mönchengladbach 1.80, Eintracht Frankfurt 1.86."
+          },
+          {
+            "type": "historical_samples",
+            "home": 22,
+            "away": 23,
+            "text_fr": "Base statistique : 22 matchs a domicile de Borussia Mönchengladbach et 23 matchs a l'exterieur de Eintracht Frankfurt.",
+            "text_en": "Statistical sample: 22 home games for Borussia Mönchengladbach and 23 away games for Eintracht Frankfurt."
+          }
+        ],
+        "opinion_fr": "Notre avis : Eintracht Frankfurt. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: Eintracht Frankfurt to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1552849,
+      "kickoff": "2026-12-12T19:45:00+00:00",
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "Le Havre",
+      "away": "Le Mans",
+      "probabilities_1x2": {
+        "home": 0.3396,
+        "draw": 0.2585,
+        "away": 0.4019
+      },
+      "expected_goals": {
+        "home": 1.273,
+        "away": 1.408
+      },
+      "historical_samples": {
+        "home": 24,
+        "away": 6
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Le Mans",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.273,
+            "away": 1.408,
+            "text_fr": "Buts attendus selon le modele : 1.27 pour Le Havre, 1.41 pour Le Mans.",
+            "text_en": "Model expected goals: Le Havre 1.27, Le Mans 1.41."
+          },
+          {
+            "type": "historical_samples",
+            "home": 24,
+            "away": 6,
+            "text_fr": "Base statistique : 24 matchs a domicile de Le Havre et 6 matchs a l'exterieur de Le Mans.",
+            "text_en": "Statistical sample: 24 home games for Le Havre and 6 away games for Le Mans."
+          }
+        ],
+        "opinion_fr": "Notre avis : Le Mans. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: Le Mans to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1552851,
+      "kickoff": "2026-12-12T19:45:00+00:00",
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "Nice",
+      "away": "Lens",
+      "probabilities_1x2": {
+        "home": 0.2662,
+        "draw": 0.2205,
+        "away": 0.5133
+      },
+      "expected_goals": {
+        "home": 1.349,
+        "away": 1.942
+      },
+      "historical_samples": {
+        "home": 24,
+        "away": 23
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Lens",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.349,
+            "away": 1.942,
+            "text_fr": "Buts attendus selon le modele : 1.35 pour Nice, 1.94 pour Lens.",
+            "text_en": "Model expected goals: Nice 1.35, Lens 1.94."
+          },
+          {
+            "type": "historical_samples",
+            "home": 24,
+            "away": 23,
+            "text_fr": "Base statistique : 24 matchs a domicile de Nice et 23 matchs a l'exterieur de Lens.",
+            "text_en": "Statistical sample: 24 home games for Nice and 23 away games for Lens."
+          }
+        ],
+        "opinion_fr": "Notre avis : Lens. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Lens to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
         "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
         "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
       },

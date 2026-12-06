@@ -1,207 +1,7 @@
 {
-  "total_unmatched": 20,
+  "total_unmatched": 16,
   "potentially_resolved": 0,
   "diagnosis": [
-    {
-      "match_id": 1570479,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Racing Santander",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Deportivo La Coruna",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1550224,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Monza",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Como",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Como 1907"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1575240,
-      "competition": "BL1",
-      "home": {
-        "fixture_name": "RB Leipzig",
-        "exact_normalized_matches": [
-          "RB Leipzig"
-        ],
-        "model_identity_matches": [
-          "RB Leipzig"
-        ],
-        "found_exact": true,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "FSV Mainz 05",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1557502,
-      "competition": "PL",
-      "home": {
-        "fixture_name": "Leeds",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Leeds United FC"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Ipswich",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1557503,
-      "competition": "PL",
-      "home": {
-        "fixture_name": "Manchester United",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Manchester United FC"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Coventry",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1570480,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Rayo Vallecano",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Rayo Vallecano de Madrid"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Levante",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1550220,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Frosinone",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Inter",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "FC Internazionale Milano"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1552840,
-      "competition": "FL1",
-      "home": {
-        "fixture_name": "Monaco",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "AS Monaco FC"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Angers",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1552843,
-      "competition": "FL1",
-      "home": {
-        "fixture_name": "Strasbourg",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "RC Strasbourg Alsace"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Lorient",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1570476,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Barcelona",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Celta Vigo",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "RC Celta de Vigo"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
     {
       "match_id": 1550221,
       "competition": "SA",
@@ -398,6 +198,130 @@
       },
       "away": {
         "fixture_name": "Frosinone",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1575256,
+      "competition": "BL1",
+      "home": {
+        "fixture_name": "SC Paderborn 07",
+        "exact_normalized_matches": [
+          "SC Paderborn 07"
+        ],
+        "model_identity_matches": [
+          "SC Paderborn 07"
+        ],
+        "found_exact": true,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "SV Elversberg",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1557513,
+      "competition": "PL",
+      "home": {
+        "fixture_name": "Ipswich",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Newcastle",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Newcastle United FC"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1550233,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Lecce",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "US Lecce"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Sassuolo",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1550229,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Como",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Como 1907"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Bologna",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1552846,
+      "competition": "FL1",
+      "home": {
+        "fixture_name": "Angers",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Strasbourg",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "RC Strasbourg Alsace"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1552848,
+      "competition": "FL1",
+      "home": {
+        "fixture_name": "Stade Brestois 29",
+        "exact_normalized_matches": [
+          "Stade Brestois 29"
+        ],
+        "model_identity_matches": [
+          "Stade Brestois 29"
+        ],
+        "found_exact": true,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Estac Troyes",
         "exact_normalized_matches": [],
         "model_identity_matches": [],
         "found_exact": false,
