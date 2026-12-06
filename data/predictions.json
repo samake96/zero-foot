@@ -1,134 +1,254 @@
 {
   "source": "ZEROFOOT",
-  "updated_at": "2026-12-05T20:27:12.536244+00:00",
-  "matches_updated_at": "2026-12-05T19:00:09.459699+00:00",
-  "standings_updated_at": "2026-12-05T19:13:47.744988+00:00",
+  "updated_at": "2026-12-06T08:31:28.915545+00:00",
+  "matches_updated_at": "2026-12-06T07:20:37.816784+00:00",
+  "standings_updated_at": "2026-12-06T07:33:01.606342+00:00",
   "method": "Descriptive standings comparison; no prediction model validated",
   "previews": [
     {
-      "match_id": 1550225,
-      "kickoff": "2026-12-05T19:45:00+00:00",
+      "match_id": 1550221,
+      "kickoff": "2026-12-06T11:30:00+00:00",
       "league_id": 135,
       "league": "Serie A",
       "country": "Italy",
       "home": {
-        "name": "Napoli",
-        "logo": "https://media.api-sports.io/football/teams/492.png",
+        "name": "Genoa",
+        "logo": "https://media.api-sports.io/football/teams/495.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Torino",
+        "logo": "https://media.api-sports.io/football/teams/503.png",
         "stats": {
-          "rank": 9,
+          "rank": 13,
+          "played": 13,
+          "points": 14,
+          "win": 4,
+          "draw": 2,
+          "lose": 7,
+          "goals_for": 16,
+          "goals_against": 20,
+          "goal_diff": -4
+        }
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1570478,
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "league_id": 140,
+      "league": "La Liga",
+      "country": "Spain",
+      "home": {
+        "name": "Osasuna",
+        "logo": "https://media.api-sports.io/football/teams/727.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Elche",
+        "logo": "https://media.api-sports.io/football/teams/797.png",
+        "stats": {
+          "rank": 19,
+          "played": 14,
+          "points": 11,
+          "win": 2,
+          "draw": 5,
+          "lose": 7,
+          "goals_for": 17,
+          "goals_against": 24,
+          "goal_diff": -7
+        }
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1550223,
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "country": "Italy",
+      "home": {
+        "name": "Lazio",
+        "logo": "https://media.api-sports.io/football/teams/487.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Atalanta",
+        "logo": "https://media.api-sports.io/football/teams/499.png",
+        "stats": null
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1552845,
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "country": "France",
+      "home": {
+        "name": "Estac Troyes",
+        "logo": "https://media.api-sports.io/football/teams/110.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Lyon",
+        "logo": "https://media.api-sports.io/football/teams/80.png",
+        "stats": null
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1557501,
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "country": "England",
+      "home": {
+        "name": "Everton",
+        "logo": "https://media.api-sports.io/football/teams/45.png",
+        "stats": {
+          "rank": 13,
+          "played": 13,
+          "points": 17,
+          "win": 4,
+          "draw": 5,
+          "lose": 4,
+          "goals_for": 14,
+          "goals_against": 17,
+          "goal_diff": -3
+        }
+      },
+      "away": {
+        "name": "Fulham",
+        "logo": "https://media.api-sports.io/football/teams/36.png",
+        "stats": {
+          "rank": 16,
+          "played": 13,
+          "points": 12,
+          "win": 2,
+          "draw": 6,
+          "lose": 5,
+          "goals_for": 13,
+          "goals_against": 16,
+          "goal_diff": -3
+        }
+      },
+      "analysis_status": "standings_comparison",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1557504,
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "country": "England",
+      "home": {
+        "name": "Newcastle",
+        "logo": "https://media.api-sports.io/football/teams/34.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Sunderland",
+        "logo": "https://media.api-sports.io/football/teams/746.png",
+        "stats": {
+          "rank": 19,
+          "played": 13,
+          "points": 9,
+          "win": 2,
+          "draw": 3,
+          "lose": 8,
+          "goals_for": 9,
+          "goals_against": 21,
+          "goal_diff": -12
+        }
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1575246,
+      "kickoff": "2026-12-06T14:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "country": "Germany",
+      "home": {
+        "name": "FC Schalke 04",
+        "logo": "https://media.api-sports.io/football/teams/174.png",
+        "stats": {
+          "rank": 16,
+          "played": 11,
+          "points": 7,
+          "win": 1,
+          "draw": 4,
+          "lose": 6,
+          "goals_for": 6,
+          "goals_against": 19,
+          "goal_diff": -13
+        }
+      },
+      "away": {
+        "name": "Borussia Dortmund",
+        "logo": "https://media.api-sports.io/football/teams/165.png",
+        "stats": {
+          "rank": 4,
+          "played": 11,
+          "points": 24,
+          "win": 7,
+          "draw": 3,
+          "lose": 1,
+          "goals_for": 18,
+          "goals_against": 9,
+          "goal_diff": 9
+        }
+      },
+      "analysis_status": "standings_comparison",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1570474,
+      "kickoff": "2026-12-06T15:15:00+00:00",
+      "league_id": 140,
+      "league": "La Liga",
+      "country": "Spain",
+      "home": {
+        "name": "Athletic Club",
+        "logo": "https://media.api-sports.io/football/teams/531.png",
+        "stats": {
+          "rank": 10,
           "played": 13,
           "points": 19,
           "win": 5,
           "draw": 4,
           "lose": 4,
           "goals_for": 19,
-          "goals_against": 14,
-          "goal_diff": 5
-        }
-      },
-      "away": {
-        "name": "Lecce",
-        "logo": "https://media.api-sports.io/football/teams/867.png",
-        "stats": null
-      },
-      "analysis_status": "insufficient_data",
-      "probabilities": null,
-      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
-    },
-    {
-      "match_id": 1552837,
-      "kickoff": "2026-12-05T19:45:00+00:00",
-      "league_id": 61,
-      "league": "Ligue 1",
-      "country": "France",
-      "home": {
-        "name": "Lens",
-        "logo": "https://media.api-sports.io/football/teams/116.png",
-        "stats": null
-      },
-      "away": {
-        "name": "Le Havre",
-        "logo": "https://media.api-sports.io/football/teams/111.png",
-        "stats": {
-          "rank": 18,
-          "played": 12,
-          "points": 2,
-          "win": 0,
-          "draw": 2,
-          "lose": 10,
-          "goals_for": 11,
-          "goals_against": 28,
-          "goal_diff": -17
-        }
-      },
-      "analysis_status": "insufficient_data",
-      "probabilities": null,
-      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
-    },
-    {
-      "match_id": 1552840,
-      "kickoff": "2026-12-05T19:45:00+00:00",
-      "league_id": 61,
-      "league": "Ligue 1",
-      "country": "France",
-      "home": {
-        "name": "Monaco",
-        "logo": "https://media.api-sports.io/football/teams/91.png",
-        "stats": {
-          "rank": 8,
-          "played": 12,
-          "points": 20,
-          "win": 5,
-          "draw": 5,
-          "lose": 2,
-          "goals_for": 17,
-          "goals_against": 13,
+          "goals_against": 15,
           "goal_diff": 4
         }
       },
       "away": {
-        "name": "Angers",
-        "logo": "https://media.api-sports.io/football/teams/77.png",
-        "stats": null
-      },
-      "analysis_status": "insufficient_data",
-      "probabilities": null,
-      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
-    },
-    {
-      "match_id": 1552841,
-      "kickoff": "2026-12-05T19:45:00+00:00",
-      "league_id": 61,
-      "league": "Ligue 1",
-      "country": "France",
-      "home": {
-        "name": "Paris FC",
-        "logo": "https://media.api-sports.io/football/teams/114.png",
+        "name": "Real Madrid",
+        "logo": "https://media.api-sports.io/football/teams/541.png",
         "stats": {
           "rank": 2,
-          "played": 12,
-          "points": 23,
-          "win": 7,
-          "draw": 2,
+          "played": 15,
+          "points": 36,
+          "win": 12,
+          "draw": 0,
           "lose": 3,
-          "goals_for": 21,
-          "goals_against": 11,
-          "goal_diff": 10
-        }
-      },
-      "away": {
-        "name": "Le Mans",
-        "logo": "https://media.api-sports.io/football/teams/1298.png",
-        "stats": {
-          "rank": 13,
-          "played": 12,
-          "points": 14,
-          "win": 3,
-          "draw": 5,
-          "lose": 4,
-          "goals_for": 17,
-          "goals_against": 22,
-          "goal_diff": -5
+          "goals_for": 38,
+          "goals_against": 13,
+          "goal_diff": 25
         }
       },
       "analysis_status": "standings_comparison",
@@ -136,29 +256,29 @@
       "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
     },
     {
-      "match_id": 1552843,
-      "kickoff": "2026-12-05T19:45:00+00:00",
+      "match_id": 1552842,
+      "kickoff": "2026-12-06T16:15:00+00:00",
       "league_id": 61,
       "league": "Ligue 1",
       "country": "France",
       "home": {
-        "name": "Strasbourg",
-        "logo": "https://media.api-sports.io/football/teams/95.png",
+        "name": "Rennes",
+        "logo": "https://media.api-sports.io/football/teams/94.png",
         "stats": null
       },
       "away": {
-        "name": "Lorient",
-        "logo": "https://media.api-sports.io/football/teams/97.png",
+        "name": "Stade Brestois 29",
+        "logo": "https://media.api-sports.io/football/teams/106.png",
         "stats": {
-          "rank": 12,
+          "rank": 6,
           "played": 12,
-          "points": 16,
-          "win": 4,
-          "draw": 4,
-          "lose": 4,
-          "goals_for": 10,
-          "goals_against": 11,
-          "goal_diff": -1
+          "points": 21,
+          "win": 6,
+          "draw": 3,
+          "lose": 3,
+          "goals_for": 20,
+          "goals_against": 12,
+          "goal_diff": 8
         }
       },
       "analysis_status": "insufficient_data",
@@ -166,39 +286,99 @@
       "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
     },
     {
-      "match_id": 1557499,
-      "kickoff": "2026-12-05T20:00:00+00:00",
+      "match_id": 1557506,
+      "kickoff": "2026-12-06T16:30:00+00:00",
       "league_id": 39,
       "league": "Premier League",
       "country": "England",
       "home": {
-        "name": "Brentford",
-        "logo": "https://media.api-sports.io/football/teams/55.png",
+        "name": "Tottenham",
+        "logo": "https://media.api-sports.io/football/teams/47.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Arsenal",
+        "logo": "https://media.api-sports.io/football/teams/42.png",
+        "stats": {
+          "rank": 1,
+          "played": 13,
+          "points": 30,
+          "win": 9,
+          "draw": 3,
+          "lose": 1,
+          "goals_for": 20,
+          "goals_against": 10,
+          "goal_diff": 10
+        }
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1575247,
+      "kickoff": "2026-12-06T16:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "country": "Germany",
+      "home": {
+        "name": "SV Elversberg",
+        "logo": "https://media.api-sports.io/football/teams/1660.png",
+        "stats": null
+      },
+      "away": {
+        "name": "VfB Stuttgart",
+        "logo": "https://media.api-sports.io/football/teams/172.png",
+        "stats": {
+          "rank": 11,
+          "played": 11,
+          "points": 14,
+          "win": 4,
+          "draw": 2,
+          "lose": 5,
+          "goals_for": 17,
+          "goals_against": 17,
+          "goal_diff": 0
+        }
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1550222,
+      "kickoff": "2026-12-06T17:00:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "country": "Italy",
+      "home": {
+        "name": "Juventus",
+        "logo": "https://media.api-sports.io/football/teams/496.png",
         "stats": {
           "rank": 8,
           "played": 13,
           "points": 21,
-          "win": 5,
-          "draw": 6,
-          "lose": 2,
-          "goals_for": 25,
-          "goals_against": 12,
-          "goal_diff": 13
+          "win": 6,
+          "draw": 3,
+          "lose": 4,
+          "goals_for": 19,
+          "goals_against": 15,
+          "goal_diff": 4
         }
       },
       "away": {
-        "name": "Manchester City",
-        "logo": "https://media.api-sports.io/football/teams/50.png",
+        "name": "Udinese",
+        "logo": "https://media.api-sports.io/football/teams/494.png",
         "stats": {
-          "rank": 2,
+          "rank": 17,
           "played": 13,
-          "points": 26,
-          "win": 8,
-          "draw": 2,
-          "lose": 3,
-          "goals_for": 26,
-          "goals_against": 16,
-          "goal_diff": 10
+          "points": 9,
+          "win": 2,
+          "draw": 3,
+          "lose": 8,
+          "goals_for": 14,
+          "goals_against": 26,
+          "goal_diff": -12
         }
       },
       "analysis_status": "standings_comparison",
@@ -206,29 +386,109 @@
       "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
     },
     {
-      "match_id": 1570476,
-      "kickoff": "2026-12-05T20:00:00+00:00",
+      "match_id": 1570477,
+      "kickoff": "2026-12-06T17:30:00+00:00",
       "league_id": 140,
       "league": "La Liga",
       "country": "Spain",
       "home": {
-        "name": "Barcelona",
-        "logo": "https://media.api-sports.io/football/teams/529.png",
+        "name": "Getafe",
+        "logo": "https://media.api-sports.io/football/teams/546.png",
         "stats": {
-          "rank": 1,
-          "played": 15,
-          "points": 42,
-          "win": 14,
-          "draw": 0,
-          "lose": 1,
-          "goals_for": 58,
-          "goals_against": 17,
-          "goal_diff": 41
+          "rank": 17,
+          "played": 14,
+          "points": 13,
+          "win": 3,
+          "draw": 4,
+          "lose": 7,
+          "goals_for": 8,
+          "goals_against": 21,
+          "goal_diff": -13
         }
       },
       "away": {
-        "name": "Celta Vigo",
-        "logo": "https://media.api-sports.io/football/teams/538.png",
+        "name": "Valencia",
+        "logo": "https://media.api-sports.io/football/teams/532.png",
+        "stats": {
+          "rank": 16,
+          "played": 14,
+          "points": 13,
+          "win": 3,
+          "draw": 4,
+          "lose": 7,
+          "goals_for": 10,
+          "goals_against": 21,
+          "goal_diff": -11
+        }
+      },
+      "analysis_status": "standings_comparison",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1550217,
+      "kickoff": "2026-12-06T19:45:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "country": "Italy",
+      "home": {
+        "name": "AC Milan",
+        "logo": "https://media.api-sports.io/football/teams/489.png",
+        "stats": {
+          "rank": 4,
+          "played": 13,
+          "points": 30,
+          "win": 9,
+          "draw": 3,
+          "lose": 1,
+          "goals_for": 29,
+          "goals_against": 14,
+          "goal_diff": 15
+        }
+      },
+      "away": {
+        "name": "Parma",
+        "logo": "https://media.api-sports.io/football/teams/523.png",
+        "stats": null
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1552839,
+      "kickoff": "2026-12-06T19:45:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "country": "France",
+      "home": {
+        "name": "Marseille",
+        "logo": "https://media.api-sports.io/football/teams/81.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Nice",
+        "logo": "https://media.api-sports.io/football/teams/84.png",
+        "stats": null
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1570475,
+      "kickoff": "2026-12-06T20:00:00+00:00",
+      "league_id": 140,
+      "league": "La Liga",
+      "country": "Spain",
+      "home": {
+        "name": "Atletico Madrid",
+        "logo": "https://media.api-sports.io/football/teams/530.png",
+        "stats": null
+      },
+      "away": {
+        "name": "Real Betis",
+        "logo": "https://media.api-sports.io/football/teams/543.png",
         "stats": null
       },
       "analysis_status": "insufficient_data",
