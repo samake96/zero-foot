@@ -1,8 +1,365 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-06T01:20:37.100159+00:00",
-  "total": 6538,
+  "updated_at": "2026-12-06T04:05:00.474356+00:00",
+  "total": 6555,
   "matches": [
+    {
+      "id": 1593711,
+      "kickoff": "2026-12-06T02:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 188,
+        "name": "A-League",
+        "country": "Australia"
+      },
+      "home": {
+        "name": "Wellington Phoenix",
+        "logo": "https://media.api-sports.io/football/teams/942.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Adelaide United",
+        "logo": "https://media.api-sports.io/football/teams/948.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653405,
+      "kickoff": "2026-12-06T02:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 370,
+        "name": "Primera Division",
+        "country": "El-Salvador"
+      },
+      "home": {
+        "name": "FAS",
+        "logo": "https://media.api-sports.io/football/teams/4302.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Isidro Metapán",
+        "logo": "https://media.api-sports.io/football/teams/4304.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1639067,
+      "kickoff": "2026-12-06T01:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 955,
+        "name": "National League - National",
+        "country": "New-Zealand"
+      },
+      "home": {
+        "name": "Auckland United",
+        "logo": "https://media.api-sports.io/football/teams/20649.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Birkenhead United",
+        "logo": "https://media.api-sports.io/football/teams/20650.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1639066,
+      "kickoff": "2026-12-06T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 955,
+        "name": "National League - National",
+        "country": "New-Zealand"
+      },
+      "home": {
+        "name": "Auckland City",
+        "logo": "https://media.api-sports.io/football/teams/2537.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "Ferrymead Bays",
+        "logo": "https://media.api-sports.io/football/teams/20662.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1639068,
+      "kickoff": "2026-12-06T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 955,
+        "name": "National League - National",
+        "country": "New-Zealand"
+      },
+      "home": {
+        "name": "Eastern Suburbs",
+        "logo": "https://media.api-sports.io/football/teams/13977.png",
+        "goals": 7
+      },
+      "away": {
+        "name": "Auckland FC 2",
+        "logo": "https://media.api-sports.io/football/teams/26722.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1639069,
+      "kickoff": "2026-12-06T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 955,
+        "name": "National League - National",
+        "country": "New-Zealand"
+      },
+      "home": {
+        "name": "Miramar",
+        "logo": "https://media.api-sports.io/football/teams/20672.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Wellington Phoenix II",
+        "logo": "https://media.api-sports.io/football/teams/2535.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1639070,
+      "kickoff": "2026-12-06T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 955,
+        "name": "National League - National",
+        "country": "New-Zealand"
+      },
+      "home": {
+        "name": "Wellington Olympic",
+        "logo": "https://media.api-sports.io/football/teams/20646.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Napier City Rovers",
+        "logo": "https://media.api-sports.io/football/teams/20642.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653479,
+      "kickoff": "2026-12-06T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 234,
+        "name": "Liga Nacional",
+        "country": "Honduras"
+      },
+      "home": {
+        "name": "CD Motagua",
+        "logo": "https://media.api-sports.io/football/teams/1055.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Lobos Upnfm",
+        "logo": "https://media.api-sports.io/football/teams/1059.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1647140,
+      "kickoff": "2026-12-06T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 421,
+        "name": "Division di Honor",
+        "country": "Aruba"
+      },
+      "home": {
+        "name": "Sporting",
+        "logo": "https://media.api-sports.io/football/teams/26895.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "RCA",
+        "logo": "https://media.api-sports.io/football/teams/8240.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653974,
+      "kickoff": "2026-12-06T00:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 253,
+        "name": "Major League Soccer",
+        "country": "USA"
+      },
+      "home": {
+        "name": "New England Revolution",
+        "logo": "https://media.api-sports.io/football/teams/1609.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Columbus Crew",
+        "logo": "https://media.api-sports.io/football/teams/1613.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1645289,
+      "kickoff": "2026-12-06T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 568,
+        "name": "Eerste Divisie",
+        "country": "Suriname"
+      },
+      "home": {
+        "name": "Coronie Boys",
+        "logo": "https://media.api-sports.io/football/teams/28523.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Notch",
+        "logo": "https://media.api-sports.io/football/teams/12216.png",
+        "goals": 5
+      }
+    },
+    {
+      "id": 1648041,
+      "kickoff": "2026-12-06T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 856,
+        "name": "CONCACAF Caribbean Club Championship",
+        "country": "World"
+      },
+      "home": {
+        "name": "Mount Pleasant Academy",
+        "logo": "https://media.api-sports.io/football/teams/3442.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Portmore United",
+        "logo": "https://media.api-sports.io/football/teams/3443.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653406,
+      "kickoff": "2026-12-06T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 370,
+        "name": "Primera Division",
+        "country": "El-Salvador"
+      },
+      "home": {
+        "name": "Inter",
+        "logo": "https://media.api-sports.io/football/teams/26154.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Firpo",
+        "logo": "https://media.api-sports.io/football/teams/4303.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653635,
+      "kickoff": "2026-12-06T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 239,
+        "name": "Primera A",
+        "country": "Colombia"
+      },
+      "home": {
+        "name": "Bucaramanga",
+        "logo": "https://media.api-sports.io/football/teams/1131.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Millonarios",
+        "logo": "https://media.api-sports.io/football/teams/1125.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653636,
+      "kickoff": "2026-12-06T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 239,
+        "name": "Primera A",
+        "country": "Colombia"
+      },
+      "home": {
+        "name": "Deportivo Cali",
+        "logo": "https://media.api-sports.io/football/teams/1127.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "America de Cali",
+        "logo": "https://media.api-sports.io/football/teams/1138.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1653642,
+      "kickoff": "2026-12-06T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 396,
+        "name": "Primera Division",
+        "country": "Nicaragua"
+      },
+      "home": {
+        "name": "Managua",
+        "logo": "https://media.api-sports.io/football/teams/4644.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "UNAN Managua",
+        "logo": "https://media.api-sports.io/football/teams/4647.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653684,
+      "kickoff": "2026-12-06T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 930,
+        "name": "Copa Uruguay",
+        "country": "Uruguay"
+      },
+      "home": {
+        "name": "Club Nacional",
+        "logo": "https://media.api-sports.io/football/teams/2356.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Juventud",
+        "logo": "https://media.api-sports.io/football/teams/2353.png",
+        "goals": 0
+      }
+    },
     {
       "id": 1552248,
       "kickoff": "2026-12-05T20:00:00+00:00",
