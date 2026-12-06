@@ -1,8 +1,281 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-06T07:20:37.726365+00:00",
-  "total": 6566,
+  "updated_at": "2026-12-06T09:59:50.702182+00:00",
+  "total": 6579,
   "matches": [
+    {
+      "id": 1648541,
+      "kickoff": "2026-12-06T15:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 423,
+        "name": "Ligue 1",
+        "country": "Burkina-Faso"
+      },
+      "home": {
+        "name": "Maya",
+        "logo": "https://media.api-sports.io/football/teams/28438.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Majestic",
+        "logo": "https://media.api-sports.io/football/teams/8566.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1640897,
+      "kickoff": "2026-12-06T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 734,
+        "name": "Diski Challenge",
+        "country": "South-Africa"
+      },
+      "home": {
+        "name": "Richards Bay U23",
+        "logo": "https://media.api-sports.io/football/teams/20296.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Siwelele U23",
+        "logo": "https://media.api-sports.io/football/teams/26576.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1640898,
+      "kickoff": "2026-12-06T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 734,
+        "name": "Diski Challenge",
+        "country": "South-Africa"
+      },
+      "home": {
+        "name": "Sekhukhune United U23",
+        "logo": "https://media.api-sports.io/football/teams/17719.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "TS Galaxy U23",
+        "logo": "https://media.api-sports.io/football/teams/15999.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1641950,
+      "kickoff": "2026-12-06T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 647,
+        "name": "Lao League",
+        "country": "Laos"
+      },
+      "home": {
+        "name": "Master 7",
+        "logo": "https://media.api-sports.io/football/teams/9425.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Luangprabang FC",
+        "logo": "https://media.api-sports.io/football/teams/21015.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1641951,
+      "kickoff": "2026-12-06T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 647,
+        "name": "Lao League",
+        "country": "Laos"
+      },
+      "home": {
+        "name": "Champasak United",
+        "logo": "https://media.api-sports.io/football/teams/18750.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Lao Toyota",
+        "logo": "https://media.api-sports.io/football/teams/8032.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1641952,
+      "kickoff": "2026-12-06T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 647,
+        "name": "Lao League",
+        "country": "Laos"
+      },
+      "home": {
+        "name": "Lao Army",
+        "logo": "https://media.api-sports.io/football/teams/16493.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Oudomxay Entremets",
+        "logo": "https://media.api-sports.io/football/teams/28451.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1639397,
+      "kickoff": "2026-12-06T07:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 589,
+        "name": "Taiwan Football Premier League",
+        "country": "Chinese-Taipei"
+      },
+      "home": {
+        "name": "Taipower",
+        "logo": "https://media.api-sports.io/football/teams/9427.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Taichung Rock FC",
+        "logo": "https://media.api-sports.io/football/teams/26332.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1556175,
+      "kickoff": "2026-12-06T07:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 98,
+        "name": "J1 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Kashiwa Reysol",
+        "logo": "https://media.api-sports.io/football/teams/281.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Avispa Fukuoka",
+        "logo": "https://media.api-sports.io/football/teams/316.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1556176,
+      "kickoff": "2026-12-06T07:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 98,
+        "name": "J1 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Machida Zelvia",
+        "logo": "https://media.api-sports.io/football/teams/303.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Fagiano Okayama",
+        "logo": "https://media.api-sports.io/football/teams/310.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1639398,
+      "kickoff": "2026-12-06T07:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 589,
+        "name": "Taiwan Football Premier League",
+        "country": "Chinese-Taipei"
+      },
+      "home": {
+        "name": "Hang Yuen",
+        "logo": "https://media.api-sports.io/football/teams/8028.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Tatung",
+        "logo": "https://media.api-sports.io/football/teams/8048.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1650217,
+      "kickoff": "2026-12-06T07:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1199,
+        "name": "League Cup",
+        "country": "Hong-Kong"
+      },
+      "home": {
+        "name": "Hong Kong FC",
+        "logo": "https://media.api-sports.io/football/teams/4462.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "BC Rangers",
+        "logo": "https://media.api-sports.io/football/teams/26471.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1556174,
+      "kickoff": "2026-12-06T06:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 98,
+        "name": "J1 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Gamba Osaka",
+        "logo": "https://media.api-sports.io/football/teams/293.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Yokohama F. Marinos",
+        "logo": "https://media.api-sports.io/football/teams/296.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1593713,
+      "kickoff": "2026-12-06T06:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 188,
+        "name": "A-League",
+        "country": "Australia"
+      },
+      "home": {
+        "name": "Sydney",
+        "logo": "https://media.api-sports.io/football/teams/943.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Melbourne Victory",
+        "logo": "https://media.api-sports.io/football/teams/944.png",
+        "goals": 2
+      }
+    },
     {
       "id": 1555842,
       "kickoff": "2026-12-06T05:00:00+00:00",
