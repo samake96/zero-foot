@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-07T07:45:27.517681+00:00",
+  "updated_at": "2026-12-07T10:28:04.958106+00:00",
   "date_utc": "2026-12-07",
   "matches": [
     {
@@ -132,8 +132,8 @@
     {
       "id": 1637733,
       "kickoff": "2026-12-07T08:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 275,
         "name": "Liga 2",
@@ -142,19 +142,19 @@
       "home": {
         "name": "Persiku Kudus",
         "logo": "https://media.api-sports.io/football/teams/24997.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Sumsel United",
         "logo": "https://media.api-sports.io/football/teams/26647.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1637738,
       "kickoff": "2026-12-07T08:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 275,
         "name": "Liga 2",
@@ -163,19 +163,19 @@
       "home": {
         "name": "RANS Nusantara",
         "logo": "https://media.api-sports.io/football/teams/4229.png",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "name": "Barito Putera",
         "logo": "https://media.api-sports.io/football/teams/2453.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1634875,
       "kickoff": "2026-12-07T09:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 70,
       "league": {
         "id": 588,
         "name": "National League",
@@ -184,19 +184,19 @@
       "home": {
         "name": "Dagon",
         "logo": "https://media.api-sports.io/football/teams/12532.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "GFA",
         "logo": "https://media.api-sports.io/football/teams/12533.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1634876,
       "kickoff": "2026-12-07T09:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 71,
       "league": {
         "id": 588,
         "name": "National League",
@@ -205,19 +205,19 @@
       "home": {
         "name": "Yangon Royals",
         "logo": "https://media.api-sports.io/football/teams/28338.png",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "name": "I.S.P.E",
         "logo": "https://media.api-sports.io/football/teams/12526.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1591109,
       "kickoff": "2026-12-07T10:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 18,
       "league": {
         "id": 554,
         "name": "3. Lig - Group 3",
@@ -226,11 +226,32 @@
       "home": {
         "name": "Karaköprü Belediyespor",
         "logo": "https://media.api-sports.io/football/teams/7408.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Talasgücü Belediyespor",
         "logo": "https://media.api-sports.io/football/teams/21995.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1654451,
+      "kickoff": "2026-12-07T10:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "Paynesville",
+        "logo": "https://media.api-sports.io/football/teams/22358.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Golden Dream",
+        "logo": "https://media.api-sports.io/football/teams/28535.png",
         "goals": null
       }
     },
@@ -378,6 +399,27 @@
       "away": {
         "name": "Viettel",
         "logo": "https://media.api-sports.io/football/teams/3681.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1651162,
+      "kickoff": "2026-12-07T11:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 291,
+        "name": "Azadegan League",
+        "country": "Iran"
+      },
+      "home": {
+        "name": "Fard Alborz",
+        "logo": "https://media.api-sports.io/football/teams/25364.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Novin Ahvaz",
+        "logo": "https://media.api-sports.io/football/teams/28321.png",
         "goals": null
       }
     },
@@ -613,6 +655,111 @@
       }
     },
     {
+      "id": 1654443,
+      "kickoff": "2026-12-07T12:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "BEA Mountain",
+        "logo": "https://media.api-sports.io/football/teams/16143.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Downtown",
+        "logo": "https://media.api-sports.io/football/teams/26909.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1654444,
+      "kickoff": "2026-12-07T12:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "Discoveries",
+        "logo": "https://media.api-sports.io/football/teams/4048.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Heaven Eleven",
+        "logo": "https://media.api-sports.io/football/teams/18110.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1654445,
+      "kickoff": "2026-12-07T12:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "LISCR",
+        "logo": "https://media.api-sports.io/football/teams/8062.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Borough",
+        "logo": "https://media.api-sports.io/football/teams/26908.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1654446,
+      "kickoff": "2026-12-07T12:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "Watanga",
+        "logo": "https://media.api-sports.io/football/teams/16151.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Shaita",
+        "logo": "https://media.api-sports.io/football/teams/25193.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1635250,
+      "kickoff": "2026-12-07T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 585,
+        "name": "Premier League",
+        "country": "Uganda"
+      },
+      "home": {
+        "name": "Kitara",
+        "logo": "https://media.api-sports.io/football/teams/15562.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Mbarara City",
+        "logo": "https://media.api-sports.io/football/teams/12455.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1637006,
       "kickoff": "2026-12-07T13:00:00+00:00",
       "status": "NS",
@@ -693,27 +840,6 @@
       "away": {
         "name": "Chanmari",
         "logo": "https://media.api-sports.io/football/teams/25923.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1653272,
-      "kickoff": "2026-12-07T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 402,
-        "name": "Sudani Premier League",
-        "country": "Sudan"
-      },
-      "home": {
-        "name": "Al Hilal Port Sudan",
-        "logo": "https://media.api-sports.io/football/teams/15595.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Al Merrikh El Girba",
-        "logo": "https://media.api-sports.io/football/teams/28739.png",
         "goals": null
       }
     },
@@ -945,6 +1071,27 @@
       "away": {
         "name": "Tractor Sazi",
         "logo": "https://media.api-sports.io/football/teams/2737.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1651166,
+      "kickoff": "2026-12-07T13:45:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 291,
+        "name": "Azadegan League",
+        "country": "Iran"
+      },
+      "home": {
+        "name": "Shenavarsazi Qeshm",
+        "logo": "https://media.api-sports.io/football/teams/22890.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Havadar",
+        "logo": "https://media.api-sports.io/football/teams/15541.png",
         "goals": null
       }
     },
@@ -1327,6 +1474,27 @@
       }
     },
     {
+      "id": 1653272,
+      "kickoff": "2026-12-07T16:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 402,
+        "name": "Sudani Premier League",
+        "country": "Sudan"
+      },
+      "home": {
+        "name": "Al Hilal Port Sudan",
+        "logo": "https://media.api-sports.io/football/teams/15595.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Al Merrikh El Girba",
+        "logo": "https://media.api-sports.io/football/teams/28739.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1654256,
       "kickoff": "2026-12-07T16:00:00+00:00",
       "status": "NS",
@@ -1344,6 +1512,90 @@
       "away": {
         "name": "Argentina U17",
         "logo": "https://media.api-sports.io/football/teams/12500.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1654447,
+      "kickoff": "2026-12-07T16:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "Black Man Warrior",
+        "logo": "https://media.api-sports.io/football/teams/25191.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Freeport",
+        "logo": "https://media.api-sports.io/football/teams/16144.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1654448,
+      "kickoff": "2026-12-07T16:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "Fassell",
+        "logo": "https://media.api-sports.io/football/teams/25192.png",
+        "goals": null
+      },
+      "away": {
+        "name": "NPA Anchors",
+        "logo": "https://media.api-sports.io/football/teams/16146.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1654449,
+      "kickoff": "2026-12-07T16:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "Gardnersville",
+        "logo": "https://media.api-sports.io/football/teams/26910.png",
+        "goals": null
+      },
+      "away": {
+        "name": "District 17",
+        "logo": "https://media.api-sports.io/football/teams/28536.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1654450,
+      "kickoff": "2026-12-07T16:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 760,
+        "name": "LFA First Division",
+        "country": "Liberia"
+      },
+      "home": {
+        "name": "LPRC Oilers",
+        "logo": "https://media.api-sports.io/football/teams/6425.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Wologizi",
+        "logo": "https://media.api-sports.io/football/teams/26907.png",
         "goals": null
       }
     },
