@@ -1,8 +1,134 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-07T01:23:52.403866+00:00",
-  "total": 7300,
+  "updated_at": "2026-12-07T04:24:42.658539+00:00",
+  "total": 7306,
   "matches": [
+    {
+      "id": 1653456,
+      "kickoff": "2026-12-07T02:07:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 262,
+        "name": "Liga MX",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "Guadalajara Chivas",
+        "logo": "https://media.api-sports.io/football/teams/2278.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Monterrey",
+        "logo": "https://media.api-sports.io/football/teams/2282.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653411,
+      "kickoff": "2026-12-07T01:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 128,
+        "name": "Liga Profesional Argentina",
+        "country": "Argentina"
+      },
+      "home": {
+        "name": "Rosario Central",
+        "logo": "https://media.api-sports.io/football/teams/437.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://media.api-sports.io/football/teams/451.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1647141,
+      "kickoff": "2026-12-07T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 421,
+        "name": "Division di Honor",
+        "country": "Aruba"
+      },
+      "home": {
+        "name": "Caiquetio",
+        "logo": "https://media.api-sports.io/football/teams/8243.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "River Plate",
+        "logo": "https://media.api-sports.io/football/teams/8242.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1648057,
+      "kickoff": "2026-12-07T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1028,
+        "name": "CONCACAF Central American Cup",
+        "country": "World"
+      },
+      "home": {
+        "name": "LD Alajuelense",
+        "logo": "https://media.api-sports.io/football/teams/822.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "CS Cartagines",
+        "logo": "https://media.api-sports.io/football/teams/820.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653369,
+      "kickoff": "2026-12-07T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 129,
+        "name": "Primera Nacional",
+        "country": "Argentina"
+      },
+      "home": {
+        "name": "Tristan Suarez",
+        "logo": "https://media.api-sports.io/football/teams/1965.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Colon Santa Fe",
+        "logo": "https://media.api-sports.io/football/teams/448.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653643,
+      "kickoff": "2026-12-07T00:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 396,
+        "name": "Primera Division",
+        "country": "Nicaragua"
+      },
+      "home": {
+        "name": "Diriangén",
+        "logo": "https://media.api-sports.io/football/teams/4641.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Real Estelí",
+        "logo": "https://media.api-sports.io/football/teams/4645.png",
+        "goals": 0
+      }
+    },
     {
       "id": 1570054,
       "kickoff": "2026-12-06T20:00:00+00:00",

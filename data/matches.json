@@ -1,13 +1,13 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-07T01:23:52.487224+00:00",
+  "updated_at": "2026-12-07T04:24:42.756842+00:00",
   "date_utc": "2026-12-07",
   "matches": [
     {
       "id": 1647141,
       "kickoff": "2026-12-07T00:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 421,
         "name": "Division di Honor",
@@ -16,19 +16,19 @@
       "home": {
         "name": "Caiquetio",
         "logo": "https://media.api-sports.io/football/teams/8243.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "River Plate",
         "logo": "https://media.api-sports.io/football/teams/8242.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1648057,
       "kickoff": "2026-12-07T00:00:00+00:00",
-      "status": "2H",
-      "elapsed": 59,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 1028,
         "name": "CONCACAF Central American Cup",
@@ -37,7 +37,7 @@
       "home": {
         "name": "LD Alajuelense",
         "logo": "https://media.api-sports.io/football/teams/822.png",
-        "goals": 1
+        "goals": 3
       },
       "away": {
         "name": "CS Cartagines",
@@ -48,8 +48,8 @@
     {
       "id": 1653369,
       "kickoff": "2026-12-07T00:00:00+00:00",
-      "status": "2H",
-      "elapsed": 60,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 129,
         "name": "Primera Nacional",
@@ -63,14 +63,14 @@
       "away": {
         "name": "Colon Santa Fe",
         "logo": "https://media.api-sports.io/football/teams/448.png",
-        "goals": 0
+        "goals": 1
       }
     },
     {
       "id": 1653643,
       "kickoff": "2026-12-07T00:00:00+00:00",
-      "status": "2H",
-      "elapsed": 65,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 396,
         "name": "Primera Division",
@@ -90,8 +90,8 @@
     {
       "id": 1653411,
       "kickoff": "2026-12-07T01:00:00+00:00",
-      "status": "1H",
-      "elapsed": 25,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 128,
         "name": "Liga Profesional Argentina",
@@ -100,7 +100,7 @@
       "home": {
         "name": "Rosario Central",
         "logo": "https://media.api-sports.io/football/teams/437.png",
-        "goals": 1
+        "goals": 2
       },
       "away": {
         "name": "Boca Juniors",
@@ -111,8 +111,8 @@
     {
       "id": 1653456,
       "kickoff": "2026-12-07T02:07:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 262,
         "name": "Liga MX",
@@ -121,12 +121,12 @@
       "home": {
         "name": "Guadalajara Chivas",
         "logo": "https://media.api-sports.io/football/teams/2278.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Monterrey",
         "logo": "https://media.api-sports.io/football/teams/2282.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -1176,6 +1176,27 @@
       "away": {
         "name": "Golden Kicks",
         "logo": "https://media.api-sports.io/football/teams/21074.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1631002,
+      "kickoff": "2026-12-07T15:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 1196,
+        "name": "Division One League",
+        "country": "Ghana"
+      },
+      "home": {
+        "name": "Hakla SC",
+        "logo": "https://media.api-sports.io/football/teams/26799.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Koforidua",
+        "logo": "https://media.api-sports.io/football/teams/26801.png",
         "goals": null
       }
     },
