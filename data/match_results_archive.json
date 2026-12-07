@@ -1,8 +1,218 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-07T10:28:04.856333+00:00",
-  "total": 7308,
+  "updated_at": "2026-12-07T13:30:17.975882+00:00",
+  "total": 7318,
   "matches": [
+    {
+      "id": 1551508,
+      "kickoff": "2026-12-07T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 371,
+        "name": "First League",
+        "country": "Macedonia"
+      },
+      "home": {
+        "name": "Shkëndija Haraçinë",
+        "logo": "https://media.api-sports.io/football/teams/24781.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Vardar Skopje",
+        "logo": "https://media.api-sports.io/football/teams/574.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1565547,
+      "kickoff": "2026-12-07T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 333,
+        "name": "Premier League",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Zorya Luhansk",
+        "logo": "https://media.api-sports.io/football/teams/599.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Kudrivka",
+        "logo": "https://media.api-sports.io/football/teams/21953.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1565552,
+      "kickoff": "2026-12-07T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 333,
+        "name": "Premier League",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Veres Rivne",
+        "logo": "https://media.api-sports.io/football/teams/6501.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Livyi Bereh",
+        "logo": "https://media.api-sports.io/football/teams/17162.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1571237,
+      "kickoff": "2026-12-07T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 436,
+        "name": "Primera División RFEF - Group 2",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Atlético Madrid II",
+        "logo": "https://media.api-sports.io/football/teams/9570.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Rayo Majadahonda",
+        "logo": "https://media.api-sports.io/football/teams/861.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1598767,
+      "kickoff": "2026-12-07T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 701,
+        "name": "Liga Revelação U23",
+        "country": "Portugal"
+      },
+      "home": {
+        "name": "Gil Vicente U23",
+        "logo": "https://media.api-sports.io/football/teams/19825.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Leixões U23",
+        "logo": "https://media.api-sports.io/football/teams/15465.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1633955,
+      "kickoff": "2026-12-07T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 340,
+        "name": "V.League 1",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Da Nang",
+        "logo": "https://media.api-sports.io/football/teams/3669.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Viettel",
+        "logo": "https://media.api-sports.io/football/teams/3681.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1601945,
+      "kickoff": "2026-12-07T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 419,
+        "name": "Premyer Liqa",
+        "country": "Azerbaijan"
+      },
+      "home": {
+        "name": "Araz",
+        "logo": "https://media.api-sports.io/football/teams/11238.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Qarabag",
+        "logo": "https://media.api-sports.io/football/teams/556.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1591109,
+      "kickoff": "2026-12-07T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 554,
+        "name": "3. Lig - Group 3",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Karaköprü Belediyespor",
+        "logo": "https://media.api-sports.io/football/teams/7408.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Talasgücü Belediyespor",
+        "logo": "https://media.api-sports.io/football/teams/21995.png",
+        "goals": 5
+      }
+    },
+    {
+      "id": 1634875,
+      "kickoff": "2026-12-07T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 588,
+        "name": "National League",
+        "country": "Myanmar"
+      },
+      "home": {
+        "name": "Dagon",
+        "logo": "https://media.api-sports.io/football/teams/12532.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "GFA",
+        "logo": "https://media.api-sports.io/football/teams/12533.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1634876,
+      "kickoff": "2026-12-07T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 588,
+        "name": "National League",
+        "country": "Myanmar"
+      },
+      "home": {
+        "name": "Yangon Royals",
+        "logo": "https://media.api-sports.io/football/teams/28338.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "I.S.P.E",
+        "logo": "https://media.api-sports.io/football/teams/12526.png",
+        "goals": 0
+      }
+    },
     {
       "id": 1637733,
       "kickoff": "2026-12-07T08:30:00+00:00",
