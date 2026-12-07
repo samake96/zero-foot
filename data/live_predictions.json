@@ -1,449 +1,17 @@
 {
   "source": "ZEROFOOT",
-  "created_at": "2026-12-06T08:22:12.887019+00:00",
+  "created_at": "2026-12-07T08:56:35.109121+00:00",
   "model": "poisson_v33_prototype",
   "warning": "Experimental forecasts based on available historical data, not validated for future betting or guaranteed returns.",
-  "input_matches": 82,
-  "historical_matches": 2344,
-  "predictions_count": 23,
+  "input_matches": 69,
+  "historical_matches": 2404,
+  "predictions_count": 29,
   "skipped": {
-    "unmatched_team": 16,
+    "unmatched_team": 19,
     "unsupported_competition": 18,
-    "outside_next_7_days": 25
+    "outside_next_7_days": 3
   },
   "predictions": [
-    {
-      "match_id": 1557501,
-      "kickoff": "2026-12-06T14:00:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Everton",
-      "away": "Fulham",
-      "probabilities_1x2": {
-        "home": 0.4549,
-        "draw": 0.2736,
-        "away": 0.2715
-      },
-      "expected_goals": {
-        "home": 1.365,
-        "away": 0.988
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Everton",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.365,
-            "away": 0.988,
-            "text_fr": "Buts attendus selon le modele : 1.36 pour Everton, 0.99 pour Fulham.",
-            "text_en": "Model expected goals: Everton 1.36, Fulham 0.99."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Everton et 25 matchs a l'exterieur de Fulham.",
-            "text_en": "Statistical sample: 25 home games for Everton and 25 away games for Fulham."
-          }
-        ],
-        "opinion_fr": "Notre avis : Everton. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Everton to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1557504,
-      "kickoff": "2026-12-06T14:00:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Newcastle",
-      "away": "Sunderland",
-      "probabilities_1x2": {
-        "home": 0.513,
-        "draw": 0.2319,
-        "away": 0.2551
-      },
-      "expected_goals": {
-        "home": 1.793,
-        "away": 1.199
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Newcastle",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.793,
-            "away": 1.199,
-            "text_fr": "Buts attendus selon le modele : 1.79 pour Newcastle, 1.20 pour Sunderland.",
-            "text_en": "Model expected goals: Newcastle 1.79, Sunderland 1.20."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Newcastle et 25 matchs a l'exterieur de Sunderland.",
-            "text_en": "Statistical sample: 25 home games for Newcastle and 25 away games for Sunderland."
-          }
-        ],
-        "opinion_fr": "Notre avis : Newcastle. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Newcastle to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1575246,
-      "kickoff": "2026-12-06T14:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "FC Schalke 04",
-      "away": "Borussia Dortmund",
-      "probabilities_1x2": {
-        "home": 0.2242,
-        "draw": 0.2944,
-        "away": 0.4813
-      },
-      "expected_goals": {
-        "home": 0.756,
-        "away": 1.254
-      },
-      "historical_samples": {
-        "home": 5,
-        "away": 22
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Borussia Dortmund",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 0.756,
-            "away": 1.254,
-            "text_fr": "Buts attendus selon le modele : 0.76 pour FC Schalke 04, 1.25 pour Borussia Dortmund.",
-            "text_en": "Model expected goals: FC Schalke 04 0.76, Borussia Dortmund 1.25."
-          },
-          {
-            "type": "historical_samples",
-            "home": 5,
-            "away": 22,
-            "text_fr": "Base statistique : 5 matchs a domicile de FC Schalke 04 et 22 matchs a l'exterieur de Borussia Dortmund.",
-            "text_en": "Statistical sample: 5 home games for FC Schalke 04 and 22 away games for Borussia Dortmund."
-          }
-        ],
-        "opinion_fr": "Notre avis : Borussia Dortmund. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Borussia Dortmund to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1570474,
-      "kickoff": "2026-12-06T15:15:00+00:00",
-      "competition": "PD",
-      "league": "La Liga",
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "probabilities_1x2": {
-        "home": 0.2476,
-        "draw": 0.263,
-        "away": 0.4894
-      },
-      "expected_goals": {
-        "home": 0.967,
-        "away": 1.474
-      },
-      "historical_samples": {
-        "home": 26,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Real Madrid",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 0.967,
-            "away": 1.474,
-            "text_fr": "Buts attendus selon le modele : 0.97 pour Athletic Club, 1.47 pour Real Madrid.",
-            "text_en": "Model expected goals: Athletic Club 0.97, Real Madrid 1.47."
-          },
-          {
-            "type": "historical_samples",
-            "home": 26,
-            "away": 26,
-            "text_fr": "Base statistique : 26 matchs a domicile de Athletic Club et 26 matchs a l'exterieur de Real Madrid.",
-            "text_en": "Statistical sample: 26 home games for Athletic Club and 26 away games for Real Madrid."
-          }
-        ],
-        "opinion_fr": "Notre avis : Real Madrid. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Real Madrid to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1557506,
-      "kickoff": "2026-12-06T16:30:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Tottenham",
-      "away": "Arsenal",
-      "probabilities_1x2": {
-        "home": 0.1963,
-        "draw": 0.2456,
-        "away": 0.5581
-      },
-      "expected_goals": {
-        "home": 0.861,
-        "away": 1.641
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Arsenal",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 0.861,
-            "away": 1.641,
-            "text_fr": "Buts attendus selon le modele : 0.86 pour Tottenham, 1.64 pour Arsenal.",
-            "text_en": "Model expected goals: Tottenham 0.86, Arsenal 1.64."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Tottenham et 25 matchs a l'exterieur de Arsenal.",
-            "text_en": "Statistical sample: 25 home games for Tottenham and 25 away games for Arsenal."
-          }
-        ],
-        "opinion_fr": "Notre avis : Arsenal. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Arsenal to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1570477,
-      "kickoff": "2026-12-06T17:30:00+00:00",
-      "competition": "PD",
-      "league": "La Liga",
-      "home": "Getafe",
-      "away": "Valencia",
-      "probabilities_1x2": {
-        "home": 0.4148,
-        "draw": 0.3098,
-        "away": 0.2754
-      },
-      "expected_goals": {
-        "home": 1.105,
-        "away": 0.841
-      },
-      "historical_samples": {
-        "home": 26,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Getafe",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.105,
-            "away": 0.841,
-            "text_fr": "Buts attendus selon le modele : 1.10 pour Getafe, 0.84 pour Valencia.",
-            "text_en": "Model expected goals: Getafe 1.10, Valencia 0.84."
-          },
-          {
-            "type": "historical_samples",
-            "home": 26,
-            "away": 25,
-            "text_fr": "Base statistique : 26 matchs a domicile de Getafe et 25 matchs a l'exterieur de Valencia.",
-            "text_en": "Statistical sample: 26 home games for Getafe and 25 away games for Valencia."
-          }
-        ],
-        "opinion_fr": "Notre avis : Getafe. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Getafe to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1550217,
-      "kickoff": "2026-12-06T19:45:00+00:00",
-      "competition": "SA",
-      "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Parma",
-      "probabilities_1x2": {
-        "home": 0.5645,
-        "draw": 0.2515,
-        "away": 0.184
-      },
-      "expected_goals": {
-        "home": 1.584,
-        "away": 0.782
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "AC Milan",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.584,
-            "away": 0.782,
-            "text_fr": "Buts attendus selon le modele : 1.58 pour AC Milan, 0.78 pour Parma.",
-            "text_en": "Model expected goals: AC Milan 1.58, Parma 0.78."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de AC Milan et 25 matchs a l'exterieur de Parma.",
-            "text_en": "Statistical sample: 25 home games for AC Milan and 25 away games for Parma."
-          }
-        ],
-        "opinion_fr": "Notre avis : AC Milan. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: AC Milan to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1552839,
-      "kickoff": "2026-12-06T19:45:00+00:00",
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Marseille",
-      "away": "Nice",
-      "probabilities_1x2": {
-        "home": 0.6567,
-        "draw": 0.1797,
-        "away": 0.1636
-      },
-      "expected_goals": {
-        "home": 2.441,
-        "away": 1.153
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 22
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Marseille",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 2.441,
-            "away": 1.153,
-            "text_fr": "Buts attendus selon le modele : 2.44 pour Marseille, 1.15 pour Nice.",
-            "text_en": "Model expected goals: Marseille 2.44, Nice 1.15."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 22,
-            "text_fr": "Base statistique : 23 matchs a domicile de Marseille et 22 matchs a l'exterieur de Nice.",
-            "text_en": "Statistical sample: 23 home games for Marseille and 22 away games for Nice."
-          }
-        ],
-        "opinion_fr": "Notre avis : Marseille. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Marseille to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1570475,
-      "kickoff": "2026-12-06T20:00:00+00:00",
-      "competition": "PD",
-      "league": "La Liga",
-      "home": "Atletico Madrid",
-      "away": "Real Betis",
-      "probabilities_1x2": {
-        "home": 0.5513,
-        "draw": 0.2323,
-        "away": 0.2164
-      },
-      "expected_goals": {
-        "home": 1.785,
-        "away": 1.028
-      },
-      "historical_samples": {
-        "home": 25,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Atletico Madrid",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.785,
-            "away": 1.028,
-            "text_fr": "Buts attendus selon le modele : 1.78 pour Atletico Madrid, 1.03 pour Real Betis.",
-            "text_en": "Model expected goals: Atletico Madrid 1.78, Real Betis 1.03."
-          },
-          {
-            "type": "historical_samples",
-            "home": 25,
-            "away": 26,
-            "text_fr": "Base statistique : 25 matchs a domicile de Atletico Madrid et 26 matchs a l'exterieur de Real Betis.",
-            "text_en": "Statistical sample: 25 home games for Atletico Madrid and 26 away games for Real Betis."
-          }
-        ],
-        "opinion_fr": "Notre avis : Atletico Madrid. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Atletico Madrid to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
     {
       "match_id": 1570481,
       "kickoff": "2026-12-07T20:00:00+00:00",
@@ -452,12 +20,12 @@
       "home": "Sevilla",
       "away": "Malaga",
       "probabilities_1x2": {
-        "home": 0.4822,
-        "draw": 0.2769,
-        "away": 0.2409
+        "home": 0.482,
+        "draw": 0.277,
+        "away": 0.241
       },
       "expected_goals": {
-        "home": 1.366,
+        "home": 1.365,
         "away": 0.877
       },
       "historical_samples": {
@@ -471,10 +39,10 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.366,
+            "home": 1.365,
             "away": 0.877,
-            "text_fr": "Buts attendus selon le modele : 1.37 pour Sevilla, 0.88 pour Malaga.",
-            "text_en": "Model expected goals: Sevilla 1.37, Malaga 0.88."
+            "text_fr": "Buts attendus selon le modele : 1.36 pour Sevilla, 0.88 pour Malaga.",
+            "text_en": "Model expected goals: Sevilla 1.36, Malaga 0.88."
           },
           {
             "type": "historical_samples",
@@ -548,12 +116,12 @@
       "home": "Auxerre",
       "away": "Toulouse",
       "probabilities_1x2": {
-        "home": 0.3104,
-        "draw": 0.2815,
-        "away": 0.4082
+        "home": 0.3113,
+        "draw": 0.2814,
+        "away": 0.4073
       },
       "expected_goals": {
-        "home": 1.054,
+        "home": 1.057,
         "away": 1.252
       },
       "historical_samples": {
@@ -567,10 +135,10 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.054,
+            "home": 1.057,
             "away": 1.252,
-            "text_fr": "Buts attendus selon le modele : 1.05 pour Auxerre, 1.25 pour Toulouse.",
-            "text_en": "Model expected goals: Auxerre 1.05, Toulouse 1.25."
+            "text_fr": "Buts attendus selon le modele : 1.06 pour Auxerre, 1.25 pour Toulouse.",
+            "text_en": "Model expected goals: Auxerre 1.06, Toulouse 1.25."
           },
           {
             "type": "historical_samples",
@@ -596,16 +164,16 @@
       "home": "Cagliari",
       "away": "Venezia",
       "probabilities_1x2": {
-        "home": 0.5125,
-        "draw": 0.2663,
-        "away": 0.2212
+        "home": 0.5011,
+        "draw": 0.2717,
+        "away": 0.2272
       },
       "expected_goals": {
-        "home": 1.46,
-        "away": 0.858
+        "home": 1.414,
+        "away": 0.855
       },
       "historical_samples": {
-        "home": 24,
+        "home": 25,
         "away": 6
       },
       "analysis": {
@@ -615,17 +183,17 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.46,
-            "away": 0.858,
-            "text_fr": "Buts attendus selon le modele : 1.46 pour Cagliari, 0.86 pour Venezia.",
-            "text_en": "Model expected goals: Cagliari 1.46, Venezia 0.86."
+            "home": 1.414,
+            "away": 0.855,
+            "text_fr": "Buts attendus selon le modele : 1.41 pour Cagliari, 0.85 pour Venezia.",
+            "text_en": "Model expected goals: Cagliari 1.41, Venezia 0.85."
           },
           {
             "type": "historical_samples",
-            "home": 24,
+            "home": 25,
             "away": 6,
-            "text_fr": "Base statistique : 24 matchs a domicile de Cagliari et 6 matchs a l'exterieur de Venezia.",
-            "text_en": "Statistical sample: 24 home games for Cagliari and 6 away games for Venezia."
+            "text_fr": "Base statistique : 25 matchs a domicile de Cagliari et 6 matchs a l'exterieur de Venezia.",
+            "text_en": "Statistical sample: 25 home games for Cagliari and 6 away games for Venezia."
           }
         ],
         "opinion_fr": "Notre avis : Cagliari. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
@@ -644,13 +212,13 @@
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
       "probabilities_1x2": {
-        "home": 0.6389,
+        "home": 0.6388,
         "draw": 0.1884,
-        "away": 0.1726
+        "away": 0.1728
       },
       "expected_goals": {
-        "home": 2.319,
-        "away": 1.132
+        "home": 2.32,
+        "away": 1.134
       },
       "historical_samples": {
         "home": 23,
@@ -663,8 +231,8 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 2.319,
-            "away": 1.132,
+            "home": 2.32,
+            "away": 1.134,
             "text_fr": "Buts attendus selon le modele : 2.32 pour Borussia Dortmund, 1.13 pour FC Augsburg.",
             "text_en": "Model expected goals: Borussia Dortmund 2.32, FC Augsburg 1.13."
           },
@@ -694,11 +262,11 @@
       "probabilities_1x2": {
         "home": 0.6493,
         "draw": 0.2039,
-        "away": 0.1468
+        "away": 0.1469
       },
       "expected_goals": {
-        "home": 2.024,
-        "away": 0.841
+        "home": 2.025,
+        "away": 0.842
       },
       "historical_samples": {
         "home": 22,
@@ -711,8 +279,8 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 2.024,
-            "away": 0.841,
+            "home": 2.025,
+            "away": 0.842,
             "text_fr": "Buts attendus selon le modele : 2.02 pour VfB Stuttgart, 0.84 pour Union Berlin.",
             "text_en": "Model expected goals: VfB Stuttgart 2.02, Union Berlin 0.84."
           },
@@ -740,13 +308,13 @@
       "home": "1. FC Köln",
       "away": "RB Leipzig",
       "probabilities_1x2": {
-        "home": 0.4101,
-        "draw": 0.2243,
-        "away": 0.3656
+        "home": 0.4097,
+        "draw": 0.2242,
+        "away": 0.3661
       },
       "expected_goals": {
         "home": 1.779,
-        "away": 1.671
+        "away": 1.674
       },
       "historical_samples": {
         "home": 23,
@@ -760,7 +328,7 @@
           {
             "type": "expected_goals",
             "home": 1.779,
-            "away": 1.671,
+            "away": 1.674,
             "text_fr": "Buts attendus selon le modele : 1.78 pour 1. FC Köln, 1.67 pour RB Leipzig.",
             "text_en": "Model expected goals: 1. FC Köln 1.78, RB Leipzig 1.67."
           },
@@ -788,13 +356,13 @@
       "home": "Fulham",
       "away": "Brentford",
       "probabilities_1x2": {
-        "home": 0.4417,
-        "draw": 0.2503,
-        "away": 0.308
+        "home": 0.4407,
+        "draw": 0.2501,
+        "away": 0.3093
       },
       "expected_goals": {
-        "home": 1.542,
-        "away": 1.247
+        "home": 1.543,
+        "away": 1.252
       },
       "historical_samples": {
         "home": 25,
@@ -807,8 +375,8 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.542,
-            "away": 1.247,
+            "home": 1.543,
+            "away": 1.252,
             "text_fr": "Buts attendus selon le modele : 1.54 pour Fulham, 1.25 pour Brentford.",
             "text_en": "Model expected goals: Fulham 1.54, Brentford 1.25."
           },
@@ -836,17 +404,17 @@
       "home": "Liverpool",
       "away": "Leeds",
       "probabilities_1x2": {
-        "home": 0.5481,
-        "draw": 0.2373,
-        "away": 0.2146
+        "home": 0.5605,
+        "draw": 0.2347,
+        "away": 0.2049
       },
       "expected_goals": {
-        "home": 1.729,
-        "away": 0.987
+        "home": 1.754,
+        "away": 0.96
       },
       "historical_samples": {
-        "home": 25,
-        "away": 25
+        "home": 26,
+        "away": 26
       },
       "analysis": {
         "pick": "home",
@@ -855,17 +423,17 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.729,
-            "away": 0.987,
-            "text_fr": "Buts attendus selon le modele : 1.73 pour Liverpool, 0.99 pour Leeds.",
-            "text_en": "Model expected goals: Liverpool 1.73, Leeds 0.99."
+            "home": 1.754,
+            "away": 0.96,
+            "text_fr": "Buts attendus selon le modele : 1.75 pour Liverpool, 0.96 pour Leeds.",
+            "text_en": "Model expected goals: Liverpool 1.75, Leeds 0.96."
           },
           {
             "type": "historical_samples",
-            "home": 25,
-            "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Liverpool et 25 matchs a l'exterieur de Leeds.",
-            "text_en": "Statistical sample: 25 home games for Liverpool and 25 away games for Leeds."
+            "home": 26,
+            "away": 26,
+            "text_fr": "Base statistique : 26 matchs a domicile de Liverpool et 26 matchs a l'exterieur de Leeds.",
+            "text_en": "Statistical sample: 26 home games for Liverpool and 26 away games for Leeds."
           }
         ],
         "opinion_fr": "Notre avis : Liverpool. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
@@ -884,13 +452,13 @@
       "home": "Paris Saint Germain",
       "away": "Paris FC",
       "probabilities_1x2": {
-        "home": 0.6221,
-        "draw": 0.2284,
-        "away": 0.1495
+        "home": 0.6238,
+        "draw": 0.2275,
+        "away": 0.1487
       },
       "expected_goals": {
-        "home": 1.764,
-        "away": 0.727
+        "home": 1.771,
+        "away": 0.726
       },
       "historical_samples": {
         "home": 22,
@@ -903,10 +471,10 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.764,
-            "away": 0.727,
-            "text_fr": "Buts attendus selon le modele : 1.76 pour Paris Saint Germain, 0.73 pour Paris FC.",
-            "text_en": "Model expected goals: Paris Saint Germain 1.76, Paris FC 0.73."
+            "home": 1.771,
+            "away": 0.726,
+            "text_fr": "Buts attendus selon le modele : 1.77 pour Paris Saint Germain, 0.73 pour Paris FC.",
+            "text_en": "Model expected goals: Paris Saint Germain 1.77, Paris FC 0.73."
           },
           {
             "type": "historical_samples",
@@ -932,16 +500,16 @@
       "home": "Manchester City",
       "away": "Chelsea",
       "probabilities_1x2": {
-        "home": 0.5798,
-        "draw": 0.2087,
-        "away": 0.2115
+        "home": 0.5862,
+        "draw": 0.2083,
+        "away": 0.2055
       },
       "expected_goals": {
-        "home": 2.083,
-        "away": 1.187
+        "home": 2.081,
+        "away": 1.157
       },
       "historical_samples": {
-        "home": 25,
+        "home": 26,
         "away": 25
       },
       "analysis": {
@@ -951,17 +519,17 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 2.083,
-            "away": 1.187,
-            "text_fr": "Buts attendus selon le modele : 2.08 pour Manchester City, 1.19 pour Chelsea.",
-            "text_en": "Model expected goals: Manchester City 2.08, Chelsea 1.19."
+            "home": 2.081,
+            "away": 1.157,
+            "text_fr": "Buts attendus selon le modele : 2.08 pour Manchester City, 1.16 pour Chelsea.",
+            "text_en": "Model expected goals: Manchester City 2.08, Chelsea 1.16."
           },
           {
             "type": "historical_samples",
-            "home": 25,
+            "home": 26,
             "away": 25,
-            "text_fr": "Base statistique : 25 matchs a domicile de Manchester City et 25 matchs a l'exterieur de Chelsea.",
-            "text_en": "Statistical sample: 25 home games for Manchester City and 25 away games for Chelsea."
+            "text_fr": "Base statistique : 26 matchs a domicile de Manchester City et 25 matchs a l'exterieur de Chelsea.",
+            "text_en": "Statistical sample: 26 home games for Manchester City and 25 away games for Chelsea."
           }
         ],
         "opinion_fr": "Notre avis : Manchester City. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
@@ -980,13 +548,13 @@
       "home": "Borussia Mönchengladbach",
       "away": "Eintracht Frankfurt",
       "probabilities_1x2": {
-        "home": 0.3786,
-        "draw": 0.2171,
-        "away": 0.4043
+        "home": 0.3782,
+        "draw": 0.2169,
+        "away": 0.4048
       },
       "expected_goals": {
-        "home": 1.801,
-        "away": 1.865
+        "home": 1.802,
+        "away": 1.868
       },
       "historical_samples": {
         "home": 22,
@@ -999,10 +567,10 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.801,
-            "away": 1.865,
-            "text_fr": "Buts attendus selon le modele : 1.80 pour Borussia Mönchengladbach, 1.86 pour Eintracht Frankfurt.",
-            "text_en": "Model expected goals: Borussia Mönchengladbach 1.80, Eintracht Frankfurt 1.86."
+            "home": 1.802,
+            "away": 1.868,
+            "text_fr": "Buts attendus selon le modele : 1.80 pour Borussia Mönchengladbach, 1.87 pour Eintracht Frankfurt.",
+            "text_en": "Model expected goals: Borussia Mönchengladbach 1.80, Eintracht Frankfurt 1.87."
           },
           {
             "type": "historical_samples",
@@ -1028,17 +596,17 @@
       "home": "Le Havre",
       "away": "Le Mans",
       "probabilities_1x2": {
-        "home": 0.3396,
-        "draw": 0.2585,
-        "away": 0.4019
+        "home": 0.3358,
+        "draw": 0.2692,
+        "away": 0.395
       },
       "expected_goals": {
-        "home": 1.273,
-        "away": 1.408
+        "home": 1.19,
+        "away": 1.314
       },
       "historical_samples": {
         "home": 24,
-        "away": 6
+        "away": 7
       },
       "analysis": {
         "pick": "away",
@@ -1047,17 +615,17 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.273,
-            "away": 1.408,
-            "text_fr": "Buts attendus selon le modele : 1.27 pour Le Havre, 1.41 pour Le Mans.",
-            "text_en": "Model expected goals: Le Havre 1.27, Le Mans 1.41."
+            "home": 1.19,
+            "away": 1.314,
+            "text_fr": "Buts attendus selon le modele : 1.19 pour Le Havre, 1.31 pour Le Mans.",
+            "text_en": "Model expected goals: Le Havre 1.19, Le Mans 1.31."
           },
           {
             "type": "historical_samples",
             "home": 24,
-            "away": 6,
-            "text_fr": "Base statistique : 24 matchs a domicile de Le Havre et 6 matchs a l'exterieur de Le Mans.",
-            "text_en": "Statistical sample: 24 home games for Le Havre and 6 away games for Le Mans."
+            "away": 7,
+            "text_fr": "Base statistique : 24 matchs a domicile de Le Havre et 7 matchs a l'exterieur de Le Mans.",
+            "text_en": "Statistical sample: 24 home games for Le Havre and 7 away games for Le Mans."
           }
         ],
         "opinion_fr": "Notre avis : Le Mans. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
@@ -1076,13 +644,13 @@
       "home": "Nice",
       "away": "Lens",
       "probabilities_1x2": {
-        "home": 0.2662,
-        "draw": 0.2205,
-        "away": 0.5133
+        "home": 0.2674,
+        "draw": 0.2206,
+        "away": 0.512
       },
       "expected_goals": {
-        "home": 1.349,
-        "away": 1.942
+        "home": 1.354,
+        "away": 1.941
       },
       "historical_samples": {
         "home": 24,
@@ -1095,8 +663,8 @@
         "reasons": [
           {
             "type": "expected_goals",
-            "home": 1.349,
-            "away": 1.942,
+            "home": 1.354,
+            "away": 1.941,
             "text_fr": "Buts attendus selon le modele : 1.35 pour Nice, 1.94 pour Lens.",
             "text_en": "Model expected goals: Nice 1.35, Lens 1.94."
           },
@@ -1110,6 +678,726 @@
         ],
         "opinion_fr": "Notre avis : Lens. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
         "opinion_en": "Our view: Lens to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1550232,
+      "kickoff": "2026-12-13T11:30:00+00:00",
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Lazio",
+      "away": "AS Roma",
+      "probabilities_1x2": {
+        "home": 0.3054,
+        "draw": 0.2431,
+        "away": 0.4514
+      },
+      "expected_goals": {
+        "home": 1.295,
+        "away": 1.624
+      },
+      "historical_samples": {
+        "home": 26,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "AS Roma",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.295,
+            "away": 1.624,
+            "text_fr": "Buts attendus selon le modele : 1.29 pour Lazio, 1.62 pour AS Roma.",
+            "text_en": "Model expected goals: Lazio 1.29, AS Roma 1.62."
+          },
+          {
+            "type": "historical_samples",
+            "home": 26,
+            "away": 26,
+            "text_fr": "Base statistique : 26 matchs a domicile de Lazio et 26 matchs a l'exterieur de AS Roma.",
+            "text_en": "Statistical sample: 26 home games for Lazio and 26 away games for AS Roma."
+          }
+        ],
+        "opinion_fr": "Notre avis : AS Roma. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: AS Roma to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1550230,
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Inter",
+      "away": "Torino",
+      "probabilities_1x2": {
+        "home": 0.7865,
+        "draw": 0.1319,
+        "away": 0.0816
+      },
+      "expected_goals": {
+        "home": 2.839,
+        "away": 0.832
+      },
+      "historical_samples": {
+        "home": 26,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Inter",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 2.839,
+            "away": 0.832,
+            "text_fr": "Buts attendus selon le modele : 2.84 pour Inter, 0.83 pour Torino.",
+            "text_en": "Model expected goals: Inter 2.84, Torino 0.83."
+          },
+          {
+            "type": "historical_samples",
+            "home": 26,
+            "away": 26,
+            "text_fr": "Base statistique : 26 matchs a domicile de Inter et 26 matchs a l'exterieur de Torino.",
+            "text_en": "Statistical sample: 26 home games for Inter and 26 away games for Torino."
+          }
+        ],
+        "opinion_fr": "Notre avis : Inter. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Inter to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557507,
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "probabilities_1x2": {
+        "home": 0.6699,
+        "draw": 0.1873,
+        "away": 0.1428
+      },
+      "expected_goals": {
+        "home": 2.237,
+        "away": 0.929
+      },
+      "historical_samples": {
+        "home": 25,
+        "away": 25
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Arsenal",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 2.237,
+            "away": 0.929,
+            "text_fr": "Buts attendus selon le modele : 2.24 pour Arsenal, 0.93 pour Bournemouth.",
+            "text_en": "Model expected goals: Arsenal 2.24, Bournemouth 0.93."
+          },
+          {
+            "type": "historical_samples",
+            "home": 25,
+            "away": 25,
+            "text_fr": "Base statistique : 25 matchs a domicile de Arsenal et 25 matchs a l'exterieur de Bournemouth.",
+            "text_en": "Statistical sample: 25 home games for Arsenal and 25 away games for Bournemouth."
+          }
+        ],
+        "opinion_fr": "Notre avis : Arsenal. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Arsenal to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557508,
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Brighton",
+      "away": "Everton",
+      "probabilities_1x2": {
+        "home": 0.5403,
+        "draw": 0.2571,
+        "away": 0.2026
+      },
+      "expected_goals": {
+        "home": 1.539,
+        "away": 0.831
+      },
+      "historical_samples": {
+        "home": 25,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Brighton",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.539,
+            "away": 0.831,
+            "text_fr": "Buts attendus selon le modele : 1.54 pour Brighton, 0.83 pour Everton.",
+            "text_en": "Model expected goals: Brighton 1.54, Everton 0.83."
+          },
+          {
+            "type": "historical_samples",
+            "home": 25,
+            "away": 26,
+            "text_fr": "Base statistique : 25 matchs a domicile de Brighton et 26 matchs a l'exterieur de Everton.",
+            "text_en": "Statistical sample: 25 home games for Brighton and 26 away games for Everton."
+          }
+        ],
+        "opinion_fr": "Notre avis : Brighton. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Brighton to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557516,
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "probabilities_1x2": {
+        "home": 0.3656,
+        "draw": 0.2791,
+        "away": 0.3554
+      },
+      "expected_goals": {
+        "home": 1.192,
+        "away": 1.172
+      },
+      "historical_samples": {
+        "home": 25,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Sunderland",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.192,
+            "away": 1.172,
+            "text_fr": "Buts attendus selon le modele : 1.19 pour Sunderland, 1.17 pour Nottingham Forest.",
+            "text_en": "Model expected goals: Sunderland 1.19, Nottingham Forest 1.17."
+          },
+          {
+            "type": "historical_samples",
+            "home": 25,
+            "away": 26,
+            "text_fr": "Base statistique : 25 matchs a domicile de Sunderland et 26 matchs a l'exterieur de Nottingham Forest.",
+            "text_en": "Statistical sample: 25 home games for Sunderland and 26 away games for Nottingham Forest."
+          }
+        ],
+        "opinion_fr": "Notre avis : Sunderland. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: Sunderland to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1570483,
+      "kickoff": "2026-12-13T16:00:00+00:00",
+      "competition": "PD",
+      "league": "La Liga",
+      "home": "Atletico Madrid",
+      "away": "Valencia",
+      "probabilities_1x2": {
+        "home": 0.5804,
+        "draw": 0.2212,
+        "away": 0.1985
+      },
+      "expected_goals": {
+        "home": 1.902,
+        "away": 1.018
+      },
+      "historical_samples": {
+        "home": 26,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Atletico Madrid",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.902,
+            "away": 1.018,
+            "text_fr": "Buts attendus selon le modele : 1.90 pour Atletico Madrid, 1.02 pour Valencia.",
+            "text_en": "Model expected goals: Atletico Madrid 1.90, Valencia 1.02."
+          },
+          {
+            "type": "historical_samples",
+            "home": 26,
+            "away": 26,
+            "text_fr": "Base statistique : 26 matchs a domicile de Atletico Madrid et 26 matchs a l'exterieur de Valencia.",
+            "text_en": "Statistical sample: 26 home games for Atletico Madrid and 26 away games for Valencia."
+          }
+        ],
+        "opinion_fr": "Notre avis : Atletico Madrid. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Atletico Madrid to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1570486,
+      "kickoff": "2026-12-13T16:00:00+00:00",
+      "competition": "PD",
+      "league": "La Liga",
+      "home": "Elche",
+      "away": "Sevilla",
+      "probabilities_1x2": {
+        "home": 0.413,
+        "draw": 0.2363,
+        "away": 0.3507
+      },
+      "expected_goals": {
+        "home": 1.641,
+        "away": 1.496
+      },
+      "historical_samples": {
+        "home": 26,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Elche",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.641,
+            "away": 1.496,
+            "text_fr": "Buts attendus selon le modele : 1.64 pour Elche, 1.50 pour Sevilla.",
+            "text_en": "Model expected goals: Elche 1.64, Sevilla 1.50."
+          },
+          {
+            "type": "historical_samples",
+            "home": 26,
+            "away": 26,
+            "text_fr": "Base statistique : 26 matchs a domicile de Elche et 26 matchs a l'exterieur de Sevilla.",
+            "text_en": "Statistical sample: 26 home games for Elche and 26 away games for Sevilla."
+          }
+        ],
+        "opinion_fr": "Notre avis : Elche. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: Elche to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1570487,
+      "kickoff": "2026-12-13T16:00:00+00:00",
+      "competition": "PD",
+      "league": "La Liga",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "probabilities_1x2": {
+        "home": 0.3083,
+        "draw": 0.3079,
+        "away": 0.3839
+      },
+      "expected_goals": {
+        "home": 0.925,
+        "away": 1.07
+      },
+      "historical_samples": {
+        "home": 26,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Celta Vigo",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 0.925,
+            "away": 1.07,
+            "text_fr": "Buts attendus selon le modele : 0.93 pour Espanyol, 1.07 pour Celta Vigo.",
+            "text_en": "Model expected goals: Espanyol 0.93, Celta Vigo 1.07."
+          },
+          {
+            "type": "historical_samples",
+            "home": 26,
+            "away": 26,
+            "text_fr": "Base statistique : 26 matchs a domicile de Espanyol et 26 matchs a l'exterieur de Celta Vigo.",
+            "text_en": "Statistical sample: 26 home games for Espanyol and 26 away games for Celta Vigo."
+          }
+        ],
+        "opinion_fr": "Notre avis : Celta Vigo. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: Celta Vigo to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1570491,
+      "kickoff": "2026-12-13T16:00:00+00:00",
+      "competition": "PD",
+      "league": "La Liga",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "probabilities_1x2": {
+        "home": 0.5191,
+        "draw": 0.2565,
+        "away": 0.2244
+      },
+      "expected_goals": {
+        "home": 1.542,
+        "away": 0.918
+      },
+      "historical_samples": {
+        "home": 27,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Real Sociedad",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.542,
+            "away": 0.918,
+            "text_fr": "Buts attendus selon le modele : 1.54 pour Real Sociedad, 0.92 pour Getafe.",
+            "text_en": "Model expected goals: Real Sociedad 1.54, Getafe 0.92."
+          },
+          {
+            "type": "historical_samples",
+            "home": 27,
+            "away": 26,
+            "text_fr": "Base statistique : 27 matchs a domicile de Real Sociedad et 26 matchs a l'exterieur de Getafe.",
+            "text_en": "Statistical sample: 27 home games for Real Sociedad and 26 away games for Getafe."
+          }
+        ],
+        "opinion_fr": "Notre avis : Real Sociedad. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Real Sociedad to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1570492,
+      "kickoff": "2026-12-13T16:00:00+00:00",
+      "competition": "PD",
+      "league": "La Liga",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "probabilities_1x2": {
+        "home": 0.6696,
+        "draw": 0.1905,
+        "away": 0.14
+      },
+      "expected_goals": {
+        "home": 2.181,
+        "away": 0.885
+      },
+      "historical_samples": {
+        "home": 26,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Villarreal",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 2.181,
+            "away": 0.885,
+            "text_fr": "Buts attendus selon le modele : 2.18 pour Villarreal, 0.89 pour Rayo Vallecano.",
+            "text_en": "Model expected goals: Villarreal 2.18, Rayo Vallecano 0.89."
+          },
+          {
+            "type": "historical_samples",
+            "home": 26,
+            "away": 26,
+            "text_fr": "Base statistique : 26 matchs a domicile de Villarreal et 26 matchs a l'exterieur de Rayo Vallecano.",
+            "text_en": "Statistical sample: 26 home games for Villarreal and 26 away games for Rayo Vallecano."
+          }
+        ],
+        "opinion_fr": "Notre avis : Villarreal. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Villarreal to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1575248,
+      "kickoff": "2026-12-13T16:30:00+00:00",
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "1899 Hoffenheim",
+      "away": "Bayern München",
+      "probabilities_1x2": {
+        "home": 0.1859,
+        "draw": 0.1856,
+        "away": 0.6286
+      },
+      "expected_goals": {
+        "home": 1.257,
+        "away": 2.41
+      },
+      "historical_samples": {
+        "home": 23,
+        "away": 23
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Bayern München",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.257,
+            "away": 2.41,
+            "text_fr": "Buts attendus selon le modele : 1.26 pour 1899 Hoffenheim, 2.41 pour Bayern München.",
+            "text_en": "Model expected goals: 1899 Hoffenheim 1.26, Bayern München 2.41."
+          },
+          {
+            "type": "historical_samples",
+            "home": 23,
+            "away": 23,
+            "text_fr": "Base statistique : 23 matchs a domicile de 1899 Hoffenheim et 23 matchs a l'exterieur de Bayern München.",
+            "text_en": "Statistical sample: 23 home games for 1899 Hoffenheim and 23 away games for Bayern München."
+          }
+        ],
+        "opinion_fr": "Notre avis : Bayern München. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Bayern München to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1575255,
+      "kickoff": "2026-12-13T18:30:00+00:00",
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "Werder Bremen",
+      "away": "Bayer Leverkusen",
+      "probabilities_1x2": {
+        "home": 0.316,
+        "draw": 0.2173,
+        "away": 0.4667
+      },
+      "expected_goals": {
+        "home": 1.592,
+        "away": 1.963
+      },
+      "historical_samples": {
+        "home": 23,
+        "away": 23
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Bayer Leverkusen",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.592,
+            "away": 1.963,
+            "text_fr": "Buts attendus selon le modele : 1.59 pour Werder Bremen, 1.96 pour Bayer Leverkusen.",
+            "text_en": "Model expected goals: Werder Bremen 1.59, Bayer Leverkusen 1.96."
+          },
+          {
+            "type": "historical_samples",
+            "home": 23,
+            "away": 23,
+            "text_fr": "Base statistique : 23 matchs a domicile de Werder Bremen et 23 matchs a l'exterieur de Bayer Leverkusen.",
+            "text_en": "Statistical sample: 23 home games for Werder Bremen and 23 away games for Bayer Leverkusen."
+          }
+        ],
+        "opinion_fr": "Notre avis : Bayer Leverkusen. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Bayer Leverkusen to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557510,
+      "kickoff": "2026-12-13T19:00:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "probabilities_1x2": {
+        "home": 0.2923,
+        "draw": 0.2468,
+        "away": 0.4609
+      },
+      "expected_goals": {
+        "home": 1.223,
+        "away": 1.598
+      },
+      "historical_samples": {
+        "home": 25,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Manchester United",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.223,
+            "away": 1.598,
+            "text_fr": "Buts attendus selon le modele : 1.22 pour Crystal Palace, 1.60 pour Manchester United.",
+            "text_en": "Model expected goals: Crystal Palace 1.22, Manchester United 1.60."
+          },
+          {
+            "type": "historical_samples",
+            "home": 25,
+            "away": 26,
+            "text_fr": "Base statistique : 25 matchs a domicile de Crystal Palace et 26 matchs a l'exterieur de Manchester United.",
+            "text_en": "Statistical sample: 25 home games for Crystal Palace and 26 away games for Manchester United."
+          }
+        ],
+        "opinion_fr": "Notre avis : Manchester United. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Manchester United to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1550234,
+      "kickoff": "2026-12-13T19:45:00+00:00",
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Napoli",
+      "away": "AC Milan",
+      "probabilities_1x2": {
+        "home": 0.3186,
+        "draw": 0.2861,
+        "away": 0.3954
+      },
+      "expected_goals": {
+        "home": 1.049,
+        "away": 1.204
+      },
+      "historical_samples": {
+        "home": 26,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "AC Milan",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.049,
+            "away": 1.204,
+            "text_fr": "Buts attendus selon le modele : 1.05 pour Napoli, 1.20 pour AC Milan.",
+            "text_en": "Model expected goals: Napoli 1.05, AC Milan 1.20."
+          },
+          {
+            "type": "historical_samples",
+            "home": 26,
+            "away": 26,
+            "text_fr": "Base statistique : 26 matchs a domicile de Napoli et 26 matchs a l'exterieur de AC Milan.",
+            "text_en": "Statistical sample: 26 home games for Napoli and 26 away games for AC Milan."
+          }
+        ],
+        "opinion_fr": "Notre avis : AC Milan. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: AC Milan to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1552854,
+      "kickoff": "2026-12-13T19:45:00+00:00",
+      "competition": "FL1",
+      "league": "Ligue 1",
+      "home": "Lyon",
+      "away": "Marseille",
+      "probabilities_1x2": {
+        "home": 0.4643,
+        "draw": 0.2474,
+        "away": 0.2883
+      },
+      "expected_goals": {
+        "home": 1.595,
+        "away": 1.205
+      },
+      "historical_samples": {
+        "home": 23,
+        "away": 23
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Lyon",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.595,
+            "away": 1.205,
+            "text_fr": "Buts attendus selon le modele : 1.59 pour Lyon, 1.21 pour Marseille.",
+            "text_en": "Model expected goals: Lyon 1.59, Marseille 1.21."
+          },
+          {
+            "type": "historical_samples",
+            "home": 23,
+            "away": 23,
+            "text_fr": "Base statistique : 23 matchs a domicile de Lyon et 23 matchs a l'exterieur de Marseille.",
+            "text_en": "Statistical sample: 23 home games for Lyon and 23 away games for Marseille."
+          }
+        ],
+        "opinion_fr": "Notre avis : Lyon. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Lyon to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
         "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
         "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
       },
