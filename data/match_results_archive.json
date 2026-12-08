@@ -1,8 +1,29 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-08T07:29:41.600052+00:00",
-  "total": 7419,
+  "updated_at": "2026-12-08T10:19:09.339104+00:00",
+  "total": 7420,
   "matches": [
+    {
+      "id": 1650739,
+      "kickoff": "2026-12-08T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1253,
+        "name": "Liga Nusantara",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Pesinga Ngawi",
+        "logo": "https://media.api-sports.io/football/teams/28720.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Persegres Gresik United",
+        "logo": "https://media.api-sports.io/football/teams/15800.png",
+        "goals": 3
+      }
+    },
     {
       "id": 1654254,
       "kickoff": "2026-12-08T01:00:00+00:00",
