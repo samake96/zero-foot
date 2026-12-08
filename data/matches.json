@@ -1,13 +1,13 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-08T01:25:29.903756+00:00",
+  "updated_at": "2026-12-08T04:15:39.547865+00:00",
   "date_utc": "2026-12-08",
   "matches": [
     {
       "id": 1647142,
       "kickoff": "2026-12-08T00:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 421,
         "name": "Division di Honor",
@@ -16,19 +16,19 @@
       "home": {
         "name": "La Fama",
         "logo": "https://media.api-sports.io/football/teams/8239.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Britannia",
         "logo": "https://media.api-sports.io/football/teams/8234.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1654254,
       "kickoff": "2026-12-08T01:00:00+00:00",
-      "status": "1H",
-      "elapsed": 24,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 322,
         "name": "Premier League",
