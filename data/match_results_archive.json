@@ -1,8 +1,1562 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-08T19:10:19.200663+00:00",
-  "total": 7528,
+  "updated_at": "2026-12-08T22:03:39.753715+00:00",
+  "total": 7604,
   "matches": [
+    {
+      "id": 1563311,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 40,
+        "name": "Championship",
+        "country": "England"
+      },
+      "home": {
+        "name": "Birmingham",
+        "logo": "https://media.api-sports.io/football/teams/54.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Watford",
+        "logo": "https://media.api-sports.io/football/teams/38.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1563317,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 40,
+        "name": "Championship",
+        "country": "England"
+      },
+      "home": {
+        "name": "West Ham",
+        "logo": "https://media.api-sports.io/football/teams/48.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Middlesbrough",
+        "logo": "https://media.api-sports.io/football/teams/70.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1635615,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World"
+      },
+      "home": {
+        "name": "AS Roma",
+        "logo": "https://media.api-sports.io/football/teams/497.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Sporting CP",
+        "logo": "https://media.api-sports.io/football/teams/228.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1635618,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World"
+      },
+      "home": {
+        "name": "Aston Villa",
+        "logo": "https://media.api-sports.io/football/teams/66.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Paris Saint Germain",
+        "logo": "https://media.api-sports.io/football/teams/85.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1635626,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World"
+      },
+      "home": {
+        "name": "Barcelona",
+        "logo": "https://media.api-sports.io/football/teams/529.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Manchester City",
+        "logo": "https://media.api-sports.io/football/teams/50.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1635633,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World"
+      },
+      "home": {
+        "name": "Bayern München",
+        "logo": "https://media.api-sports.io/football/teams/157.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Slavia Praha",
+        "logo": "https://media.api-sports.io/football/teams/560.png",
+        "goals": 5
+      }
+    },
+    {
+      "id": 1635696,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World"
+      },
+      "home": {
+        "name": "Manchester United",
+        "logo": "https://media.api-sports.io/football/teams/33.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "RB Leipzig",
+        "logo": "https://media.api-sports.io/football/teams/173.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1635699,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World"
+      },
+      "home": {
+        "name": "Napoli",
+        "logo": "https://media.api-sports.io/football/teams/492.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Club Brugge KV",
+        "logo": "https://media.api-sports.io/football/teams/569.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1562078,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 408,
+        "name": "Premiership",
+        "country": "Northern-Ireland"
+      },
+      "home": {
+        "name": "Larne",
+        "logo": "https://media.api-sports.io/football/teams/5354.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Dungannon Swifts",
+        "logo": "https://media.api-sports.io/football/teams/5351.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1563312,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 40,
+        "name": "Championship",
+        "country": "England"
+      },
+      "home": {
+        "name": "Blackburn",
+        "logo": "https://media.api-sports.io/football/teams/67.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Norwich",
+        "logo": "https://media.api-sports.io/football/teams/71.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1563313,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 40,
+        "name": "Championship",
+        "country": "England"
+      },
+      "home": {
+        "name": "Millwall",
+        "logo": "https://media.api-sports.io/football/teams/58.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Sheffield Utd",
+        "logo": "https://media.api-sports.io/football/teams/62.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1563314,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 40,
+        "name": "Championship",
+        "country": "England"
+      },
+      "home": {
+        "name": "QPR",
+        "logo": "https://media.api-sports.io/football/teams/72.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Wolves",
+        "logo": "https://media.api-sports.io/football/teams/39.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1563315,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 40,
+        "name": "Championship",
+        "country": "England"
+      },
+      "home": {
+        "name": "Swansea",
+        "logo": "https://media.api-sports.io/football/teams/76.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Bolton",
+        "logo": "https://media.api-sports.io/football/teams/68.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1563316,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 40,
+        "name": "Championship",
+        "country": "England"
+      },
+      "home": {
+        "name": "West Brom",
+        "logo": "https://media.api-sports.io/football/teams/60.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Cardiff",
+        "logo": "https://media.api-sports.io/football/teams/43.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1563318,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 40,
+        "name": "Championship",
+        "country": "England"
+      },
+      "home": {
+        "name": "Wrexham",
+        "logo": "https://media.api-sports.io/football/teams/1837.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Charlton",
+        "logo": "https://media.api-sports.io/football/teams/1335.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1585389,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England"
+      },
+      "home": {
+        "name": "Aldershot Town",
+        "logo": "https://media.api-sports.io/football/teams/1818.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Altrincham",
+        "logo": "https://media.api-sports.io/football/teams/4700.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1585390,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England"
+      },
+      "home": {
+        "name": "Eastleigh",
+        "logo": "https://media.api-sports.io/football/teams/1822.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "AFC Hornchurch",
+        "logo": "https://media.api-sports.io/football/teams/7690.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1585391,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England"
+      },
+      "home": {
+        "name": "Harrogate Town",
+        "logo": "https://media.api-sports.io/football/teams/1842.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Woking",
+        "logo": "https://media.api-sports.io/football/teams/1836.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1585392,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England"
+      },
+      "home": {
+        "name": "Hartlepool",
+        "logo": "https://media.api-sports.io/football/teams/1366.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Forest Green",
+        "logo": "https://media.api-sports.io/football/teams/1378.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1585393,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England"
+      },
+      "home": {
+        "name": "Kidderminster Harriers",
+        "logo": "https://media.api-sports.io/football/teams/4695.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Carlisle",
+        "logo": "https://media.api-sports.io/football/teams/1371.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1585395,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England"
+      },
+      "home": {
+        "name": "Solihull Moors",
+        "logo": "https://media.api-sports.io/football/teams/1834.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Worthing",
+        "logo": "https://media.api-sports.io/football/teams/7761.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1585396,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England"
+      },
+      "home": {
+        "name": "Southend",
+        "logo": "https://media.api-sports.io/football/teams/1341.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Boston United",
+        "logo": "https://media.api-sports.io/football/teams/8146.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1587945,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Bedford Town",
+        "logo": "https://media.api-sports.io/football/teams/7616.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Oxford City",
+        "logo": "https://media.api-sports.io/football/teams/4684.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1587946,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Brackley Town",
+        "logo": "https://media.api-sports.io/football/teams/4701.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "AFC Telford United",
+        "logo": "https://media.api-sports.io/football/teams/4688.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1587948,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Harborough Town",
+        "logo": "https://media.api-sports.io/football/teams/8812.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "King's Lynn Town",
+        "logo": "https://media.api-sports.io/football/teams/8655.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1587949,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Hednesford Town",
+        "logo": "https://media.api-sports.io/football/teams/7721.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Merthyr Town",
+        "logo": "https://media.api-sports.io/football/teams/7732.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1587950,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Hereford",
+        "logo": "https://media.api-sports.io/football/teams/4692.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Buxton",
+        "logo": "https://media.api-sports.io/football/teams/7706.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1587951,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Macclesfield",
+        "logo": "https://media.api-sports.io/football/teams/1380.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Marine",
+        "logo": "https://media.api-sports.io/football/teams/7656.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1587953,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "South Shields",
+        "logo": "https://media.api-sports.io/football/teams/7746.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Scarborough Athletic",
+        "logo": "https://media.api-sports.io/football/teams/7745.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1587954,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Spalding United",
+        "logo": "https://media.api-sports.io/football/teams/7671.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Radcliffe",
+        "logo": "https://media.api-sports.io/football/teams/7740.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1587955,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Spennymoor Town",
+        "logo": "https://media.api-sports.io/football/teams/4707.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Morecambe",
+        "logo": "https://media.api-sports.io/football/teams/1375.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1587956,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 50,
+        "name": "National League - North",
+        "country": "England"
+      },
+      "home": {
+        "name": "Worksop Town",
+        "logo": "https://media.api-sports.io/football/teams/7266.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Darlington 1883",
+        "logo": "https://media.api-sports.io/football/teams/10157.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1588499,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 51,
+        "name": "National League - South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Chesham United",
+        "logo": "https://media.api-sports.io/football/teams/4702.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Weston-super-Mare",
+        "logo": "https://media.api-sports.io/football/teams/4687.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1588500,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 51,
+        "name": "National League - South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Dagenham & Redbridge",
+        "logo": "https://media.api-sports.io/football/teams/1821.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Dorking Wanderers",
+        "logo": "https://media.api-sports.io/football/teams/8659.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1588502,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 51,
+        "name": "National League - South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Ebbsfleet United",
+        "logo": "https://media.api-sports.io/football/teams/1840.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Slough Town",
+        "logo": "https://media.api-sports.io/football/teams/4685.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1588504,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 51,
+        "name": "National League - South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Horsham",
+        "logo": "https://media.api-sports.io/football/teams/7723.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Torquay",
+        "logo": "https://media.api-sports.io/football/teams/1827.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1588505,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 51,
+        "name": "National League - South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Maidenhead",
+        "logo": "https://media.api-sports.io/football/teams/1838.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Truro City",
+        "logo": "https://media.api-sports.io/football/teams/4699.png",
+        "goals": 6
+      }
+    },
+    {
+      "id": 1588506,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 51,
+        "name": "National League - South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Tonbridge Angels",
+        "logo": "https://media.api-sports.io/football/teams/8662.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Braintree",
+        "logo": "https://media.api-sports.io/football/teams/1831.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1588507,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 51,
+        "name": "National League - South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Walton & Hersham",
+        "logo": "https://media.api-sports.io/football/teams/8986.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Folkestone Invicta",
+        "logo": "https://media.api-sports.io/football/teams/7716.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1596029,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 58,
+        "name": "Non League Premier - Isthmian",
+        "country": "England"
+      },
+      "home": {
+        "name": "St Albans City",
+        "logo": "https://media.api-sports.io/football/teams/4708.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Eastbourne Borough",
+        "logo": "https://media.api-sports.io/football/teams/4704.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1596076,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 58,
+        "name": "Non League Premier - Isthmian",
+        "country": "England"
+      },
+      "home": {
+        "name": "Whitehawk",
+        "logo": "https://media.api-sports.io/football/teams/4713.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Wingate & Finchley",
+        "logo": "https://media.api-sports.io/football/teams/7759.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1596546,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 59,
+        "name": "Non League Premier - Northern",
+        "country": "England"
+      },
+      "home": {
+        "name": "Hyde United",
+        "logo": "https://media.api-sports.io/football/teams/4694.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Workington",
+        "logo": "https://media.api-sports.io/football/teams/7265.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1596907,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 931,
+        "name": "Non League Premier - Southern Central",
+        "country": "England"
+      },
+      "home": {
+        "name": "Leiston",
+        "logo": "https://media.api-sports.io/football/teams/7727.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Halesowen Town",
+        "logo": "https://media.api-sports.io/football/teams/7644.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1596948,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 931,
+        "name": "Non League Premier - Southern Central",
+        "country": "England"
+      },
+      "home": {
+        "name": "Alvechurch",
+        "logo": "https://media.api-sports.io/football/teams/7692.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Bromsgrove Sporting",
+        "logo": "https://media.api-sports.io/football/teams/7705.png",
+        "goals": 5
+      }
+    },
+    {
+      "id": 1597408,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 60,
+        "name": "Non League Premier - Southern South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Sholing",
+        "logo": "https://media.api-sports.io/football/teams/7668.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Uxbridge",
+        "logo": "https://media.api-sports.io/football/teams/7257.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1597426,
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 60,
+        "name": "Non League Premier - Southern South",
+        "country": "England"
+      },
+      "home": {
+        "name": "Malvern Town",
+        "logo": "https://media.api-sports.io/football/teams/8870.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Bath City",
+        "logo": "https://media.api-sports.io/football/teams/8657.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1652070,
+      "kickoff": "2026-12-08T19:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Bradford",
+        "logo": "https://media.api-sports.io/football/teams/1343.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Nottingham Forest U21",
+        "logo": "https://media.api-sports.io/football/teams/19746.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1585397,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England"
+      },
+      "home": {
+        "name": "Boreham Wood",
+        "logo": "https://media.api-sports.io/football/teams/1830.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Sutton Utd",
+        "logo": "https://media.api-sports.io/football/teams/1835.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1623293,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1039,
+        "name": "Premier League International Cup",
+        "country": "World"
+      },
+      "home": {
+        "name": "Everton U21",
+        "logo": "https://media.api-sports.io/football/teams/7193.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Nordsjælland U21",
+        "logo": "https://media.api-sports.io/football/teams/24750.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1623294,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1039,
+        "name": "Premier League International Cup",
+        "country": "World"
+      },
+      "home": {
+        "name": "Fulham U21",
+        "logo": "https://media.api-sports.io/football/teams/7194.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Brondby U21",
+        "logo": "https://media.api-sports.io/football/teams/28186.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1623295,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1039,
+        "name": "Premier League International Cup",
+        "country": "World"
+      },
+      "home": {
+        "name": "Southampton U21",
+        "logo": "https://media.api-sports.io/football/teams/7201.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Valencia U21",
+        "logo": "https://media.api-sports.io/football/teams/22422.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1627147,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 871,
+        "name": "Premier League Cup",
+        "country": "England"
+      },
+      "home": {
+        "name": "Fleetwood Town U21",
+        "logo": "https://media.api-sports.io/football/teams/22173.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Wolves U21",
+        "logo": "https://media.api-sports.io/football/teams/7204.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1627153,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 871,
+        "name": "Premier League Cup",
+        "country": "England"
+      },
+      "home": {
+        "name": "Bolton Wanderers Res.",
+        "logo": "https://media.api-sports.io/football/teams/19877.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Blackburn Rovers U21",
+        "logo": "https://media.api-sports.io/football/teams/19744.png",
+        "goals": 5
+      }
+    },
+    {
+      "id": 1652068,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Accrington ST",
+        "logo": "https://media.api-sports.io/football/teams/1360.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Tranmere",
+        "logo": "https://media.api-sports.io/football/teams/1381.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1652071,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Cambridge United",
+        "logo": "https://media.api-sports.io/football/teams/1370.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Exeter City",
+        "logo": "https://media.api-sports.io/football/teams/1364.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1652072,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Chesterfield",
+        "logo": "https://media.api-sports.io/football/teams/1345.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Oldham",
+        "logo": "https://media.api-sports.io/football/teams/1349.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1652074,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Huddersfield",
+        "logo": "https://media.api-sports.io/football/teams/37.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Newcastle United U21",
+        "logo": "https://media.api-sports.io/football/teams/7199.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1652076,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Milton Keynes Dons",
+        "logo": "https://media.api-sports.io/football/teams/1348.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Chelsea U21",
+        "logo": "https://media.api-sports.io/football/teams/7192.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1652078,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Oxford United",
+        "logo": "https://media.api-sports.io/football/teams/1338.png",
+        "goals": 5
+      },
+      "away": {
+        "name": "Brentford U21",
+        "logo": "https://media.api-sports.io/football/teams/20079.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1652080,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Stevenage",
+        "logo": "https://media.api-sports.io/football/teams/1368.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Gillingham",
+        "logo": "https://media.api-sports.io/football/teams/1347.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1652081,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Stockport County",
+        "logo": "https://media.api-sports.io/football/teams/4686.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Port Vale",
+        "logo": "https://media.api-sports.io/football/teams/1351.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1652082,
+      "kickoff": "2026-12-08T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 46,
+        "name": "EFL Trophy",
+        "country": "England"
+      },
+      "home": {
+        "name": "Wigan",
+        "logo": "https://media.api-sports.io/football/teams/61.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Doncaster",
+        "logo": "https://media.api-sports.io/football/teams/1354.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1601651,
+      "kickoff": "2026-12-08T18:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 136,
+        "name": "Serie B",
+        "country": "Italy"
+      },
+      "home": {
+        "name": "Sampdoria",
+        "logo": "https://media.api-sports.io/football/teams/498.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Modena",
+        "logo": "https://media.api-sports.io/football/teams/899.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1630006,
+      "kickoff": "2026-12-08T18:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 17,
+        "name": "AFC Champions League Elite",
+        "country": "World"
+      },
+      "home": {
+        "name": "Al-Ahli Jeddah",
+        "logo": "https://media.api-sports.io/football/teams/2929.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Shabab Al Ahli Dubai",
+        "logo": "https://media.api-sports.io/football/teams/2870.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1573662,
+      "kickoff": "2026-12-08T18:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 142,
+        "name": "Primera División Femenina",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Real Madrid W",
+        "logo": "https://media.api-sports.io/football/teams/15224.png",
+        "goals": 8
+      },
+      "away": {
+        "name": "Madrid CFF W",
+        "logo": "https://media.api-sports.io/football/teams/1921.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1582169,
+      "kickoff": "2026-12-08T18:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 638,
+        "name": "Kvindeliga",
+        "country": "Denmark"
+      },
+      "home": {
+        "name": "AGF W",
+        "logo": "https://media.api-sports.io/football/teams/14243.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Odense Q W",
+        "logo": "https://media.api-sports.io/football/teams/13984.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1582170,
+      "kickoff": "2026-12-08T18:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 638,
+        "name": "Kvindeliga",
+        "country": "Denmark"
+      },
+      "home": {
+        "name": "Fortuna Hjørring W",
+        "logo": "https://media.api-sports.io/football/teams/10890.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "ASA Aarhus W",
+        "logo": "https://media.api-sports.io/football/teams/27630.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1582172,
+      "kickoff": "2026-12-08T18:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 638,
+        "name": "Kvindeliga",
+        "country": "Denmark"
+      },
+      "home": {
+        "name": "KoldingQ W",
+        "logo": "https://media.api-sports.io/football/teams/13981.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Midtjylland W",
+        "logo": "https://media.api-sports.io/football/teams/26101.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1612291,
+      "kickoff": "2026-12-08T18:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 233,
+        "name": "Premier League",
+        "country": "Egypt"
+      },
+      "home": {
+        "name": "Al Ittihad",
+        "logo": "https://media.api-sports.io/football/teams/1572.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Enppi",
+        "logo": "https://media.api-sports.io/football/teams/1037.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1612292,
+      "kickoff": "2026-12-08T18:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 233,
+        "name": "Premier League",
+        "country": "Egypt"
+      },
+      "home": {
+        "name": "Ceramica Cleopatra",
+        "logo": "https://media.api-sports.io/football/teams/14651.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "El Mokawloon",
+        "logo": "https://media.api-sports.io/football/teams/1575.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1551903,
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 89,
+        "name": "Eerste Divisie",
+        "country": "Netherlands"
+      },
+      "home": {
+        "name": "VVV Venlo",
+        "logo": "https://media.api-sports.io/football/teams/204.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Waalwijk",
+        "logo": "https://media.api-sports.io/football/teams/417.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1635744,
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World"
+      },
+      "home": {
+        "name": "Viking",
+        "logo": "https://media.api-sports.io/football/teams/759.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Feyenoord",
+        "logo": "https://media.api-sports.io/football/teams/209.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1635749,
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World"
+      },
+      "home": {
+        "name": "Villarreal",
+        "logo": "https://media.api-sports.io/football/teams/533.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Sabah FA",
+        "logo": "https://media.api-sports.io/football/teams/13976.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1600391,
+      "kickoff": "2026-12-08T17:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 288,
+        "name": "Premier Soccer League",
+        "country": "South-Africa"
+      },
+      "home": {
+        "name": "Siwelele",
+        "logo": "https://media.api-sports.io/football/teams/26299.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Durban City",
+        "logo": "https://media.api-sports.io/football/teams/24757.png",
+        "goals": 0
+      }
+    },
     {
       "id": 1573659,
       "kickoff": "2026-12-08T17:00:00+00:00",
@@ -126,6 +1680,27 @@
       "away": {
         "name": "Rangers U19",
         "logo": "https://media.api-sports.io/football/teams/7925.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1615279,
+      "kickoff": "2026-12-08T17:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 447,
+        "name": "Tercera División RFEF - Group 9",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Atlético Porcuna",
+        "logo": "https://media.api-sports.io/football/teams/7523.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Alhaurino",
+        "logo": "https://media.api-sports.io/football/teams/15357.png",
         "goals": 1
       }
     },
@@ -1260,6 +2835,27 @@
       "away": {
         "name": "Olympique du Kef",
         "logo": "https://media.api-sports.io/football/teams/13357.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1644955,
+      "kickoff": "2026-12-08T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 424,
+        "name": "Ligue 1",
+        "country": "Congo-DR"
+      },
+      "home": {
+        "name": "Saint Eloi Lupopo",
+        "logo": "https://media.api-sports.io/football/teams/8578.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Blessing",
+        "logo": "https://media.api-sports.io/football/teams/15285.png",
         "goals": 0
       }
     },
