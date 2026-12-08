@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-07T08:56:35.109121+00:00",
+  "created_at": "2026-12-08T08:38:31.687961+00:00",
   "historical_by_competition": {
     "PD": 530,
     "FL1": 422,
@@ -8,29 +8,14 @@
     "SA": 518
   },
   "invalid_historical_rows": 0,
-  "fixture_count": 69,
-  "predictions_count": 29,
-  "excluded_count": 40,
+  "fixture_count": 67,
+  "predictions_count": 30,
+  "excluded_count": 37,
   "exclusion_reasons": {
-    "unmatched_team": 19,
     "unsupported_competition": 18,
-    "outside_next_7_days": 3
+    "unmatched_team": 19
   },
   "exclusions": [
-    {
-      "match_id": 1550226,
-      "reason": "unmatched_team",
-      "league_id": 135,
-      "home": "Venezia",
-      "away": "Sassuolo"
-    },
-    {
-      "match_id": 1550219,
-      "reason": "unmatched_team",
-      "league_id": 135,
-      "home": "Fiorentina",
-      "away": "Cagliari"
-    },
     {
       "match_id": 1635744,
       "reason": "unsupported_competition",
@@ -165,6 +150,13 @@
       "away": "Frosinone"
     },
     {
+      "match_id": 1570488,
+      "reason": "unmatched_team",
+      "league_id": 140,
+      "home": "Levante",
+      "away": "Alaves"
+    },
+    {
       "match_id": 1575256,
       "reason": "unmatched_team",
       "league_id": 78,
@@ -184,6 +176,13 @@
       "league_id": 135,
       "home": "Lecce",
       "away": "Sassuolo"
+    },
+    {
+      "match_id": 1570489,
+      "reason": "unmatched_team",
+      "league_id": 140,
+      "home": "Malaga",
+      "away": "Barcelona"
     },
     {
       "match_id": 1550229,
@@ -207,6 +206,13 @@
       "away": "Estac Troyes"
     },
     {
+      "match_id": 1570484,
+      "reason": "unmatched_team",
+      "league_id": 140,
+      "home": "Real Betis",
+      "away": "Racing Santander"
+    },
+    {
       "match_id": 1552850,
       "reason": "unmatched_team",
       "league_id": 61,
@@ -221,39 +227,11 @@
       "away": "SC Freiburg"
     },
     {
-      "match_id": 1570484,
-      "reason": "unmatched_team",
-      "league_id": 140,
-      "home": "Real Betis",
-      "away": "Racing Santander"
-    },
-    {
       "match_id": 1570485,
       "reason": "unmatched_team",
       "league_id": 140,
       "home": "Deportivo La Coruna",
       "away": "Athletic Club"
-    },
-    {
-      "match_id": 1570488,
-      "reason": "unmatched_team",
-      "league_id": 140,
-      "home": "Levante",
-      "away": "Alaves"
-    },
-    {
-      "match_id": 1570489,
-      "reason": "unmatched_team",
-      "league_id": 140,
-      "home": "Malaga",
-      "away": "Barcelona"
-    },
-    {
-      "match_id": 1570490,
-      "reason": "unmatched_team",
-      "league_id": 140,
-      "home": "Real Madrid",
-      "away": "Osasuna"
     },
     {
       "match_id": 1552853,
@@ -277,25 +255,25 @@
       "away": "Fiorentina"
     },
     {
+      "match_id": 1570490,
+      "reason": "unmatched_team",
+      "league_id": 140,
+      "home": "Real Madrid",
+      "away": "Osasuna"
+    },
+    {
       "match_id": 1550227,
-      "reason": "outside_next_7_days",
+      "reason": "unmatched_team",
       "league_id": 135,
       "home": "Atalanta",
       "away": "Genoa"
     },
     {
       "match_id": 1550231,
-      "reason": "outside_next_7_days",
+      "reason": "unmatched_team",
       "league_id": 135,
       "home": "Juventus",
       "away": "Monza"
-    },
-    {
-      "match_id": 1557512,
-      "reason": "outside_next_7_days",
-      "league_id": 39,
-      "home": "Hull City",
-      "away": "Tottenham"
     }
   ]
 }

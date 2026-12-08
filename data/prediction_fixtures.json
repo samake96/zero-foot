@@ -1,8 +1,8 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-07T08:56:33.682359+00:00",
-  "from_utc": "2026-12-07",
-  "to_utc": "2026-12-14",
+  "updated_at": "2026-12-08T08:38:29.150017+00:00",
+  "from_utc": "2026-12-08",
+  "to_utc": "2026-12-15",
   "target_leagues": [
     2,
     5,
@@ -13,80 +13,17 @@
     61
   ],
   "checked_dates": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "blocked_dates": [],
   "matches": [
-    {
-      "id": 1550226,
-      "kickoff": "2026-12-07T17:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 135,
-        "name": "Serie A",
-        "country": "Italy"
-      },
-      "home": {
-        "name": "Venezia",
-        "logo": "https://media.api-sports.io/football/teams/517.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Sassuolo",
-        "logo": "https://media.api-sports.io/football/teams/488.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1550219,
-      "kickoff": "2026-12-07T19:45:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 135,
-        "name": "Serie A",
-        "country": "Italy"
-      },
-      "home": {
-        "name": "Fiorentina",
-        "logo": "https://media.api-sports.io/football/teams/502.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Cagliari",
-        "logo": "https://media.api-sports.io/football/teams/490.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570481,
-      "kickoff": "2026-12-07T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Sevilla",
-        "logo": "https://media.api-sports.io/football/teams/536.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Malaga",
-        "logo": "https://media.api-sports.io/football/teams/535.png",
-        "goals": null
-      }
-    },
     {
       "id": 1635744,
       "kickoff": "2026-12-08T17:45:00+00:00",
@@ -319,6 +256,27 @@
       }
     },
     {
+      "id": 1570410,
+      "kickoff": "2026-12-09T19:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Rayo Vallecano",
+        "logo": "https://media.api-sports.io/football/teams/728.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Athletic Club",
+        "logo": "https://media.api-sports.io/football/teams/531.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1635610,
       "kickoff": "2026-12-09T20:00:00+00:00",
       "status": "NS",
@@ -529,6 +487,48 @@
       }
     },
     {
+      "id": 1570486,
+      "kickoff": "2026-12-11T20:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Elche",
+        "logo": "https://media.api-sports.io/football/teams/797.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Sevilla",
+        "logo": "https://media.api-sports.io/football/teams/536.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1570488,
+      "kickoff": "2026-12-12T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Levante",
+        "logo": "https://media.api-sports.io/football/teams/539.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Alaves",
+        "logo": "https://media.api-sports.io/football/teams/542.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1550228,
       "kickoff": "2026-12-12T14:00:00+00:00",
       "status": "NS",
@@ -697,6 +697,27 @@
       }
     },
     {
+      "id": 1570492,
+      "kickoff": "2026-12-12T15:15:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Villarreal",
+        "logo": "https://media.api-sports.io/football/teams/533.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Rayo Vallecano",
+        "logo": "https://media.api-sports.io/football/teams/728.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1552852,
       "kickoff": "2026-12-12T16:15:00+00:00",
       "status": "NS",
@@ -756,6 +777,27 @@
       "away": {
         "name": "Chelsea",
         "logo": "https://media.api-sports.io/football/teams/49.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1570489,
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Malaga",
+        "logo": "https://media.api-sports.io/football/teams/535.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Barcelona",
+        "logo": "https://media.api-sports.io/football/teams/529.png",
         "goals": null
       }
     },
@@ -886,6 +928,27 @@
       }
     },
     {
+      "id": 1570484,
+      "kickoff": "2026-12-12T20:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Real Betis",
+        "logo": "https://media.api-sports.io/football/teams/543.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Racing Santander",
+        "logo": "https://media.api-sports.io/football/teams/4665.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1550232,
       "kickoff": "2026-12-13T11:30:00+00:00",
       "status": "NS",
@@ -903,6 +966,27 @@
       "away": {
         "name": "AS Roma",
         "logo": "https://media.api-sports.io/football/teams/497.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1570483,
+      "kickoff": "2026-12-13T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Atletico Madrid",
+        "logo": "https://media.api-sports.io/football/teams/530.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Valencia",
+        "logo": "https://media.api-sports.io/football/teams/532.png",
         "goals": null
       }
     },
@@ -1033,50 +1117,8 @@
       }
     },
     {
-      "id": 1570483,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Atletico Madrid",
-        "logo": "https://media.api-sports.io/football/teams/530.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Valencia",
-        "logo": "https://media.api-sports.io/football/teams/532.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570484,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Real Betis",
-        "logo": "https://media.api-sports.io/football/teams/543.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Racing Santander",
-        "logo": "https://media.api-sports.io/football/teams/4665.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1570485,
-      "kickoff": "2026-12-13T16:00:00+00:00",
+      "kickoff": "2026-12-13T15:15:00+00:00",
       "status": "NS",
       "elapsed": null,
       "league": {
@@ -1092,153 +1134,6 @@
       "away": {
         "name": "Athletic Club",
         "logo": "https://media.api-sports.io/football/teams/531.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570486,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Elche",
-        "logo": "https://media.api-sports.io/football/teams/797.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Sevilla",
-        "logo": "https://media.api-sports.io/football/teams/536.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570487,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Espanyol",
-        "logo": "https://media.api-sports.io/football/teams/540.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Celta Vigo",
-        "logo": "https://media.api-sports.io/football/teams/538.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570488,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Levante",
-        "logo": "https://media.api-sports.io/football/teams/539.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Alaves",
-        "logo": "https://media.api-sports.io/football/teams/542.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570489,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Malaga",
-        "logo": "https://media.api-sports.io/football/teams/535.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Barcelona",
-        "logo": "https://media.api-sports.io/football/teams/529.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570490,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Real Madrid",
-        "logo": "https://media.api-sports.io/football/teams/541.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Osasuna",
-        "logo": "https://media.api-sports.io/football/teams/727.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570491,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Real Sociedad",
-        "logo": "https://media.api-sports.io/football/teams/548.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Getafe",
-        "logo": "https://media.api-sports.io/football/teams/546.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570492,
-      "kickoff": "2026-12-13T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Villarreal",
-        "logo": "https://media.api-sports.io/football/teams/533.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Rayo Vallecano",
-        "logo": "https://media.api-sports.io/football/teams/728.png",
         "goals": null
       }
     },
@@ -1327,6 +1222,27 @@
       }
     },
     {
+      "id": 1570491,
+      "kickoff": "2026-12-13T17:30:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Real Sociedad",
+        "logo": "https://media.api-sports.io/football/teams/548.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Getafe",
+        "logo": "https://media.api-sports.io/football/teams/546.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1575255,
       "kickoff": "2026-12-13T18:30:00+00:00",
       "status": "NS",
@@ -1411,6 +1327,27 @@
       }
     },
     {
+      "id": 1570490,
+      "kickoff": "2026-12-13T20:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Real Madrid",
+        "logo": "https://media.api-sports.io/football/teams/541.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Osasuna",
+        "logo": "https://media.api-sports.io/football/teams/727.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1550227,
       "kickoff": "2026-12-14T17:30:00+00:00",
       "status": "NS",
@@ -1470,6 +1407,27 @@
       "away": {
         "name": "Tottenham",
         "logo": "https://media.api-sports.io/football/teams/47.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1570487,
+      "kickoff": "2026-12-14T20:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain"
+      },
+      "home": {
+        "name": "Espanyol",
+        "logo": "https://media.api-sports.io/football/teams/540.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Celta Vigo",
+        "logo": "https://media.api-sports.io/football/teams/538.png",
         "goals": null
       }
     }

@@ -1843,6 +1843,12 @@
       "home": 0.4822,
       "draw": 0.2769,
       "away": 0.2409
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 6,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2235,6 +2241,34 @@
       "home": 0.4643,
       "draw": 0.2474,
       "away": 0.2883
+    }
+  },
+  {
+    "match_id": 1570410,
+    "kickoff": "2026-12-09T19:00:00+00:00",
+    "recorded_at": "2026-12-08T08:38:31.783712+00:00",
+    "competition": "PD",
+    "home": "Rayo Vallecano",
+    "away": "Athletic Club",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.5165,
+      "draw": 0.2527,
+      "away": 0.2307
+    }
+  },
+  {
+    "match_id": 1557512,
+    "kickoff": "2026-12-14T20:00:00+00:00",
+    "recorded_at": "2026-12-08T08:38:31.783712+00:00",
+    "competition": "PL",
+    "home": "Hull City",
+    "away": "Tottenham",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.4105,
+      "draw": 0.2794,
+      "away": 0.3101
     }
   }
 ]
