@@ -1,13 +1,13 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-09T01:28:51.359454+00:00",
+  "updated_at": "2026-12-09T04:40:00.717237+00:00",
   "date_utc": "2026-12-09",
   "matches": [
     {
       "id": 1653977,
       "kickoff": "2026-12-09T01:15:00+00:00",
-      "status": "1H",
-      "elapsed": 14,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 239,
         "name": "Primera A",
@@ -16,19 +16,19 @@
       "home": {
         "name": "America de Cali",
         "logo": "https://media.api-sports.io/football/teams/1138.png",
-        "goals": 0
+        "goals": 1
       },
       "away": {
         "name": "Bucaramanga",
         "logo": "https://media.api-sports.io/football/teams/1131.png",
-        "goals": 0
+        "goals": 2
       }
     },
     {
       "id": 1653978,
       "kickoff": "2026-12-09T01:15:00+00:00",
-      "status": "1H",
-      "elapsed": 14,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 239,
         "name": "Primera A",
@@ -37,19 +37,19 @@
       "home": {
         "name": "Millonarios",
         "logo": "https://media.api-sports.io/football/teams/1125.png",
-        "goals": 1
+        "goals": 2
       },
       "away": {
         "name": "Deportivo Cali",
         "logo": "https://media.api-sports.io/football/teams/1127.png",
-        "goals": 0
+        "goals": 2
       }
     },
     {
       "id": 1651687,
       "kickoff": "2026-12-09T01:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "PEN",
+      "elapsed": 120,
       "league": {
         "id": 282,
         "name": "Segunda División",
@@ -58,19 +58,19 @@
       "home": {
         "name": "Carlos A. Mannucci",
         "logo": "https://media.api-sports.io/football/teams/2551.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Union Comercio",
         "logo": "https://media.api-sports.io/football/teams/2552.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1560972,
       "kickoff": "2026-12-09T03:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 80,
       "league": {
         "id": 854,
         "name": "WE League",
@@ -79,12 +79,12 @@
       "home": {
         "name": "INAC Kobe Leonessa W",
         "logo": "https://media.api-sports.io/football/teams/16947.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Albirex Niigata W",
         "logo": "https://media.api-sports.io/football/teams/16953.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -237,7 +237,7 @@
     {
       "id": 1555848,
       "kickoff": "2026-12-09T09:00:00+00:00",
-      "status": "SUSP",
+      "status": "INT",
       "elapsed": null,
       "league": {
         "id": 100,
@@ -772,7 +772,7 @@
       "home": {
         "name": "Obolon'-Brovar",
         "logo": "https://media.api-sports.io/football/teams/3630.png",
-        "goals": 1
+        "goals": 0
       },
       "away": {
         "name": "Kryvbas KR",
@@ -783,7 +783,7 @@
     {
       "id": 1565515,
       "kickoff": "2026-12-09T11:00:00+00:00",
-      "status": "PST",
+      "status": "NS",
       "elapsed": null,
       "league": {
         "id": 333,
@@ -1537,27 +1537,6 @@
       }
     },
     {
-      "id": 1642089,
-      "kickoff": "2026-12-09T12:15:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 390,
-        "name": "Premier League",
-        "country": "Lebanon"
-      },
-      "home": {
-        "name": "Al Akhaa Al Ahli",
-        "logo": "https://media.api-sports.io/football/teams/4568.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Reyady Abaseya",
-        "logo": "https://media.api-sports.io/football/teams/22812.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1642090,
       "kickoff": "2026-12-09T12:15:00+00:00",
       "status": "NS",
@@ -1852,90 +1831,6 @@
       }
     },
     {
-      "id": 1620217,
-      "kickoff": "2026-12-09T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 578,
-        "name": "Gamma Ethniki - Group 3",
-        "country": "Greece"
-      },
-      "home": {
-        "name": "Alexandros Florinas",
-        "logo": "https://media.api-sports.io/football/teams/28417.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Anagennisi Artas",
-        "logo": "https://media.api-sports.io/football/teams/12387.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1630675,
-      "kickoff": "2026-12-09T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 400,
-        "name": "Super League",
-        "country": "Zambia"
-      },
-      "home": {
-        "name": "Kabwe Warriors",
-        "logo": "https://media.api-sports.io/football/teams/5201.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Chirundu Utd",
-        "logo": "https://media.api-sports.io/football/teams/28278.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1630676,
-      "kickoff": "2026-12-09T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 400,
-        "name": "Super League",
-        "country": "Zambia"
-      },
-      "home": {
-        "name": "Man Utd Zambia Academy",
-        "logo": "https://media.api-sports.io/football/teams/5205.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Konkola Blades",
-        "logo": "https://media.api-sports.io/football/teams/5514.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1630677,
-      "kickoff": "2026-12-09T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 400,
-        "name": "Super League",
-        "country": "Zambia"
-      },
-      "home": {
-        "name": "Nkana",
-        "logo": "https://media.api-sports.io/football/teams/5209.png",
-        "goals": null
-      },
-      "away": {
-        "name": "NAPSA Stars",
-        "logo": "https://media.api-sports.io/football/teams/5207.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1630679,
       "kickoff": "2026-12-09T13:00:00+00:00",
       "status": "PST",
@@ -1953,69 +1848,6 @@
       "away": {
         "name": "Green Eagles",
         "logo": "https://media.api-sports.io/football/teams/5200.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1630680,
-      "kickoff": "2026-12-09T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 400,
-        "name": "Super League",
-        "country": "Zambia"
-      },
-      "home": {
-        "name": "Trident",
-        "logo": "https://media.api-sports.io/football/teams/21876.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Nchanga Rangers",
-        "logo": "https://media.api-sports.io/football/teams/5511.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1630681,
-      "kickoff": "2026-12-09T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 400,
-        "name": "Super League",
-        "country": "Zambia"
-      },
-      "home": {
-        "name": "Zanaco",
-        "logo": "https://media.api-sports.io/football/teams/5215.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Makeni All Stars",
-        "logo": "https://media.api-sports.io/football/teams/28279.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1630682,
-      "kickoff": "2026-12-09T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 400,
-        "name": "Super League",
-        "country": "Zambia"
-      },
-      "home": {
-        "name": "ZESCO United",
-        "logo": "https://media.api-sports.io/football/teams/5214.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Roan United",
-        "logo": "https://media.api-sports.io/football/teams/11273.png",
         "goals": null
       }
     },
@@ -2058,6 +1890,48 @@
       "away": {
         "name": "Al Merreikh",
         "logo": "https://media.api-sports.io/football/teams/5239.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1632568,
+      "kickoff": "2026-12-09T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 405,
+        "name": "National Soccer League",
+        "country": "Rwanda"
+      },
+      "home": {
+        "name": "Gorilla",
+        "logo": "https://media.api-sports.io/football/teams/15560.png",
+        "goals": null
+      },
+      "away": {
+        "name": "AS Kigali",
+        "logo": "https://media.api-sports.io/football/teams/5310.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1632569,
+      "kickoff": "2026-12-09T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 405,
+        "name": "National Soccer League",
+        "country": "Rwanda"
+      },
+      "home": {
+        "name": "Sunrise",
+        "logo": "https://media.api-sports.io/football/teams/5324.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Musanze",
+        "logo": "https://media.api-sports.io/football/teams/5321.png",
         "goals": null
       }
     },
@@ -2429,13 +2303,13 @@
         "country": "Italy"
       },
       "home": {
-        "name": "Ternana",
-        "logo": "https://media.api-sports.io/football/teams/516.png",
+        "name": "Real Aversa",
+        "logo": "https://media.api-sports.io/football/teams/17858.png",
         "goals": null
       },
       "away": {
-        "name": "Real Aversa",
-        "logo": "https://media.api-sports.io/football/teams/17858.png",
+        "name": "Ternana",
+        "logo": "https://media.api-sports.io/football/teams/516.png",
         "goals": null
       }
     },
