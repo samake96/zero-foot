@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-09T04:40:00.717237+00:00",
+  "updated_at": "2026-12-09T07:57:00.439560+00:00",
   "date_utc": "2026-12-09",
   "matches": [
     {
@@ -69,8 +69,8 @@
     {
       "id": 1560972,
       "kickoff": "2026-12-09T03:00:00+00:00",
-      "status": "2H",
-      "elapsed": 80,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 854,
         "name": "WE League",
@@ -79,7 +79,7 @@
       "home": {
         "name": "INAC Kobe Leonessa W",
         "logo": "https://media.api-sports.io/football/teams/16947.png",
-        "goals": 0
+        "goals": 1
       },
       "away": {
         "name": "Albirex Niigata W",
@@ -90,8 +90,8 @@
     {
       "id": 1639377,
       "kickoff": "2026-12-09T07:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "HT",
+      "elapsed": 45,
       "league": {
         "id": 589,
         "name": "Taiwan Football Premier League",
@@ -100,12 +100,12 @@
       "home": {
         "name": "Hang Yuen",
         "logo": "https://media.api-sports.io/football/teams/8028.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Taipower",
         "logo": "https://media.api-sports.io/football/teams/9427.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -237,7 +237,7 @@
     {
       "id": 1555848,
       "kickoff": "2026-12-09T09:00:00+00:00",
-      "status": "INT",
+      "status": "SUSP",
       "elapsed": null,
       "league": {
         "id": 100,
@@ -1432,27 +1432,6 @@
       }
     },
     {
-      "id": 1653274,
-      "kickoff": "2026-12-09T12:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 402,
-        "name": "Sudani Premier League",
-        "country": "Sudan"
-      },
-      "home": {
-        "name": "Al Ahli Wad Medani",
-        "logo": "https://media.api-sports.io/football/teams/5543.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Umm Mughad",
-        "logo": "https://media.api-sports.io/football/teams/25524.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1654454,
       "kickoff": "2026-12-09T12:00:00+00:00",
       "status": "NS",
@@ -2148,7 +2127,7 @@
     {
       "id": 1646647,
       "kickoff": "2026-12-09T13:00:00+00:00",
-      "status": "NS",
+      "status": "AWD",
       "elapsed": null,
       "league": {
         "id": 324,
@@ -2158,11 +2137,32 @@
       "home": {
         "name": "Mohammedan",
         "logo": "https://media.api-sports.io/football/teams/15585.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Samaleswari SC",
         "logo": "https://media.api-sports.io/football/teams/28560.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653274,
+      "kickoff": "2026-12-09T13:15:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 402,
+        "name": "Sudani Premier League",
+        "country": "Sudan"
+      },
+      "home": {
+        "name": "Al Ahli Wad Medani",
+        "logo": "https://media.api-sports.io/football/teams/5543.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Umm Mughad",
+        "logo": "https://media.api-sports.io/football/teams/25524.png",
         "goals": null
       }
     },
