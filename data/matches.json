@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-10T04:57:05.722620+00:00",
+  "updated_at": "2026-12-10T08:04:22.181631+00:00",
   "date_utc": "2026-12-10",
   "matches": [
     {
@@ -132,8 +132,8 @@
     {
       "id": 1649461,
       "kickoff": "2026-12-10T08:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 4,
       "league": {
         "id": 898,
         "name": "League Cup",
@@ -142,12 +142,12 @@
       "home": {
         "name": "Udon Banjan United",
         "logo": "https://media.api-sports.io/football/teams/27279.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Rayong FC",
         "logo": "https://media.api-sports.io/football/teams/2797.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -210,6 +210,27 @@
       "away": {
         "name": "Damascus Al-Ahli",
         "logo": "https://media.api-sports.io/football/teams/27269.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1645725,
+      "kickoff": "2026-12-10T11:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 425,
+        "name": "Premier League",
+        "country": "Syria"
+      },
+      "home": {
+        "name": "Qamishli",
+        "logo": "https://media.api-sports.io/football/teams/28525.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Homs Al Fidaa",
+        "logo": "https://media.api-sports.io/football/teams/9118.png",
         "goals": null
       }
     },
@@ -1155,27 +1176,6 @@
       "away": {
         "name": "Sanga Balende",
         "logo": "https://media.api-sports.io/football/teams/8112.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1645725,
-      "kickoff": "2026-12-10T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 425,
-        "name": "Premier League",
-        "country": "Syria"
-      },
-      "home": {
-        "name": "Qamishli",
-        "logo": "https://media.api-sports.io/football/teams/28525.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Homs Al Fidaa",
-        "logo": "https://media.api-sports.io/football/teams/9118.png",
         "goals": null
       }
     },
