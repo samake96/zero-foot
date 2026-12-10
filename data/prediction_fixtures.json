@@ -1,8 +1,8 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-09T09:17:00.916949+00:00",
-  "from_utc": "2026-12-09",
-  "to_utc": "2026-12-16",
+  "updated_at": "2026-12-10T09:25:02.477591+00:00",
+  "from_utc": "2026-12-10",
+  "to_utc": "2026-12-17",
   "target_leagues": [
     2,
     5,
@@ -13,227 +13,17 @@
     61
   ],
   "checked_dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "blocked_dates": [],
   "matches": [
-    {
-      "id": 1635637,
-      "kickoff": "2026-12-09T17:45:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "Real Betis",
-        "logo": "https://media.api-sports.io/football/teams/543.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Como",
-        "logo": "https://media.api-sports.io/football/teams/895.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1635732,
-      "kickoff": "2026-12-09T17:45:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "Slovan Bratislava",
-        "logo": "https://media.api-sports.io/football/teams/656.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Shakhtar Donetsk",
-        "logo": "https://media.api-sports.io/football/teams/550.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1570410,
-      "kickoff": "2026-12-09T19:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 140,
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "home": {
-        "name": "Rayo Vallecano",
-        "logo": "https://media.api-sports.io/football/teams/728.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Athletic Club",
-        "logo": "https://media.api-sports.io/football/teams/531.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1635610,
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "Arsenal",
-        "logo": "https://media.api-sports.io/football/teams/42.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Real Madrid",
-        "logo": "https://media.api-sports.io/football/teams/541.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1635650,
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "Borussia Dortmund",
-        "logo": "https://media.api-sports.io/football/teams/165.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Inter",
-        "logo": "https://media.api-sports.io/football/teams/505.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1635676,
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "Lask Linz",
-        "logo": "https://media.api-sports.io/football/teams/1026.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Fenerbahçe",
-        "logo": "https://media.api-sports.io/football/teams/611.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1635680,
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "Lens",
-        "logo": "https://media.api-sports.io/football/teams/116.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Bodo/Glimt",
-        "logo": "https://media.api-sports.io/football/teams/327.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1635687,
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "Liverpool",
-        "logo": "https://media.api-sports.io/football/teams/40.png",
-        "goals": null
-      },
-      "away": {
-        "name": "FC Porto",
-        "logo": "https://media.api-sports.io/football/teams/212.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1635706,
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "PSV Eindhoven",
-        "logo": "https://media.api-sports.io/football/teams/197.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Atletico Madrid",
-        "logo": "https://media.api-sports.io/football/teams/530.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1635740,
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 2,
-        "name": "UEFA Champions League",
-        "country": "World"
-      },
-      "home": {
-        "name": "VfB Stuttgart",
-        "logo": "https://media.api-sports.io/football/teams/172.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Lille",
-        "logo": "https://media.api-sports.io/football/teams/79.png",
-        "goals": null
-      }
-    },
     {
       "id": 1575253,
       "kickoff": "2026-12-11T19:30:00+00:00",

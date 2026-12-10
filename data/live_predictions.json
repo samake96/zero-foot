@@ -1,64 +1,15 @@
 {
   "source": "ZEROFOOT",
-  "created_at": "2026-12-09T09:17:02.641600+00:00",
+  "created_at": "2026-12-10T09:25:04.428699+00:00",
   "model": "poisson_v33_prototype",
   "warning": "Experimental forecasts based on available historical data, not validated for future betting or guaranteed returns.",
-  "input_matches": 58,
+  "input_matches": 48,
   "historical_matches": 2404,
-  "predictions_count": 30,
+  "predictions_count": 29,
   "skipped": {
-    "unsupported_competition": 9,
     "unmatched_team": 19
   },
   "predictions": [
-    {
-      "match_id": 1570410,
-      "kickoff": "2026-12-09T19:00:00+00:00",
-      "competition": "PD",
-      "league": "La Liga",
-      "home": "Rayo Vallecano",
-      "away": "Athletic Club",
-      "probabilities_1x2": {
-        "home": 0.5165,
-        "draw": 0.2527,
-        "away": 0.2307
-      },
-      "expected_goals": {
-        "home": 1.575,
-        "away": 0.962
-      },
-      "historical_samples": {
-        "home": 26,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Rayo Vallecano",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.575,
-            "away": 0.962,
-            "text_fr": "Buts attendus selon le modele : 1.57 pour Rayo Vallecano, 0.96 pour Athletic Club.",
-            "text_en": "Model expected goals: Rayo Vallecano 1.57, Athletic Club 0.96."
-          },
-          {
-            "type": "historical_samples",
-            "home": 26,
-            "away": 25,
-            "text_fr": "Base statistique : 26 matchs a domicile de Rayo Vallecano et 25 matchs a l'exterieur de Athletic Club.",
-            "text_en": "Statistical sample: 26 home games for Rayo Vallecano and 25 away games for Athletic Club."
-          }
-        ],
-        "opinion_fr": "Notre avis : Rayo Vallecano. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Rayo Vallecano to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
     {
       "match_id": 1575253,
       "kickoff": "2026-12-11T19:30:00+00:00",
