@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-10T08:04:22.181631+00:00",
+  "updated_at": "2026-12-10T10:52:34.686667+00:00",
   "date_utc": "2026-12-10",
   "matches": [
     {
@@ -132,8 +132,8 @@
     {
       "id": 1649461,
       "kickoff": "2026-12-10T08:00:00+00:00",
-      "status": "1H",
-      "elapsed": 4,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 898,
         "name": "League Cup",
@@ -142,33 +142,12 @@
       "home": {
         "name": "Udon Banjan United",
         "logo": "https://media.api-sports.io/football/teams/27279.png",
-        "goals": 1
+        "goals": 3
       },
       "away": {
         "name": "Rayong FC",
         "logo": "https://media.api-sports.io/football/teams/2797.png",
-        "goals": 0
-      }
-    },
-    {
-      "id": 1630479,
-      "kickoff": "2026-12-10T10:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 418,
-        "name": "Birinci Dasta",
-        "country": "Azerbaijan"
-      },
-      "home": {
-        "name": "Şimal",
-        "logo": "https://media.api-sports.io/football/teams/25273.png",
-        "goals": null
-      },
-      "away": {
-        "name": "MOIK",
-        "logo": "https://media.api-sports.io/football/teams/5492.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -189,6 +168,27 @@
       "away": {
         "name": "LISCR",
         "logo": "https://media.api-sports.io/football/teams/8062.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1630479,
+      "kickoff": "2026-12-10T11:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 418,
+        "name": "Birinci Dasta",
+        "country": "Azerbaijan"
+      },
+      "home": {
+        "name": "Şimal",
+        "logo": "https://media.api-sports.io/football/teams/25273.png",
+        "goals": null
+      },
+      "away": {
+        "name": "MOIK",
+        "logo": "https://media.api-sports.io/football/teams/5492.png",
         "goals": null
       }
     },
@@ -462,69 +462,6 @@
       "away": {
         "name": "Shan United",
         "logo": "https://media.api-sports.io/football/teams/8015.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1653275,
-      "kickoff": "2026-12-10T12:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 402,
-        "name": "Sudani Premier League",
-        "country": "Sudan"
-      },
-      "home": {
-        "name": "Al Ahli Obied",
-        "logo": "https://media.api-sports.io/football/teams/28735.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Al-Merreikh II",
-        "logo": "https://media.api-sports.io/football/teams/27329.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1653277,
-      "kickoff": "2026-12-10T12:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 402,
-        "name": "Sudani Premier League",
-        "country": "Sudan"
-      },
-      "home": {
-        "name": "Al Rabita Alsaleem",
-        "logo": "https://media.api-sports.io/football/teams/28741.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Al Hilal Karima",
-        "logo": "https://media.api-sports.io/football/teams/27317.png",
-        "goals": null
-      }
-    },
-    {
-      "id": 1653278,
-      "kickoff": "2026-12-10T12:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 402,
-        "name": "Sudani Premier League",
-        "country": "Sudan"
-      },
-      "home": {
-        "name": "Al Saham Ad Damer",
-        "logo": "https://media.api-sports.io/football/teams/27327.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Alamal Atbara",
-        "logo": "https://media.api-sports.io/football/teams/5244.png",
         "goals": null
       }
     },
@@ -1180,6 +1117,27 @@
       }
     },
     {
+      "id": 1646196,
+      "kickoff": "2026-12-10T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 424,
+        "name": "Ligue 1",
+        "country": "Congo-DR"
+      },
+      "home": {
+        "name": "Étoile du Congo",
+        "logo": "https://media.api-sports.io/football/teams/8077.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Vita Club",
+        "logo": "https://media.api-sports.io/football/teams/6437.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1649739,
       "kickoff": "2026-12-10T13:00:00+00:00",
       "status": "NS",
@@ -1222,6 +1180,27 @@
       }
     },
     {
+      "id": 1653275,
+      "kickoff": "2026-12-10T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 402,
+        "name": "Sudani Premier League",
+        "country": "Sudan"
+      },
+      "home": {
+        "name": "Al Ahli Obied",
+        "logo": "https://media.api-sports.io/football/teams/28735.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Al-Merreikh II",
+        "logo": "https://media.api-sports.io/football/teams/27329.png",
+        "goals": null
+      }
+    },
+    {
       "id": 1653276,
       "kickoff": "2026-12-10T13:00:00+00:00",
       "status": "NS",
@@ -1239,6 +1218,48 @@
       "away": {
         "name": "Haidob En Nahud",
         "logo": "https://media.api-sports.io/football/teams/20467.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1653277,
+      "kickoff": "2026-12-10T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 402,
+        "name": "Sudani Premier League",
+        "country": "Sudan"
+      },
+      "home": {
+        "name": "Al Rabita Alsaleem",
+        "logo": "https://media.api-sports.io/football/teams/28741.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Al Hilal Karima",
+        "logo": "https://media.api-sports.io/football/teams/27317.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1653278,
+      "kickoff": "2026-12-10T13:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 402,
+        "name": "Sudani Premier League",
+        "country": "Sudan"
+      },
+      "home": {
+        "name": "Al Saham Ad Damer",
+        "logo": "https://media.api-sports.io/football/teams/27327.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Alamal Atbara",
+        "logo": "https://media.api-sports.io/football/teams/5244.png",
         "goals": null
       }
     },
@@ -1327,29 +1348,8 @@
       }
     },
     {
-      "id": 1642215,
-      "kickoff": "2026-12-10T14:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
-      "league": {
-        "id": 323,
-        "name": "Indian Super League",
-        "country": "India"
-      },
-      "home": {
-        "name": "Chennaiyin",
-        "logo": "https://media.api-sports.io/football/teams/3473.png",
-        "goals": null
-      },
-      "away": {
-        "name": "Churchill Brothers",
-        "logo": "https://media.api-sports.io/football/teams/3462.png",
-        "goals": null
-      }
-    },
-    {
       "id": 1653280,
-      "kickoff": "2026-12-10T14:00:00+00:00",
+      "kickoff": "2026-12-10T13:15:00+00:00",
       "status": "NS",
       "elapsed": null,
       "league": {
@@ -1370,7 +1370,7 @@
     },
     {
       "id": 1653281,
-      "kickoff": "2026-12-10T14:00:00+00:00",
+      "kickoff": "2026-12-10T13:15:00+00:00",
       "status": "NS",
       "elapsed": null,
       "league": {
@@ -1386,6 +1386,27 @@
       "away": {
         "name": "Al Merreikh El Obeid",
         "logo": "https://media.api-sports.io/football/teams/25521.png",
+        "goals": null
+      }
+    },
+    {
+      "id": 1642215,
+      "kickoff": "2026-12-10T14:00:00+00:00",
+      "status": "NS",
+      "elapsed": null,
+      "league": {
+        "id": 323,
+        "name": "Indian Super League",
+        "country": "India"
+      },
+      "home": {
+        "name": "Chennaiyin",
+        "logo": "https://media.api-sports.io/football/teams/3473.png",
+        "goals": null
+      },
+      "away": {
+        "name": "Churchill Brothers",
+        "logo": "https://media.api-sports.io/football/teams/3462.png",
         "goals": null
       }
     },
