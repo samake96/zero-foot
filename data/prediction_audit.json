@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-10T09:25:04.428699+00:00",
+  "created_at": "2026-12-11T09:06:33.468980+00:00",
   "historical_by_competition": {
     "PD": 530,
     "FL1": 422,
@@ -8,11 +8,12 @@
     "SA": 518
   },
   "invalid_historical_rows": 0,
-  "fixture_count": 48,
+  "fixture_count": 51,
   "predictions_count": 29,
-  "excluded_count": 19,
+  "excluded_count": 22,
   "exclusion_reasons": {
-    "unmatched_team": 19
+    "unmatched_team": 19,
+    "outside_next_7_days": 3
   },
   "exclusions": [
     {
@@ -147,6 +148,27 @@
       "league_id": 135,
       "home": "Juventus",
       "away": "Monza"
+    },
+    {
+      "match_id": 1550241,
+      "reason": "outside_next_7_days",
+      "league_id": 135,
+      "home": "Frosinone",
+      "away": "Lazio"
+    },
+    {
+      "match_id": 1575257,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "Bayern München",
+      "away": "Werder Bremen"
+    },
+    {
+      "match_id": 1550243,
+      "reason": "outside_next_7_days",
+      "league_id": 135,
+      "home": "Lecce",
+      "away": "Inter"
     }
   ]
 }
