@@ -1,8 +1,470 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-11T10:50:22.652288+00:00",
-  "total": 7924,
+  "updated_at": "2026-12-11T13:49:04.917588+00:00",
+  "total": 7946,
   "matches": [
+    {
+      "id": 1551511,
+      "kickoff": "2026-12-11T12:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 371,
+        "name": "First League",
+        "country": "Macedonia"
+      },
+      "home": {
+        "name": "Shkendija",
+        "logo": "https://media.api-sports.io/football/teams/609.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Shkëndija Haraçinë",
+        "logo": "https://media.api-sports.io/football/teams/24781.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1653817,
+      "kickoff": "2026-12-11T12:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 664,
+        "name": "Superliga",
+        "country": "Kosovo"
+      },
+      "home": {
+        "name": "Feronikeli",
+        "logo": "https://media.api-sports.io/football/teams/4132.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Drenica Skënderaj",
+        "logo": "https://media.api-sports.io/football/teams/14392.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1603105,
+      "kickoff": "2026-12-11T11:40:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 307,
+        "name": "Pro League",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al-Qadisiyah FC",
+        "logo": "https://media.api-sports.io/football/teams/2933.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Al-Fateh",
+        "logo": "https://media.api-sports.io/football/teams/2931.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1621411,
+      "kickoff": "2026-12-11T11:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Umm al-Fahm",
+        "logo": "https://media.api-sports.io/football/teams/4492.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Maccabi Neve Sha'anan",
+        "logo": "https://media.api-sports.io/football/teams/6197.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1569466,
+      "kickoff": "2026-12-11T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 705,
+        "name": "Campionato Primavera - 1",
+        "country": "Italy"
+      },
+      "home": {
+        "name": "Cagliari U20",
+        "logo": "https://media.api-sports.io/football/teams/24727.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Atalanta U20",
+        "logo": "https://media.api-sports.io/football/teams/24725.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1569468,
+      "kickoff": "2026-12-11T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 705,
+        "name": "Campionato Primavera - 1",
+        "country": "Italy"
+      },
+      "home": {
+        "name": "Empoli U20",
+        "logo": "https://media.api-sports.io/football/teams/24730.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Torino U20",
+        "logo": "https://media.api-sports.io/football/teams/24742.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1600844,
+      "kickoff": "2026-12-11T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 567,
+        "name": "Ligi kuu Bara",
+        "country": "Tanzania"
+      },
+      "home": {
+        "name": "Pamba Jiji",
+        "logo": "https://media.api-sports.io/football/teams/24707.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Kagera Sugar",
+        "logo": "https://media.api-sports.io/football/teams/12191.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1621695,
+      "kickoff": "2026-12-11T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Maccabi Kiryat Malachi",
+        "logo": "https://media.api-sports.io/football/teams/6195.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Maccabi Ashdod",
+        "logo": "https://media.api-sports.io/football/teams/6184.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1629165,
+      "kickoff": "2026-12-11T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 276,
+        "name": "FKF Premier League",
+        "country": "Kenya"
+      },
+      "home": {
+        "name": "Posta Rangers FC",
+        "logo": "https://media.api-sports.io/football/teams/2459.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Homeboyz",
+        "logo": "https://media.api-sports.io/football/teams/2462.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1633956,
+      "kickoff": "2026-12-11T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 340,
+        "name": "V.League 1",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Nam Dinh",
+        "logo": "https://media.api-sports.io/football/teams/3674.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Song Lam Nghe An",
+        "logo": "https://media.api-sports.io/football/teams/3678.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1593715,
+      "kickoff": "2026-12-11T10:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 188,
+        "name": "A-League",
+        "country": "Australia"
+      },
+      "home": {
+        "name": "Perth Glory",
+        "logo": "https://media.api-sports.io/football/teams/940.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Melbourne City",
+        "logo": "https://media.api-sports.io/football/teams/945.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1621903,
+      "kickoff": "2026-12-11T10:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Beit Shean",
+        "logo": "https://media.api-sports.io/football/teams/6330.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Hapoel Ihud Bnei Jatt",
+        "logo": "https://media.api-sports.io/football/teams/6155.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1621409,
+      "kickoff": "2026-12-11T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Ironi Karmiel",
+        "logo": "https://media.api-sports.io/football/teams/20101.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Beitar Nahariya",
+        "logo": "https://media.api-sports.io/football/teams/6134.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1621410,
+      "kickoff": "2026-12-11T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Tirat HaCarmel",
+        "logo": "https://media.api-sports.io/football/teams/6169.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Hapoel Bnei Musmus",
+        "logo": "https://media.api-sports.io/football/teams/6149.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1621412,
+      "kickoff": "2026-12-11T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Ironi Baka El Garbiya",
+        "logo": "https://media.api-sports.io/football/teams/6175.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Maccabi K. Ata Bialik",
+        "logo": "https://media.api-sports.io/football/teams/20291.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1621413,
+      "kickoff": "2026-12-11T10:25:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Ironi Nesher",
+        "logo": "https://media.api-sports.io/football/teams/4502.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Hapoel Migdal HaEmek",
+        "logo": "https://media.api-sports.io/football/teams/6164.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1621697,
+      "kickoff": "2026-12-11T10:20:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Sderot",
+        "logo": "https://media.api-sports.io/football/teams/6167.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Shimshon Tel Aviv",
+        "logo": "https://media.api-sports.io/football/teams/6208.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1621700,
+      "kickoff": "2026-12-11T10:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Dimona",
+        "logo": "https://media.api-sports.io/football/teams/6142.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Holon Yermiyahu",
+        "logo": "https://media.api-sports.io/football/teams/6171.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1601955,
+      "kickoff": "2026-12-11T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 419,
+        "name": "Premyer Liqa",
+        "country": "Azerbaijan"
+      },
+      "home": {
+        "name": "Şamaxı FK",
+        "logo": "https://media.api-sports.io/football/teams/666.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Sumqayıt",
+        "logo": "https://media.api-sports.io/football/teams/5503.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1635039,
+      "kickoff": "2026-12-11T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 637,
+        "name": "V.League 2",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Văn Hiến",
+        "logo": "https://media.api-sports.io/football/teams/26603.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Than Quang Ninh",
+        "logo": "https://media.api-sports.io/football/teams/3679.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1654233,
+      "kickoff": "2026-12-11T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 667,
+        "name": "Friendlies Clubs",
+        "country": "World"
+      },
+      "home": {
+        "name": "Vlašim",
+        "logo": "https://media.api-sports.io/football/teams/3730.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Dukla Praha",
+        "logo": "https://media.api-sports.io/football/teams/3715.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1601170,
+      "kickoff": "2026-12-11T09:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 278,
+        "name": "Super League",
+        "country": "Malaysia"
+      },
+      "home": {
+        "name": "Sabah FA",
+        "logo": "https://media.api-sports.io/football/teams/2505.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Kuala Lumpur FA",
+        "logo": "https://media.api-sports.io/football/teams/2517.png",
+        "goals": 2
+      }
+    },
     {
       "id": 1593714,
       "kickoff": "2026-12-11T08:40:00+00:00",
