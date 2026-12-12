@@ -1,8 +1,386 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-12T07:43:08.598148+00:00",
-  "total": 8134,
+  "updated_at": "2026-12-12T10:29:49.458844+00:00",
+  "total": 8152,
   "matches": [
+    {
+      "id": 1645293,
+      "kickoff": "2026-12-12T19:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 568,
+        "name": "Eerste Divisie",
+        "country": "Suriname"
+      },
+      "home": {
+        "name": "Voorwaarts",
+        "logo": "https://media.api-sports.io/football/teams/12220.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Transvaal",
+        "logo": "https://media.api-sports.io/football/teams/12219.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1622871,
+      "kickoff": "2026-12-12T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 274,
+        "name": "Liga 1",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persepam Madura Utd",
+        "logo": "https://media.api-sports.io/football/teams/2444.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Isenmulang Kalteng",
+        "logo": "https://media.api-sports.io/football/teams/24993.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1637743,
+      "kickoff": "2026-12-12T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 275,
+        "name": "Liga 2",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "PSPS",
+        "logo": "https://media.api-sports.io/football/teams/4236.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Semen Padang",
+        "logo": "https://media.api-sports.io/football/teams/2456.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1637744,
+      "kickoff": "2026-12-12T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 275,
+        "name": "Liga 2",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persipura Jayapura",
+        "logo": "https://media.api-sports.io/football/teams/2440.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Persela Lamongan",
+        "logo": "https://media.api-sports.io/football/teams/2450.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1640140,
+      "kickoff": "2026-12-12T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 398,
+        "name": "Premier League",
+        "country": "Bangladesh"
+      },
+      "home": {
+        "name": "Arambagh",
+        "logo": "https://media.api-sports.io/football/teams/5011.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Fortis",
+        "logo": "https://media.api-sports.io/football/teams/20780.png",
+        "goals": 6
+      }
+    },
+    {
+      "id": 1640141,
+      "kickoff": "2026-12-12T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 398,
+        "name": "Premier League",
+        "country": "Bangladesh"
+      },
+      "home": {
+        "name": "Fakirerpool",
+        "logo": "https://media.api-sports.io/football/teams/25416.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Abahani",
+        "logo": "https://media.api-sports.io/football/teams/5009.png",
+        "goals": 5
+      }
+    },
+    {
+      "id": 1650744,
+      "kickoff": "2026-12-12T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1253,
+        "name": "Liga Nusantara",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Batavia",
+        "logo": "https://media.api-sports.io/football/teams/28708.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Persitara",
+        "logo": "https://media.api-sports.io/football/teams/28718.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1650745,
+      "kickoff": "2026-12-12T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1253,
+        "name": "Liga Nusantara",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persegres Gresik United",
+        "logo": "https://media.api-sports.io/football/teams/15800.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Persibo",
+        "logo": "https://media.api-sports.io/football/teams/15814.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1635041,
+      "kickoff": "2026-12-12T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 637,
+        "name": "V.League 2",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Bóng đá Huế",
+        "logo": "https://media.api-sports.io/football/teams/9162.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Lam Dong",
+        "logo": "https://media.api-sports.io/football/teams/28215.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1641954,
+      "kickoff": "2026-12-12T08:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 647,
+        "name": "Lao League",
+        "country": "Laos"
+      },
+      "home": {
+        "name": "Oudomxay Entremets",
+        "logo": "https://media.api-sports.io/football/teams/28451.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Master 7",
+        "logo": "https://media.api-sports.io/football/teams/9425.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1556183,
+      "kickoff": "2026-12-12T07:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 98,
+        "name": "J1 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Gamba Osaka",
+        "logo": "https://media.api-sports.io/football/teams/293.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Tokyo Verdy",
+        "logo": "https://media.api-sports.io/football/teams/306.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1607351,
+      "kickoff": "2026-12-12T07:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 380,
+        "name": "Premier League",
+        "country": "Hong-Kong"
+      },
+      "home": {
+        "name": "North District",
+        "logo": "https://media.api-sports.io/football/teams/6401.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Eastern District",
+        "logo": "https://media.api-sports.io/football/teams/4467.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1607352,
+      "kickoff": "2026-12-12T07:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 380,
+        "name": "Premier League",
+        "country": "Hong-Kong"
+      },
+      "home": {
+        "name": "Wofoo Tai Po",
+        "logo": "https://media.api-sports.io/football/teams/4457.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Warriors",
+        "logo": "https://media.api-sports.io/football/teams/4207.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1555857,
+      "kickoff": "2026-12-12T06:33:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Osaka",
+        "logo": "https://media.api-sports.io/football/teams/7138.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Sagamihara",
+        "logo": "https://media.api-sports.io/football/teams/4324.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1555859,
+      "kickoff": "2026-12-12T06:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 100,
+        "name": "J3 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "FC Ryukyu",
+        "logo": "https://media.api-sports.io/football/teams/2235.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Nara Club",
+        "logo": "https://media.api-sports.io/football/teams/7135.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1593717,
+      "kickoff": "2026-12-12T06:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 188,
+        "name": "A-League",
+        "country": "Australia"
+      },
+      "home": {
+        "name": "Central Coast Mariners",
+        "logo": "https://media.api-sports.io/football/teams/941.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Brisbane Roar",
+        "logo": "https://media.api-sports.io/football/teams/947.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1606812,
+      "kickoff": "2026-12-12T06:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 99,
+        "name": "J2 League",
+        "country": "Japan"
+      },
+      "home": {
+        "name": "Iwaki",
+        "logo": "https://media.api-sports.io/football/teams/7127.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Tokushima Vortis",
+        "logo": "https://media.api-sports.io/football/teams/299.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1632134,
+      "kickoff": "2026-12-12T06:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 190,
+        "name": "A-League Women",
+        "country": "Australia"
+      },
+      "home": {
+        "name": "Canberra United W",
+        "logo": "https://media.api-sports.io/football/teams/1970.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Wellington Phoenix W",
+        "logo": "https://media.api-sports.io/football/teams/17905.png",
+        "goals": 0
+      }
+    },
     {
       "id": 1555851,
       "kickoff": "2026-12-12T05:00:00+00:00",
