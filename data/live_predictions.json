@@ -1,160 +1,16 @@
 {
   "source": "ZEROFOOT",
-  "created_at": "2026-12-11T09:06:33.468980+00:00",
+  "created_at": "2026-12-12T08:55:05.641411+00:00",
   "model": "poisson_v33_prototype",
   "warning": "Experimental forecasts based on available historical data, not validated for future betting or guaranteed returns.",
-  "input_matches": 51,
+  "input_matches": 64,
   "historical_matches": 2404,
-  "predictions_count": 29,
+  "predictions_count": 28,
   "skipped": {
     "unmatched_team": 19,
-    "outside_next_7_days": 3
+    "outside_next_7_days": 17
   },
   "predictions": [
-    {
-      "match_id": 1575253,
-      "kickoff": "2026-12-11T19:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "Hamburger SV",
-      "away": "FC Schalke 04",
-      "probabilities_1x2": {
-        "home": 0.5235,
-        "draw": 0.2303,
-        "away": 0.2462
-      },
-      "expected_goals": {
-        "home": 1.814,
-        "away": 1.174
-      },
-      "historical_samples": {
-        "home": 22,
-        "away": 6
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Hamburger SV",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.814,
-            "away": 1.174,
-            "text_fr": "Buts attendus selon le modele : 1.81 pour Hamburger SV, 1.17 pour FC Schalke 04.",
-            "text_en": "Model expected goals: Hamburger SV 1.81, FC Schalke 04 1.17."
-          },
-          {
-            "type": "historical_samples",
-            "home": 22,
-            "away": 6,
-            "text_fr": "Base statistique : 22 matchs a domicile de Hamburger SV et 6 matchs a l'exterieur de FC Schalke 04.",
-            "text_en": "Statistical sample: 22 home games for Hamburger SV and 6 away games for FC Schalke 04."
-          }
-        ],
-        "opinion_fr": "Notre avis : Hamburger SV. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Hamburger SV to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1552847,
-      "kickoff": "2026-12-11T19:45:00+00:00",
-      "competition": "FL1",
-      "league": "Ligue 1",
-      "home": "Auxerre",
-      "away": "Toulouse",
-      "probabilities_1x2": {
-        "home": 0.3113,
-        "draw": 0.2814,
-        "away": 0.4073
-      },
-      "expected_goals": {
-        "home": 1.057,
-        "away": 1.252
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 22
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Toulouse",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.057,
-            "away": 1.252,
-            "text_fr": "Buts attendus selon le modele : 1.06 pour Auxerre, 1.25 pour Toulouse.",
-            "text_en": "Model expected goals: Auxerre 1.06, Toulouse 1.25."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 22,
-            "text_fr": "Base statistique : 23 matchs a domicile de Auxerre et 22 matchs a l'exterieur de Toulouse.",
-            "text_en": "Statistical sample: 23 home games for Auxerre and 22 away games for Toulouse."
-          }
-        ],
-        "opinion_fr": "Notre avis : Toulouse. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Toulouse to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1570486,
-      "kickoff": "2026-12-11T20:00:00+00:00",
-      "competition": "PD",
-      "league": "La Liga",
-      "home": "Elche",
-      "away": "Sevilla",
-      "probabilities_1x2": {
-        "home": 0.413,
-        "draw": 0.2363,
-        "away": 0.3507
-      },
-      "expected_goals": {
-        "home": 1.641,
-        "away": 1.496
-      },
-      "historical_samples": {
-        "home": 26,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Elche",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.641,
-            "away": 1.496,
-            "text_fr": "Buts attendus selon le modele : 1.64 pour Elche, 1.50 pour Sevilla.",
-            "text_en": "Model expected goals: Elche 1.64, Sevilla 1.50."
-          },
-          {
-            "type": "historical_samples",
-            "home": 26,
-            "away": 26,
-            "text_fr": "Base statistique : 26 matchs a domicile de Elche et 26 matchs a l'exterieur de Sevilla.",
-            "text_en": "Statistical sample: 26 home games for Elche and 26 away games for Sevilla."
-          }
-        ],
-        "opinion_fr": "Notre avis : Elche. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Elche to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
     {
       "match_id": 1550228,
       "kickoff": "2026-12-12T14:00:00+00:00",
@@ -1397,6 +1253,102 @@
         ],
         "opinion_fr": "Notre avis : Celta Vigo. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
         "opinion_en": "Our view: Celta Vigo to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1575257,
+      "kickoff": "2026-12-18T19:30:00+00:00",
+      "competition": "BL1",
+      "league": "Bundesliga",
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "probabilities_1x2": {
+        "home": 0.8152,
+        "draw": 0.1111,
+        "away": 0.0737
+      },
+      "expected_goals": {
+        "home": 3.281,
+        "away": 0.966
+      },
+      "historical_samples": {
+        "home": 23,
+        "away": 23
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Bayern München",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 3.281,
+            "away": 0.966,
+            "text_fr": "Buts attendus selon le modele : 3.28 pour Bayern München, 0.97 pour Werder Bremen.",
+            "text_en": "Model expected goals: Bayern München 3.28, Werder Bremen 0.97."
+          },
+          {
+            "type": "historical_samples",
+            "home": 23,
+            "away": 23,
+            "text_fr": "Base statistique : 23 matchs a domicile de Bayern München et 23 matchs a l'exterieur de Werder Bremen.",
+            "text_en": "Statistical sample: 23 home games for Bayern München and 23 away games for Werder Bremen."
+          }
+        ],
+        "opinion_fr": "Notre avis : Bayern München. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Bayern München to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1550243,
+      "kickoff": "2026-12-18T19:45:00+00:00",
+      "competition": "SA",
+      "league": "Serie A",
+      "home": "Lecce",
+      "away": "Inter",
+      "probabilities_1x2": {
+        "home": 0.1233,
+        "draw": 0.1779,
+        "away": 0.6988
+      },
+      "expected_goals": {
+        "home": 0.853,
+        "away": 2.299
+      },
+      "historical_samples": {
+        "home": 25,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Inter",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 0.853,
+            "away": 2.299,
+            "text_fr": "Buts attendus selon le modele : 0.85 pour Lecce, 2.30 pour Inter.",
+            "text_en": "Model expected goals: Lecce 0.85, Inter 2.30."
+          },
+          {
+            "type": "historical_samples",
+            "home": 25,
+            "away": 26,
+            "text_fr": "Base statistique : 25 matchs a domicile de Lecce et 26 matchs a l'exterieur de Inter.",
+            "text_en": "Statistical sample: 25 home games for Lecce and 26 away games for Inter."
+          }
+        ],
+        "opinion_fr": "Notre avis : Inter. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Inter to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
         "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
         "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
       },

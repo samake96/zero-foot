@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-11T09:06:33.468980+00:00",
+  "created_at": "2026-12-12T08:55:05.641411+00:00",
   "historical_by_competition": {
     "PD": 530,
     "FL1": 422,
@@ -8,21 +8,14 @@
     "SA": 518
   },
   "invalid_historical_rows": 0,
-  "fixture_count": 51,
-  "predictions_count": 29,
-  "excluded_count": 22,
+  "fixture_count": 64,
+  "predictions_count": 28,
+  "excluded_count": 36,
   "exclusion_reasons": {
     "unmatched_team": 19,
-    "outside_next_7_days": 3
+    "outside_next_7_days": 17
   },
   "exclusions": [
-    {
-      "match_id": 1550236,
-      "reason": "unmatched_team",
-      "league_id": 135,
-      "home": "Udinese",
-      "away": "Frosinone"
-    },
     {
       "match_id": 1570488,
       "reason": "unmatched_team",
@@ -151,24 +144,129 @@
     },
     {
       "match_id": 1550241,
-      "reason": "outside_next_7_days",
+      "reason": "unmatched_team",
       "league_id": 135,
       "home": "Frosinone",
       "away": "Lazio"
     },
     {
-      "match_id": 1575257,
+      "match_id": 1557519,
       "reason": "outside_next_7_days",
-      "league_id": 78,
-      "home": "Bayern München",
-      "away": "Werder Bremen"
+      "league_id": 39,
+      "home": "Brentford",
+      "away": "Newcastle"
     },
     {
-      "match_id": 1550243,
+      "match_id": 1570501,
+      "reason": "outside_next_7_days",
+      "league_id": 140,
+      "home": "Sevilla",
+      "away": "Racing Santander"
+    },
+    {
+      "match_id": 1550244,
       "reason": "outside_next_7_days",
       "league_id": 135,
-      "home": "Lecce",
-      "away": "Inter"
+      "home": "Sassuolo",
+      "away": "Parma"
+    },
+    {
+      "match_id": 1575259,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt"
+    },
+    {
+      "match_id": 1575261,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07"
+    },
+    {
+      "match_id": 1575264,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "SV Elversberg",
+      "away": "Hamburger SV"
+    },
+    {
+      "match_id": 1575265,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "FSV Mainz 05",
+      "away": "1. FC Köln"
+    },
+    {
+      "match_id": 1557518,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Bournemouth",
+      "away": "Coventry"
+    },
+    {
+      "match_id": 1557522,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Leeds",
+      "away": "Fulham"
+    },
+    {
+      "match_id": 1557524,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Manchester City",
+      "away": "Hull City"
+    },
+    {
+      "match_id": 1570502,
+      "reason": "outside_next_7_days",
+      "league_id": 140,
+      "home": "Valencia",
+      "away": "Espanyol"
+    },
+    {
+      "match_id": 1550237,
+      "reason": "outside_next_7_days",
+      "league_id": 135,
+      "home": "AC Milan",
+      "away": "Como"
+    },
+    {
+      "match_id": 1557523,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Liverpool",
+      "away": "Tottenham"
+    },
+    {
+      "match_id": 1570499,
+      "reason": "outside_next_7_days",
+      "league_id": 140,
+      "home": "Osasuna",
+      "away": "Villarreal"
+    },
+    {
+      "match_id": 1575258,
+      "reason": "outside_next_7_days",
+      "league_id": 78,
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund"
+    },
+    {
+      "match_id": 1550238,
+      "reason": "outside_next_7_days",
+      "league_id": 135,
+      "home": "AS Roma",
+      "away": "Juventus"
+    },
+    {
+      "match_id": 1570495,
+      "reason": "outside_next_7_days",
+      "league_id": 140,
+      "home": "Barcelona",
+      "away": "Real Sociedad"
     }
   ]
 }
