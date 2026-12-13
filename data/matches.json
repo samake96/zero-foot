@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-13T04:58:11.420225+00:00",
+  "updated_at": "2026-12-13T08:05:59.449487+00:00",
   "date_utc": "2026-12-13",
   "matches": [
     {
@@ -174,8 +174,8 @@
     {
       "id": 1653511,
       "kickoff": "2026-12-13T02:00:00+00:00",
-      "status": "P",
-      "elapsed": null,
+      "status": "PEN",
+      "elapsed": 120,
       "league": {
         "id": 162,
         "name": "Primera División",
@@ -216,8 +216,8 @@
     {
       "id": 1555855,
       "kickoff": "2026-12-13T04:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 100,
         "name": "J3 League",
@@ -226,7 +226,7 @@
       "home": {
         "name": "Roasso Kumamoto",
         "logo": "https://media.api-sports.io/football/teams/314.png",
-        "goals": 1
+        "goals": 2
       },
       "away": {
         "name": "Kanazawa",
@@ -237,8 +237,8 @@
     {
       "id": 1556190,
       "kickoff": "2026-12-13T04:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 98,
         "name": "J1 League",
@@ -258,8 +258,8 @@
     {
       "id": 1606813,
       "kickoff": "2026-12-13T04:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 99,
         "name": "J2 League",
@@ -273,14 +273,14 @@
       "away": {
         "name": "Vanraure Hachinohe",
         "logo": "https://media.api-sports.io/football/teams/4326.png",
-        "goals": 0
+        "goals": 1
       }
     },
     {
       "id": 1555852,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 100,
         "name": "J3 League",
@@ -289,19 +289,19 @@
       "home": {
         "name": "Kagoshima United",
         "logo": "https://media.api-sports.io/football/teams/2236.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Matsumoto Yamaga",
         "logo": "https://media.api-sports.io/football/teams/304.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1555853,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 100,
         "name": "J3 League",
@@ -310,19 +310,19 @@
       "home": {
         "name": "Kamatamare Sanuki",
         "logo": "https://media.api-sports.io/football/teams/317.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Ehime FC",
         "logo": "https://media.api-sports.io/football/teams/318.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1555854,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 100,
         "name": "J3 League",
@@ -331,19 +331,19 @@
       "home": {
         "name": "Kochi United",
         "logo": "https://media.api-sports.io/football/teams/7129.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Renofa Yamaguchi",
         "logo": "https://media.api-sports.io/football/teams/309.png",
-        "goals": null
+        "goals": 3
       }
     },
     {
       "id": 1555860,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 100,
         "name": "J3 League",
@@ -352,19 +352,19 @@
       "home": {
         "name": "Tochigi SC",
         "logo": "https://media.api-sports.io/football/teams/315.png",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "name": "FC Gifu",
         "logo": "https://media.api-sports.io/football/teams/297.png",
-        "goals": null
+        "goals": 3
       }
     },
     {
       "id": 1556184,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 98,
         "name": "J1 League",
@@ -373,19 +373,19 @@
       "home": {
         "name": "Kyoto Sanga",
         "logo": "https://media.api-sports.io/football/teams/302.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "JEF United Chiba",
         "logo": "https://media.api-sports.io/football/teams/301.png",
-        "goals": null
+        "goals": 3
       }
     },
     {
       "id": 1556186,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 98,
         "name": "J1 League",
@@ -394,19 +394,19 @@
       "home": {
         "name": "Fagiano Okayama",
         "logo": "https://media.api-sports.io/football/teams/310.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Kashiwa Reysol",
         "logo": "https://media.api-sports.io/football/teams/281.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1556187,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 98,
         "name": "J1 League",
@@ -415,19 +415,19 @@
       "home": {
         "name": "Sanfrecce Hiroshima",
         "logo": "https://media.api-sports.io/football/teams/282.png",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "name": "Kashima",
         "logo": "https://media.api-sports.io/football/teams/290.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1606814,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 99,
         "name": "J2 League",
@@ -436,19 +436,19 @@
       "home": {
         "name": "Jubilo Iwata",
         "logo": "https://media.api-sports.io/football/teams/280.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Albirex Niigata",
         "logo": "https://media.api-sports.io/football/teams/311.png",
-        "goals": null
+        "goals": 6
       }
     },
     {
       "id": 1606815,
       "kickoff": "2026-12-13T05:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 99,
         "name": "J2 League",
@@ -457,19 +457,19 @@
       "home": {
         "name": "Shonan Bellmare",
         "logo": "https://media.api-sports.io/football/teams/284.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Imabari",
         "logo": "https://media.api-sports.io/football/teams/10075.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1556181,
       "kickoff": "2026-12-13T06:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 98,
         "name": "J1 League",
@@ -478,19 +478,19 @@
       "home": {
         "name": "Avispa Fukuoka",
         "logo": "https://media.api-sports.io/football/teams/316.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "FC Tokyo",
         "logo": "https://media.api-sports.io/football/teams/292.png",
-        "goals": null
+        "goals": 3
       }
     },
     {
       "id": 1556185,
       "kickoff": "2026-12-13T06:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 98,
         "name": "J1 League",
@@ -499,19 +499,19 @@
       "home": {
         "name": "Nagoya Grampus",
         "logo": "https://media.api-sports.io/football/teams/288.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Mito Hollyhock",
         "logo": "https://media.api-sports.io/football/teams/305.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1556189,
       "kickoff": "2026-12-13T06:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 98,
         "name": "J1 League",
@@ -520,19 +520,19 @@
       "home": {
         "name": "Urawa",
         "logo": "https://media.api-sports.io/football/teams/287.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Kawasaki Frontale",
         "logo": "https://media.api-sports.io/football/teams/294.png",
-        "goals": null
+        "goals": 3
       }
     },
     {
       "id": 1632136,
       "kickoff": "2026-12-13T06:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 190,
         "name": "A-League Women",
@@ -541,19 +541,19 @@
       "home": {
         "name": "Central Coast Mariners W",
         "logo": "https://media.api-sports.io/football/teams/22292.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Brisbane Roar FC W",
         "logo": "https://media.api-sports.io/football/teams/1973.png",
-        "goals": null
+        "goals": 3
       }
     },
     {
       "id": 1607353,
       "kickoff": "2026-12-13T07:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 48,
       "league": {
         "id": 380,
         "name": "Premier League",
@@ -562,19 +562,19 @@
       "home": {
         "name": "Shatin",
         "logo": "https://media.api-sports.io/football/teams/4471.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Southern District",
         "logo": "https://media.api-sports.io/football/teams/4456.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1639401,
       "kickoff": "2026-12-13T07:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "HT",
+      "elapsed": 45,
       "league": {
         "id": 589,
         "name": "Taiwan Football Premier League",
@@ -583,19 +583,19 @@
       "home": {
         "name": "Hang Yuen",
         "logo": "https://media.api-sports.io/football/teams/8028.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Kaohsiung",
         "logo": "https://media.api-sports.io/football/teams/28419.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1593719,
       "kickoff": "2026-12-13T08:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 3,
       "league": {
         "id": 188,
         "name": "A-League",
@@ -604,19 +604,19 @@
       "home": {
         "name": "Western Sydney Wanderers",
         "logo": "https://media.api-sports.io/football/teams/939.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Wellington Phoenix",
         "logo": "https://media.api-sports.io/football/teams/942.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1639402,
       "kickoff": "2026-12-13T08:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 4,
       "league": {
         "id": 589,
         "name": "Taiwan Football Premier League",
@@ -625,12 +625,12 @@
       "home": {
         "name": "Taichung Futuro",
         "logo": "https://media.api-sports.io/football/teams/12542.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Taipower",
         "logo": "https://media.api-sports.io/football/teams/9427.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -657,8 +657,8 @@
     {
       "id": 1641956,
       "kickoff": "2026-12-13T08:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 4,
       "league": {
         "id": 647,
         "name": "Lao League",
@@ -667,19 +667,19 @@
       "home": {
         "name": "Ezra",
         "logo": "https://media.api-sports.io/football/teams/14094.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Luangprabang FC",
         "logo": "https://media.api-sports.io/football/teams/21015.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1641957,
       "kickoff": "2026-12-13T08:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 3,
       "league": {
         "id": 647,
         "name": "Lao League",
@@ -688,12 +688,12 @@
       "home": {
         "name": "Namtha United",
         "logo": "https://media.api-sports.io/football/teams/21016.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Lao Toyota",
         "logo": "https://media.api-sports.io/football/teams/8032.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
