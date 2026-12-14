@@ -1,13 +1,13 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-14T01:50:15.062480+00:00",
+  "updated_at": "2026-12-14T04:56:42.356790+00:00",
   "date_utc": "2026-12-14",
   "matches": [
     {
       "id": 1647146,
       "kickoff": "2026-12-14T00:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 421,
         "name": "Division di Honor",
@@ -16,19 +16,19 @@
       "home": {
         "name": "Britannia",
         "logo": "https://media.api-sports.io/football/teams/8234.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Dakota",
         "logo": "https://media.api-sports.io/football/teams/8237.png",
-        "goals": null
+        "goals": 3
       }
     },
     {
       "id": 1654430,
       "kickoff": "2026-12-14T00:00:00+00:00",
-      "status": "2H",
-      "elapsed": 84,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 339,
         "name": "Liga Nacional",
@@ -48,8 +48,8 @@
     {
       "id": 1655701,
       "kickoff": "2026-12-14T00:00:00+00:00",
-      "status": "2H",
-      "elapsed": 84,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 591,
         "name": "Pro League",
