@@ -1,8 +1,29 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-14T04:56:42.215860+00:00",
-  "total": 9646,
+  "updated_at": "2026-12-14T08:29:44.050371+00:00",
+  "total": 9647,
   "matches": [
+    {
+      "id": 1654581,
+      "kickoff": "2026-12-14T02:07:00+00:00",
+      "status": "PEN",
+      "elapsed": 120,
+      "league": {
+        "id": 262,
+        "name": "Liga MX",
+        "country": "Mexico"
+      },
+      "home": {
+        "name": "Guadalajara Chivas",
+        "logo": "https://media.api-sports.io/football/teams/2278.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Cruz Azul",
+        "logo": "https://media.api-sports.io/football/teams/2295.png",
+        "goals": 1
+      }
+    },
     {
       "id": 1647146,
       "kickoff": "2026-12-14T00:00:00+00:00",

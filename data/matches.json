@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-14T04:56:42.356790+00:00",
+  "updated_at": "2026-12-14T08:29:44.361862+00:00",
   "date_utc": "2026-12-14",
   "matches": [
     {
@@ -69,8 +69,8 @@
     {
       "id": 1654581,
       "kickoff": "2026-12-14T02:07:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "PEN",
+      "elapsed": 120,
       "league": {
         "id": 262,
         "name": "Liga MX",
@@ -79,12 +79,12 @@
       "home": {
         "name": "Guadalajara Chivas",
         "logo": "https://media.api-sports.io/football/teams/2278.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Cruz Azul",
         "logo": "https://media.api-sports.io/football/teams/2295.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -1056,7 +1056,7 @@
     {
       "id": 1646650,
       "kickoff": "2026-12-14T13:00:00+00:00",
-      "status": "NS",
+      "status": "AWD",
       "elapsed": null,
       "league": {
         "id": 324,
@@ -1066,12 +1066,12 @@
       "home": {
         "name": "Real Kashmir",
         "logo": "https://media.api-sports.io/football/teams/3469.png",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "name": "Mohammedan",
         "logo": "https://media.api-sports.io/football/teams/15585.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -1602,7 +1602,7 @@
     {
       "id": 1560104,
       "kickoff": "2026-12-14T16:00:00+00:00",
-      "status": "NS",
+      "status": "PST",
       "elapsed": null,
       "league": {
         "id": 345,
