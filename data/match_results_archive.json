@@ -1,8 +1,197 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-14T10:59:50.930854+00:00",
-  "total": 9653,
+  "updated_at": "2026-12-14T13:59:50.766821+00:00",
+  "total": 9662,
   "matches": [
+    {
+      "id": 1602780,
+      "kickoff": "2026-12-14T12:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 297,
+        "name": "Thai League 2",
+        "country": "Thailand"
+      },
+      "home": {
+        "name": "Police Tero",
+        "logo": "https://media.api-sports.io/football/teams/2775.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Chiangmai United",
+        "logo": "https://media.api-sports.io/football/teams/2863.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1622879,
+      "kickoff": "2026-12-14T12:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 274,
+        "name": "Liga 1",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persik Kediri",
+        "logo": "https://media.api-sports.io/football/teams/4241.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Persijap",
+        "logo": "https://media.api-sports.io/football/teams/11132.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1565557,
+      "kickoff": "2026-12-14T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 333,
+        "name": "Premier League",
+        "country": "Ukraine"
+      },
+      "home": {
+        "name": "Obolon'-Brovar",
+        "logo": "https://media.api-sports.io/football/teams/3630.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Epitsentr Dunayivtsi",
+        "logo": "https://media.api-sports.io/football/teams/14434.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1581581,
+      "kickoff": "2026-12-14T11:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 342,
+        "name": "Premier League",
+        "country": "Armenia"
+      },
+      "home": {
+        "name": "Ararat-Armenia",
+        "logo": "https://media.api-sports.io/football/teams/3683.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Ararat",
+        "logo": "https://media.api-sports.io/football/teams/3682.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1650661,
+      "kickoff": "2026-12-14T10:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1252,
+        "name": "Premier League U22",
+        "country": "Hong-Kong"
+      },
+      "home": {
+        "name": "Hong Kong Rangers U22",
+        "logo": "https://media.api-sports.io/football/teams/28700.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "North District U22",
+        "logo": "https://media.api-sports.io/football/teams/28704.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1581586,
+      "kickoff": "2026-12-14T10:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 342,
+        "name": "Premier League",
+        "country": "Armenia"
+      },
+      "home": {
+        "name": "Van",
+        "logo": "https://media.api-sports.io/football/teams/6286.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Alashkert",
+        "logo": "https://media.api-sports.io/football/teams/582.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1629514,
+      "kickoff": "2026-12-14T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1240,
+        "name": "U19 league",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Gaziantep U19",
+        "logo": "https://media.api-sports.io/football/teams/28246.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Beşiktaş U19",
+        "logo": "https://media.api-sports.io/football/teams/7973.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1654612,
+      "kickoff": "2026-12-14T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 277,
+        "name": "Super League",
+        "country": "Kenya"
+      },
+      "home": {
+        "name": "Soy United",
+        "logo": "https://media.api-sports.io/football/teams/26664.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Gucha Stars",
+        "logo": "https://media.api-sports.io/football/teams/26876.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1646649,
+      "kickoff": "2026-12-14T09:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 324,
+        "name": "I-League",
+        "country": "India"
+      },
+      "home": {
+        "name": "Rajasthan United",
+        "logo": "https://media.api-sports.io/football/teams/18009.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Bengaluru United",
+        "logo": "https://media.api-sports.io/football/teams/15748.png",
+        "goals": 1
+      }
+    },
     {
       "id": 1634878,
       "kickoff": "2026-12-14T09:00:00+00:00",
