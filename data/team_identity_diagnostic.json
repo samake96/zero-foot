@@ -3,150 +3,6 @@
   "potentially_resolved": 0,
   "diagnosis": [
     {
-      "match_id": 1552850,
-      "competition": "FL1",
-      "home": {
-        "fixture_name": "Lorient",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Lille",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Lille OSC"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1575252,
-      "competition": "BL1",
-      "home": {
-        "fixture_name": "FSV Mainz 05",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "SC Freiburg",
-        "exact_normalized_matches": [
-          "SC Freiburg"
-        ],
-        "model_identity_matches": [
-          "SC Freiburg"
-        ],
-        "found_exact": true,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1570485,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Deportivo La Coruna",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Athletic Club",
-        "exact_normalized_matches": [
-          "Athletic Club"
-        ],
-        "model_identity_matches": [
-          "Athletic Club"
-        ],
-        "found_exact": true,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1552853,
-      "competition": "FL1",
-      "home": {
-        "fixture_name": "Rennes",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Monaco",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "AS Monaco FC"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1557509,
-      "competition": "PL",
-      "home": {
-        "fixture_name": "Coventry",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Aston Villa",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Aston Villa FC"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1550235,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Parma",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Parma Calcio 1913"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Fiorentina",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1570490,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Real Madrid",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Real Madrid CF"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Osasuna",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
       "match_id": 1550227,
       "competition": "SA",
       "home": {
@@ -343,6 +199,142 @@
         "exact_normalized_matches": [],
         "model_identity_matches": [
           "Real Sociedad de Fútbol"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1550240,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Fiorentina",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Bologna",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1550246,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Venezia",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Venezia FC"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Monza",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1557520,
+      "competition": "PL",
+      "home": {
+        "fixture_name": "Brighton",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Brighton & Hove Albion FC"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Ipswich",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1550242,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Genoa",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Udinese",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1570498,
+      "competition": "PD",
+      "home": {
+        "fixture_name": "Getafe",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Getafe CF"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      },
+      "away": {
+        "fixture_name": "Levante",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      }
+    },
+    {
+      "match_id": 1550239,
+      "competition": "SA",
+      "home": {
+        "fixture_name": "Atalanta",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Napoli",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "SSC Napoli"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1570497,
+      "competition": "PD",
+      "home": {
+        "fixture_name": "Deportivo La Coruna",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Real Madrid",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Real Madrid CF"
         ],
         "found_exact": false,
         "found_by_model": true

@@ -2123,6 +2123,12 @@
       "home": 0.3054,
       "draw": 0.2431,
       "away": 0.4514
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 2,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2137,6 +2143,12 @@
       "home": 0.7865,
       "draw": 0.1319,
       "away": 0.0816
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 3,
+      "away_goals": 3,
+      "outcome_1x2": "draw"
     }
   },
   {
@@ -2151,6 +2163,12 @@
       "home": 0.6699,
       "draw": 0.1873,
       "away": 0.1428
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 4,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2165,6 +2183,12 @@
       "home": 0.5403,
       "draw": 0.2571,
       "away": 0.2026
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 2,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2179,6 +2203,12 @@
       "home": 0.3656,
       "draw": 0.2791,
       "away": 0.3554
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 2,
+      "away_goals": 2,
+      "outcome_1x2": "draw"
     }
   },
   {
@@ -2263,6 +2293,12 @@
       "home": 0.1859,
       "draw": 0.1856,
       "away": 0.6286
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 3,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2277,6 +2313,12 @@
       "home": 0.316,
       "draw": 0.2173,
       "away": 0.4667
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 0,
+      "away_goals": 3,
+      "outcome_1x2": "away"
     }
   },
   {
@@ -2291,6 +2333,12 @@
       "home": 0.2923,
       "draw": 0.2468,
       "away": 0.4609
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 2,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2305,6 +2353,12 @@
       "home": 0.3186,
       "draw": 0.2861,
       "away": 0.3954
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 1,
+      "away_goals": 1,
+      "outcome_1x2": "draw"
     }
   },
   {
@@ -2319,6 +2373,12 @@
       "home": 0.4643,
       "draw": 0.2474,
       "away": 0.2883
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 1,
+      "away_goals": 2,
+      "outcome_1x2": "away"
     }
   },
   {
@@ -2521,6 +2581,146 @@
       "home": 0.5788,
       "draw": 0.2459,
       "away": 0.1753
+    }
+  },
+  {
+    "match_id": 1570500,
+    "kickoff": "2026-12-20T13:00:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "PD",
+    "home": "Rayo Vallecano",
+    "away": "Malaga",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.5802,
+      "draw": 0.2439,
+      "away": 0.1759
+    }
+  },
+  {
+    "match_id": 1550245,
+    "kickoff": "2026-12-20T14:00:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "SA",
+    "home": "Torino",
+    "away": "Cagliari",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.456,
+      "draw": 0.2434,
+      "away": 0.3006
+    }
+  },
+  {
+    "match_id": 1557525,
+    "kickoff": "2026-12-20T14:00:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "PL",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.3545,
+      "draw": 0.3094,
+      "away": 0.3361
+    }
+  },
+  {
+    "match_id": 1557526,
+    "kickoff": "2026-12-20T14:00:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "PL",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.4322,
+      "draw": 0.2734,
+      "away": 0.2944
+    }
+  },
+  {
+    "match_id": 1575260,
+    "kickoff": "2026-12-20T14:30:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "BL1",
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.4717,
+      "draw": 0.2065,
+      "away": 0.3218
+    }
+  },
+  {
+    "match_id": 1570496,
+    "kickoff": "2026-12-20T15:15:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "PD",
+    "home": "Celta Vigo",
+    "away": "Atletico Madrid",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.3157,
+      "draw": 0.2518,
+      "away": 0.4325
+    }
+  },
+  {
+    "match_id": 1557517,
+    "kickoff": "2026-12-20T16:30:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "PL",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.6643,
+      "draw": 0.1988,
+      "away": 0.1368
+    }
+  },
+  {
+    "match_id": 1575262,
+    "kickoff": "2026-12-20T16:30:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "BL1",
+    "home": "Union Berlin",
+    "away": "1899 Hoffenheim",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.3406,
+      "draw": 0.2324,
+      "away": 0.427
+    }
+  },
+  {
+    "match_id": 1570493,
+    "kickoff": "2026-12-20T17:30:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "PD",
+    "home": "Alaves",
+    "away": "Elche",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.4857,
+      "draw": 0.2439,
+      "away": 0.2704
+    }
+  },
+  {
+    "match_id": 1575263,
+    "kickoff": "2026-12-20T18:30:00+00:00",
+    "recorded_at": "2026-12-14T09:46:59.730688+00:00",
+    "competition": "BL1",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.4105,
+      "draw": 0.2981,
+      "away": 0.2915
     }
   }
 ]
