@@ -1,8 +1,869 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-14T13:59:50.766821+00:00",
-  "total": 9662,
+  "updated_at": "2026-12-14T16:46:31.648702+00:00",
+  "total": 9707,
   "matches": [
+    {
+      "id": 1645907,
+      "kickoff": "2026-12-14T14:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 411,
+        "name": "Elite One",
+        "country": "Cameroon"
+      },
+      "home": {
+        "name": "Union Abong-Mbang",
+        "logo": "https://media.api-sports.io/football/teams/25430.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Panthère",
+        "logo": "https://media.api-sports.io/football/teams/5564.png",
+        "goals": 5
+      }
+    },
+    {
+      "id": 1622675,
+      "kickoff": "2026-12-14T14:20:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 330,
+        "name": "Premier League",
+        "country": "Kuwait"
+      },
+      "home": {
+        "name": "Al Kuwait",
+        "logo": "https://media.api-sports.io/football/teams/3535.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Al Fahaheel",
+        "logo": "https://media.api-sports.io/football/teams/3533.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1611475,
+      "kickoff": "2026-12-14T14:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 186,
+        "name": "Ligue 1",
+        "country": "Algeria"
+      },
+      "home": {
+        "name": "Ben Aknoun",
+        "logo": "https://media.api-sports.io/football/teams/10792.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "MC Alger",
+        "logo": "https://media.api-sports.io/football/teams/906.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1642219,
+      "kickoff": "2026-12-14T14:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 323,
+        "name": "Indian Super League",
+        "country": "India"
+      },
+      "home": {
+        "name": "Kerala Blasters",
+        "logo": "https://media.api-sports.io/football/teams/3477.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Minerva Punjab",
+        "logo": "https://media.api-sports.io/football/teams/3466.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1644964,
+      "kickoff": "2026-12-14T14:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 424,
+        "name": "Ligue 1",
+        "country": "Congo-DR"
+      },
+      "home": {
+        "name": "Tanganyika",
+        "logo": "https://media.api-sports.io/football/teams/21622.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "CS Manika",
+        "logo": "https://media.api-sports.io/football/teams/26886.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1624440,
+      "kickoff": "2026-12-14T13:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 427,
+        "name": "Serie D - Girone B",
+        "country": "Italy"
+      },
+      "home": {
+        "name": "Chievo",
+        "logo": "https://media.api-sports.io/football/teams/491.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Villa Valle",
+        "logo": "https://media.api-sports.io/football/teams/9460.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1649305,
+      "kickoff": "2026-12-14T13:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 584,
+        "name": "Premier League",
+        "country": "Libya"
+      },
+      "home": {
+        "name": "Asswehly",
+        "logo": "https://media.api-sports.io/football/teams/12436.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Al Shomooa SC",
+        "logo": "https://media.api-sports.io/football/teams/27453.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1653290,
+      "kickoff": "2026-12-14T13:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 402,
+        "name": "Sudani Premier League",
+        "country": "Sudan"
+      },
+      "home": {
+        "name": "Al Rabta Kosti",
+        "logo": "https://media.api-sports.io/football/teams/5241.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Umm Mughad",
+        "logo": "https://media.api-sports.io/football/teams/25524.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1600845,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 567,
+        "name": "Ligi kuu Bara",
+        "country": "Tanzania"
+      },
+      "home": {
+        "name": "Mbeya City",
+        "logo": "https://media.api-sports.io/football/teams/12194.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Coastal Union",
+        "logo": "https://media.api-sports.io/football/teams/12189.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1601956,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 419,
+        "name": "Premyer Liqa",
+        "country": "Azerbaijan"
+      },
+      "home": {
+        "name": "Turan",
+        "logo": "https://media.api-sports.io/football/teams/5499.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Araz",
+        "logo": "https://media.api-sports.io/football/teams/11238.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1632578,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 405,
+        "name": "National Soccer League",
+        "country": "Rwanda"
+      },
+      "home": {
+        "name": "Police",
+        "logo": "https://media.api-sports.io/football/teams/5322.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Gasogi United",
+        "logo": "https://media.api-sports.io/football/teams/7574.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1635361,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 585,
+        "name": "Premier League",
+        "country": "Uganda"
+      },
+      "home": {
+        "name": "KCCA",
+        "logo": "https://media.api-sports.io/football/teams/6422.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Entebbe UPPC",
+        "logo": "https://media.api-sports.io/football/teams/26700.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1635362,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 585,
+        "name": "Premier League",
+        "country": "Uganda"
+      },
+      "home": {
+        "name": "Kataka",
+        "logo": "https://media.api-sports.io/football/teams/28319.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Ntugasaze",
+        "logo": "https://media.api-sports.io/football/teams/28318.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1635363,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 585,
+        "name": "Premier League",
+        "country": "Uganda"
+      },
+      "home": {
+        "name": "Police",
+        "logo": "https://media.api-sports.io/football/teams/12461.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "BUL",
+        "logo": "https://media.api-sports.io/football/teams/12449.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1637016,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 494,
+        "name": "Super League 2",
+        "country": "Greece"
+      },
+      "home": {
+        "name": "Anagennisi Karditsas",
+        "logo": "https://media.api-sports.io/football/teams/2094.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Nestos Chrisoupolis",
+        "logo": "https://media.api-sports.io/football/teams/12367.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1639679,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 290,
+        "name": "Persian Gulf Pro League",
+        "country": "Iran"
+      },
+      "home": {
+        "name": "Sanat Naft",
+        "logo": "https://media.api-sports.io/football/teams/2743.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Gol Gohar",
+        "logo": "https://media.api-sports.io/football/teams/2714.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1653289,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 402,
+        "name": "Sudani Premier League",
+        "country": "Sudan"
+      },
+      "home": {
+        "name": "Al Ahli Wad Medani",
+        "logo": "https://media.api-sports.io/football/teams/5543.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Al Shabab Al Managil",
+        "logo": "https://media.api-sports.io/football/teams/28742.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1655357,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 828,
+        "name": "Ligue 2",
+        "country": "Tunisia"
+      },
+      "home": {
+        "name": "AS Gabes",
+        "logo": "https://media.api-sports.io/football/teams/987.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "US Tataouine",
+        "logo": "https://media.api-sports.io/football/teams/1190.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1655358,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 828,
+        "name": "Ligue 2",
+        "country": "Tunisia"
+      },
+      "home": {
+        "name": "CS Chebba",
+        "logo": "https://media.api-sports.io/football/teams/6252.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "BS Bouhajla",
+        "logo": "https://media.api-sports.io/football/teams/10599.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1655359,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 828,
+        "name": "Ligue 2",
+        "country": "Tunisia"
+      },
+      "home": {
+        "name": "Béni-Khalled",
+        "logo": "https://media.api-sports.io/football/teams/13349.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "AS Agareb",
+        "logo": "https://media.api-sports.io/football/teams/10595.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1655360,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 828,
+        "name": "Ligue 2",
+        "country": "Tunisia"
+      },
+      "home": {
+        "name": "Sfax Railways",
+        "logo": "https://media.api-sports.io/football/teams/10633.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Mégrine",
+        "logo": "https://media.api-sports.io/football/teams/20846.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1655361,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 828,
+        "name": "Ligue 2",
+        "country": "Tunisia"
+      },
+      "home": {
+        "name": "AS Soliman",
+        "logo": "https://media.api-sports.io/football/teams/6253.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "EM Mahdia",
+        "logo": "https://media.api-sports.io/football/teams/10605.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1655362,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 828,
+        "name": "Ligue 2",
+        "country": "Tunisia"
+      },
+      "home": {
+        "name": "Sporting Ben Arous",
+        "logo": "https://media.api-sports.io/football/teams/10634.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "M'saken",
+        "logo": "https://media.api-sports.io/football/teams/10620.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1655363,
+      "kickoff": "2026-12-14T13:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 828,
+        "name": "Ligue 2",
+        "country": "Tunisia"
+      },
+      "home": {
+        "name": "Stade Soussien",
+        "logo": "https://media.api-sports.io/football/teams/28398.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Kerkennah",
+        "logo": "https://media.api-sports.io/football/teams/10616.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1643148,
+      "kickoff": "2026-12-14T12:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1218,
+        "name": "Pro League U23",
+        "country": "United-Arab-Emirates"
+      },
+      "home": {
+        "name": "Ajman U23",
+        "logo": "https://media.api-sports.io/football/teams/27484.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Khorfakkan U23",
+        "logo": "https://media.api-sports.io/football/teams/27496.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1643149,
+      "kickoff": "2026-12-14T12:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1218,
+        "name": "Pro League U23",
+        "country": "United-Arab-Emirates"
+      },
+      "home": {
+        "name": "Al Jazira U23",
+        "logo": "https://media.api-sports.io/football/teams/27488.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "United FC U23",
+        "logo": "https://media.api-sports.io/football/teams/28030.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1643150,
+      "kickoff": "2026-12-14T12:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1218,
+        "name": "Pro League U23",
+        "country": "United-Arab-Emirates"
+      },
+      "home": {
+        "name": "Al Nasr U23",
+        "logo": "https://media.api-sports.io/football/teams/27489.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Al Dhafra U23",
+        "logo": "https://media.api-sports.io/football/teams/27487.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1643151,
+      "kickoff": "2026-12-14T12:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1218,
+        "name": "Pro League U23",
+        "country": "United-Arab-Emirates"
+      },
+      "home": {
+        "name": "Al Wahda U23",
+        "logo": "https://media.api-sports.io/football/teams/27491.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Ittihad Kalba U23",
+        "logo": "https://media.api-sports.io/football/teams/27495.png",
+        "goals": 4
+      }
+    },
+    {
+      "id": 1650663,
+      "kickoff": "2026-12-14T12:45:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1252,
+        "name": "Premier League U22",
+        "country": "Hong-Kong"
+      },
+      "home": {
+        "name": "Eastern AA U22",
+        "logo": "https://media.api-sports.io/football/teams/28697.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Eastern District U22",
+        "logo": "https://media.api-sports.io/football/teams/28698.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1634488,
+      "kickoff": "2026-12-14T12:35:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al-Ain",
+        "logo": "https://media.api-sports.io/football/teams/13170.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Mudhar Club",
+        "logo": "https://media.api-sports.io/football/teams/27482.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1634489,
+      "kickoff": "2026-12-14T12:35:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Baish",
+        "logo": "https://media.api-sports.io/football/teams/28336.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Al Nairyah",
+        "logo": "https://media.api-sports.io/football/teams/10520.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1641377,
+      "kickoff": "2026-12-14T12:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 363,
+        "name": "Premier League",
+        "country": "Ethiopia"
+      },
+      "home": {
+        "name": "Ethiopian Medhin",
+        "logo": "https://media.api-sports.io/football/teams/20030.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Hadiya Hosaena",
+        "logo": "https://media.api-sports.io/football/teams/9983.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1654610,
+      "kickoff": "2026-12-14T12:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 277,
+        "name": "Super League",
+        "country": "Kenya"
+      },
+      "home": {
+        "name": "Kiminini Combined",
+        "logo": "https://media.api-sports.io/football/teams/28564.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Kibera Soccer",
+        "logo": "https://media.api-sports.io/football/teams/25751.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1634485,
+      "kickoff": "2026-12-14T12:25:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Afif",
+        "logo": "https://media.api-sports.io/football/teams/2970.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Al-Wajj",
+        "logo": "https://media.api-sports.io/football/teams/2965.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1634486,
+      "kickoff": "2026-12-14T12:25:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al Qalah",
+        "logo": "https://media.api-sports.io/football/teams/27477.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Al Gottah",
+        "logo": "https://media.api-sports.io/football/teams/27475.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1634487,
+      "kickoff": "2026-12-14T12:25:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al Rayan",
+        "logo": "https://media.api-sports.io/football/teams/27479.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Al Qwarah",
+        "logo": "https://media.api-sports.io/football/teams/28335.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1604095,
+      "kickoff": "2026-12-14T12:20:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 308,
+        "name": "Division 1",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al Taee",
+        "logo": "https://media.api-sports.io/football/teams/2942.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Al Najma",
+        "logo": "https://media.api-sports.io/football/teams/2992.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1604098,
+      "kickoff": "2026-12-14T12:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 308,
+        "name": "Division 1",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al Saqer",
+        "logo": "https://media.api-sports.io/football/teams/27480.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Al Zulfi",
+        "logo": "https://media.api-sports.io/football/teams/10524.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1642096,
+      "kickoff": "2026-12-14T12:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 390,
+        "name": "Premier League",
+        "country": "Lebanon"
+      },
+      "home": {
+        "name": "Tripoli SC",
+        "logo": "https://media.api-sports.io/football/teams/4578.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Al Nejmeh",
+        "logo": "https://media.api-sports.io/football/teams/4570.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1642097,
+      "kickoff": "2026-12-14T12:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 390,
+        "name": "Premier League",
+        "country": "Lebanon"
+      },
+      "home": {
+        "name": "Al Ansar",
+        "logo": "https://media.api-sports.io/football/teams/4569.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Shabab Al Ghazieh",
+        "logo": "https://media.api-sports.io/football/teams/4575.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1634484,
+      "kickoff": "2026-12-14T12:05:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al Baten",
+        "logo": "https://media.api-sports.io/football/teams/2926.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Al Sahel",
+        "logo": "https://media.api-sports.io/football/teams/15362.png",
+        "goals": 0
+      }
+    },
     {
       "id": 1602780,
       "kickoff": "2026-12-14T12:00:00+00:00",
@@ -43,6 +904,90 @@
         "name": "Persijap",
         "logo": "https://media.api-sports.io/football/teams/11132.png",
         "goals": 1
+      }
+    },
+    {
+      "id": 1622878,
+      "kickoff": "2026-12-14T12:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 274,
+        "name": "Liga 1",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persib Bandung",
+        "logo": "https://media.api-sports.io/football/teams/2445.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "PSS Sleman",
+        "logo": "https://media.api-sports.io/football/teams/3882.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1654611,
+      "kickoff": "2026-12-14T12:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 277,
+        "name": "Super League",
+        "country": "Kenya"
+      },
+      "home": {
+        "name": "Equity Bank",
+        "logo": "https://media.api-sports.io/football/teams/21214.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Mfalme",
+        "logo": "https://media.api-sports.io/football/teams/27732.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1634482,
+      "kickoff": "2026-12-14T11:50:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al Safa",
+        "logo": "https://media.api-sports.io/football/teams/2990.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Arar",
+        "logo": "https://media.api-sports.io/football/teams/2973.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1634483,
+      "kickoff": "2026-12-14T11:50:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 309,
+        "name": "Division 2",
+        "country": "Saudi-Arabia"
+      },
+      "home": {
+        "name": "Al Taraji",
+        "logo": "https://media.api-sports.io/football/teams/2991.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Hetten FC",
+        "logo": "https://media.api-sports.io/football/teams/2978.png",
+        "goals": 2
       }
     },
     {
