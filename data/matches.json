@@ -1,13 +1,13 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-15T01:48:36.785325+00:00",
+  "updated_at": "2026-12-15T04:44:58.786868+00:00",
   "date_utc": "2026-12-15",
   "matches": [
     {
       "id": 1647147,
       "kickoff": "2026-12-15T00:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 421,
         "name": "Division di Honor",
@@ -16,12 +16,12 @@
       "home": {
         "name": "RCA",
         "logo": "https://media.api-sports.io/football/teams/8240.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Bubali",
         "logo": "https://media.api-sports.io/football/teams/8235.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -48,8 +48,8 @@
     {
       "id": 1655319,
       "kickoff": "2026-12-15T01:00:00+00:00",
-      "status": "1H",
-      "elapsed": 44,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 673,
         "name": "Liga MX Femenil",
@@ -58,7 +58,7 @@
       "home": {
         "name": "América W",
         "logo": "https://media.api-sports.io/football/teams/14868.png",
-        "goals": 0
+        "goals": 4
       },
       "away": {
         "name": "Pumas UNAM W",
