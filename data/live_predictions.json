@@ -1,112 +1,15 @@
 {
   "source": "ZEROFOOT",
-  "created_at": "2026-12-14T09:46:59.588969+00:00",
+  "created_at": "2026-12-15T09:16:16.798421+00:00",
   "model": "poisson_v33_prototype",
   "warning": "Experimental forecasts based on available historical data, not validated for future betting or guaranteed returns.",
-  "input_matches": 43,
+  "input_matches": 39,
   "historical_matches": 2452,
   "predictions_count": 24,
   "skipped": {
-    "unmatched_team": 17,
-    "outside_next_7_days": 2
+    "unmatched_team": 15
   },
   "predictions": [
-    {
-      "match_id": 1557512,
-      "kickoff": "2026-12-14T20:00:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Hull City",
-      "away": "Tottenham",
-      "probabilities_1x2": {
-        "home": 0.411,
-        "draw": 0.2795,
-        "away": 0.3096
-      },
-      "expected_goals": {
-        "home": 1.269,
-        "away": 1.062
-      },
-      "historical_samples": {
-        "home": 7,
-        "away": 25
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Hull City",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.269,
-            "away": 1.062,
-            "text_fr": "Buts attendus selon le modele : 1.27 pour Hull City, 1.06 pour Tottenham.",
-            "text_en": "Model expected goals: Hull City 1.27, Tottenham 1.06."
-          },
-          {
-            "type": "historical_samples",
-            "home": 7,
-            "away": 25,
-            "text_fr": "Base statistique : 7 matchs a domicile de Hull City et 25 matchs a l'exterieur de Tottenham.",
-            "text_en": "Statistical sample: 7 home games for Hull City and 25 away games for Tottenham."
-          }
-        ],
-        "opinion_fr": "Notre avis : Hull City. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Hull City to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1570487,
-      "kickoff": "2026-12-14T20:00:00+00:00",
-      "competition": "PD",
-      "league": "La Liga",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "probabilities_1x2": {
-        "home": 0.3086,
-        "draw": 0.3085,
-        "away": 0.3829
-      },
-      "expected_goals": {
-        "home": 0.923,
-        "away": 1.065
-      },
-      "historical_samples": {
-        "home": 26,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Celta Vigo",
-        "confidence": "prudente",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 0.923,
-            "away": 1.065,
-            "text_fr": "Buts attendus selon le modele : 0.92 pour Espanyol, 1.06 pour Celta Vigo.",
-            "text_en": "Model expected goals: Espanyol 0.92, Celta Vigo 1.06."
-          },
-          {
-            "type": "historical_samples",
-            "home": 26,
-            "away": 26,
-            "text_fr": "Base statistique : 26 matchs a domicile de Espanyol et 26 matchs a l'exterieur de Celta Vigo.",
-            "text_en": "Statistical sample: 26 home games for Espanyol and 26 away games for Celta Vigo."
-          }
-        ],
-        "opinion_fr": "Notre avis : Celta Vigo. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
-        "opinion_en": "Our view: Celta Vigo to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
     {
       "match_id": 1575257,
       "kickoff": "2026-12-18T19:30:00+00:00",
@@ -1157,6 +1060,102 @@
         ],
         "opinion_fr": "Notre avis : FC Schalke 04. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
         "opinion_en": "Our view: FC Schalke 04 to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557521,
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "probabilities_1x2": {
+        "home": 0.3795,
+        "draw": 0.2327,
+        "away": 0.3878
+      },
+      "expected_goals": {
+        "home": 1.609,
+        "away": 1.628
+      },
+      "historical_samples": {
+        "home": 27,
+        "away": 26
+      },
+      "analysis": {
+        "pick": "away",
+        "pick_label": "Aston Villa",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.609,
+            "away": 1.628,
+            "text_fr": "Buts attendus selon le modele : 1.61 pour Chelsea, 1.63 pour Aston Villa.",
+            "text_en": "Model expected goals: Chelsea 1.61, Aston Villa 1.63."
+          },
+          {
+            "type": "historical_samples",
+            "home": 27,
+            "away": 26,
+            "text_fr": "Base statistique : 27 matchs a domicile de Chelsea et 26 matchs a l'exterieur de Aston Villa.",
+            "text_en": "Statistical sample: 27 home games for Chelsea and 26 away games for Aston Villa."
+          }
+        ],
+        "opinion_fr": "Notre avis : Aston Villa. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: Aston Villa to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1570494,
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "competition": "PD",
+      "league": "La Liga",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "probabilities_1x2": {
+        "home": 0.3796,
+        "draw": 0.2654,
+        "away": 0.355
+      },
+      "expected_goals": {
+        "home": 1.313,
+        "away": 1.26
+      },
+      "historical_samples": {
+        "home": 27,
+        "away": 27
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Athletic Club",
+        "confidence": "prudente",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.313,
+            "away": 1.26,
+            "text_fr": "Buts attendus selon le modele : 1.31 pour Athletic Club, 1.26 pour Real Betis.",
+            "text_en": "Model expected goals: Athletic Club 1.31, Real Betis 1.26."
+          },
+          {
+            "type": "historical_samples",
+            "home": 27,
+            "away": 27,
+            "text_fr": "Base statistique : 27 matchs a domicile de Athletic Club et 27 matchs a l'exterieur de Real Betis.",
+            "text_en": "Statistical sample: 27 home games for Athletic Club and 27 away games for Real Betis."
+          }
+        ],
+        "opinion_fr": "Notre avis : Athletic Club. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
+        "opinion_en": "Our view: Athletic Club to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
         "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
         "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
       },

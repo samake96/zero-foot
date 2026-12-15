@@ -2413,6 +2413,12 @@
       "home": 0.4105,
       "draw": 0.2794,
       "away": 0.3101
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 2,
+      "away_goals": 0,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2721,6 +2727,34 @@
       "home": 0.4105,
       "draw": 0.2981,
       "away": 0.2915
+    }
+  },
+  {
+    "match_id": 1557521,
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "recorded_at": "2026-12-15T09:16:16.914326+00:00",
+    "competition": "PL",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.3795,
+      "draw": 0.2327,
+      "away": 0.3878
+    }
+  },
+  {
+    "match_id": 1570494,
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "recorded_at": "2026-12-15T09:16:16.914326+00:00",
+    "competition": "PD",
+    "home": "Athletic Club",
+    "away": "Real Betis",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.3796,
+      "draw": 0.2654,
+      "away": 0.355
     }
   }
 ]
