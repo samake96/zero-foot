@@ -1,6 +1,6 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-15T13:49:48.166880+00:00",
+  "updated_at": "2026-12-15T16:45:46.784605+00:00",
   "date_utc": "2026-12-15",
   "matches": [
     {
@@ -258,8 +258,8 @@
     {
       "id": 1648222,
       "kickoff": "2026-12-15T11:30:00+00:00",
-      "status": "ET",
-      "elapsed": 106,
+      "status": "PEN",
+      "elapsed": 120,
       "league": {
         "id": 298,
         "name": "FA Cup",
@@ -300,8 +300,8 @@
     {
       "id": 1634491,
       "kickoff": "2026-12-15T11:55:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 309,
         "name": "Division 2",
@@ -310,19 +310,19 @@
       "home": {
         "name": "Al Jubail",
         "logo": "https://media.api-sports.io/football/teams/10508.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Al-Washm",
         "logo": "https://media.api-sports.io/football/teams/2953.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1634492,
       "kickoff": "2026-12-15T11:55:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 309,
         "name": "Division 2",
@@ -331,18 +331,18 @@
       "home": {
         "name": "Al Najoom",
         "logo": "https://media.api-sports.io/football/teams/2946.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Al Sharq",
         "logo": "https://media.api-sports.io/football/teams/10512.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1621417,
       "kickoff": "2026-12-15T12:00:00+00:00",
-      "status": "2H",
+      "status": "FT",
       "elapsed": 90,
       "league": {
         "id": 496,
@@ -363,8 +363,8 @@
     {
       "id": 1621422,
       "kickoff": "2026-12-15T12:00:00+00:00",
-      "status": "2H",
-      "elapsed": 88,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -384,7 +384,7 @@
     {
       "id": 1629172,
       "kickoff": "2026-12-15T12:00:00+00:00",
-      "status": "2H",
+      "status": "FT",
       "elapsed": 90,
       "league": {
         "id": 276,
@@ -405,7 +405,7 @@
     {
       "id": 1648224,
       "kickoff": "2026-12-15T12:00:00+00:00",
-      "status": "2H",
+      "status": "FT",
       "elapsed": 90,
       "league": {
         "id": 298,
@@ -426,7 +426,7 @@
     {
       "id": 1648231,
       "kickoff": "2026-12-15T12:00:00+00:00",
-      "status": "2H",
+      "status": "FT",
       "elapsed": 90,
       "league": {
         "id": 298,
@@ -447,8 +447,8 @@
     {
       "id": 1634493,
       "kickoff": "2026-12-15T12:10:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 309,
         "name": "Division 2",
@@ -457,19 +457,19 @@
       "home": {
         "name": "Al-Kawkab",
         "logo": "https://media.api-sports.io/football/teams/2941.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Al Shoalah",
         "logo": "https://media.api-sports.io/football/teams/2957.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1621710,
       "kickoff": "2026-12-15T12:15:00+00:00",
-      "status": "2H",
-      "elapsed": 78,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -483,14 +483,14 @@
       "away": {
         "name": "Hapoel Azor",
         "logo": "https://media.api-sports.io/football/teams/6146.png",
-        "goals": 1
+        "goals": 2
       }
     },
     {
       "id": 1642092,
       "kickoff": "2026-12-15T12:15:00+00:00",
-      "status": "2H",
-      "elapsed": 77,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 390,
         "name": "Premier League",
@@ -510,8 +510,8 @@
     {
       "id": 1642095,
       "kickoff": "2026-12-15T12:15:00+00:00",
-      "status": "2H",
-      "elapsed": 72,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 390,
         "name": "Premier League",
@@ -531,8 +531,8 @@
     {
       "id": 1604094,
       "kickoff": "2026-12-15T12:20:00+00:00",
-      "status": "2H",
-      "elapsed": 72,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 308,
         "name": "Division 1",
@@ -541,7 +541,7 @@
       "home": {
         "name": "Al Bukayriyah",
         "logo": "https://media.api-sports.io/football/teams/2966.png",
-        "goals": 2
+        "goals": 3
       },
       "away": {
         "name": "Jeddah Club",
@@ -552,8 +552,8 @@
     {
       "id": 1634494,
       "kickoff": "2026-12-15T12:20:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 309,
         "name": "Division 2",
@@ -562,19 +562,19 @@
       "home": {
         "name": "Al Arabi SC",
         "logo": "https://media.api-sports.io/football/teams/2971.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Al Loa",
         "logo": "https://media.api-sports.io/football/teams/27476.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1634495,
       "kickoff": "2026-12-15T12:25:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 309,
         "name": "Division 2",
@@ -583,19 +583,19 @@
       "home": {
         "name": "Jubbah",
         "logo": "https://media.api-sports.io/football/teams/27481.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Al Rawdhah",
         "logo": "https://media.api-sports.io/football/teams/10510.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1604096,
       "kickoff": "2026-12-15T12:30:00+00:00",
-      "status": "2H",
-      "elapsed": 63,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 308,
         "name": "Division 1",
@@ -615,8 +615,8 @@
     {
       "id": 1640242,
       "kickoff": "2026-12-15T12:30:00+00:00",
-      "status": "2H",
-      "elapsed": 58,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 811,
         "name": "Federation Cup",
@@ -625,19 +625,19 @@
       "home": {
         "name": "Mohammedan Dhaka",
         "logo": "https://media.api-sports.io/football/teams/5014.png",
-        "goals": 1
+        "goals": 3
       },
       "away": {
         "name": "City Club",
         "logo": "https://media.api-sports.io/football/teams/28429.png",
-        "goals": 0
+        "goals": 1
       }
     },
     {
       "id": 1634496,
       "kickoff": "2026-12-15T12:35:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 309,
         "name": "Division 2",
@@ -646,19 +646,19 @@
       "home": {
         "name": "Najran",
         "logo": "https://media.api-sports.io/football/teams/2927.png",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "name": "Qilwah",
         "logo": "https://media.api-sports.io/football/teams/28337.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1634497,
       "kickoff": "2026-12-15T12:35:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 309,
         "name": "Division 2",
@@ -667,19 +667,19 @@
       "home": {
         "name": "Al Qous",
         "logo": "https://media.api-sports.io/football/teams/27478.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Al Entesar",
         "logo": "https://media.api-sports.io/football/teams/10505.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1569481,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "1H",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 705,
         "name": "Campionato Primavera - 1",
@@ -688,7 +688,7 @@
       "home": {
         "name": "Monza U20",
         "logo": "https://media.api-sports.io/football/teams/24738.png",
-        "goals": 1
+        "goals": 3
       },
       "away": {
         "name": "Empoli U20",
@@ -720,8 +720,8 @@
     {
       "id": 1619208,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 703,
         "name": "Professional Development League",
@@ -730,7 +730,7 @@
       "home": {
         "name": "Fleetwood Town U21",
         "logo": "https://media.api-sports.io/football/teams/22173.png",
-        "goals": 1
+        "goals": 3
       },
       "away": {
         "name": "Sheffield United U21",
@@ -741,8 +741,8 @@
     {
       "id": 1619209,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 703,
         "name": "Professional Development League",
@@ -751,7 +751,7 @@
       "home": {
         "name": "Huddersfield Town U21",
         "logo": "https://media.api-sports.io/football/teams/20017.png",
-        "goals": 0
+        "goals": 3
       },
       "away": {
         "name": "Bolton Wanderers Res.",
@@ -762,8 +762,8 @@
     {
       "id": 1619210,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 703,
         "name": "Professional Development League",
@@ -772,7 +772,7 @@
       "home": {
         "name": "Millwall U21",
         "logo": "https://media.api-sports.io/football/teams/20095.png",
-        "goals": 2
+        "goals": 4
       },
       "away": {
         "name": "Charlton Athletic U21",
@@ -783,8 +783,8 @@
     {
       "id": 1619211,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 703,
         "name": "Professional Development League",
@@ -793,19 +793,19 @@
       "home": {
         "name": "Peterborough United U21",
         "logo": "https://media.api-sports.io/football/teams/20018.png",
-        "goals": 1
+        "goals": 2
       },
       "away": {
         "name": "Barnsley U21",
         "logo": "https://media.api-sports.io/football/teams/20091.png",
-        "goals": 2
+        "goals": 3
       }
     },
     {
       "id": 1619212,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 703,
         "name": "Professional Development League",
@@ -814,19 +814,19 @@
       "home": {
         "name": "Wigan Athletic U21",
         "logo": "https://media.api-sports.io/football/teams/20097.png",
-        "goals": 3
+        "goals": 5
       },
       "away": {
         "name": "Sheffield Wednesday U21",
         "logo": "https://media.api-sports.io/football/teams/20096.png",
-        "goals": 3
+        "goals": 4
       }
     },
     {
       "id": 1619213,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "1H",
-      "elapsed": 42,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 703,
         "name": "Professional Development League",
@@ -840,7 +840,7 @@
       "away": {
         "name": "Coventry City U21",
         "logo": "https://media.api-sports.io/football/teams/20092.png",
-        "goals": 2
+        "goals": 6
       }
     },
     {
@@ -867,8 +867,8 @@
     {
       "id": 1635364,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 585,
         "name": "Premier League",
@@ -888,8 +888,8 @@
     {
       "id": 1635365,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 585,
         "name": "Premier League",
@@ -898,7 +898,7 @@
       "home": {
         "name": "UPDF",
         "logo": "https://media.api-sports.io/football/teams/12466.png",
-        "goals": 1
+        "goals": 3
       },
       "away": {
         "name": "Kigezi HomeBoyz",
@@ -951,8 +951,8 @@
     {
       "id": 1646652,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 324,
         "name": "I-League",
@@ -961,7 +961,7 @@
       "home": {
         "name": "Nagaland United",
         "logo": "https://media.api-sports.io/football/teams/28559.png",
-        "goals": 0
+        "goals": 1
       },
       "away": {
         "name": "Sreenidi Deccan",
@@ -972,8 +972,8 @@
     {
       "id": 1653292,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 402,
         "name": "Sudani Premier League",
@@ -982,19 +982,19 @@
       "home": {
         "name": "Al Zamala Umm Ruwaba",
         "logo": "https://media.api-sports.io/football/teams/25522.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Al Hilal Manaqil",
         "logo": "https://media.api-sports.io/football/teams/27318.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1653293,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 402,
         "name": "Sudani Premier League",
@@ -1003,19 +1003,19 @@
       "home": {
         "name": "Al-Ahly Merowe",
         "logo": "https://media.api-sports.io/football/teams/5243.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Al Hilal Karima",
         "logo": "https://media.api-sports.io/football/teams/27317.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1653294,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 402,
         "name": "Sudani Premier League",
@@ -1024,19 +1024,19 @@
       "home": {
         "name": "Al Saham Ad Damer",
         "logo": "https://media.api-sports.io/football/teams/27327.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Al Fallah",
         "logo": "https://media.api-sports.io/football/teams/7456.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1655364,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "1H",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 828,
         "name": "Ligue 2",
@@ -1045,19 +1045,19 @@
       "home": {
         "name": "Ariana",
         "logo": "https://media.api-sports.io/football/teams/10598.png",
-        "goals": 1
+        "goals": 2
       },
       "away": {
         "name": "Bouchamma",
         "logo": "https://media.api-sports.io/football/teams/10643.png",
-        "goals": 0
+        "goals": 1
       }
     },
     {
       "id": 1655365,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "1H",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 828,
         "name": "Ligue 2",
@@ -1066,7 +1066,7 @@
       "home": {
         "name": "CO Medenine",
         "logo": "https://media.api-sports.io/football/teams/982.png",
-        "goals": 1
+        "goals": 2
       },
       "away": {
         "name": "Stade Gabesien",
@@ -1077,8 +1077,8 @@
     {
       "id": 1655366,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 828,
         "name": "Ligue 2",
@@ -1087,19 +1087,19 @@
       "home": {
         "name": "EGS Gafsa",
         "logo": "https://media.api-sports.io/football/teams/10604.png",
-        "goals": 0
+        "goals": 1
       },
       "away": {
         "name": "Kalaâ Sport",
         "logo": "https://media.api-sports.io/football/teams/10614.png",
-        "goals": 0
+        "goals": 1
       }
     },
     {
       "id": 1655367,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "1H",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 828,
         "name": "Ligue 2",
@@ -1108,7 +1108,7 @@
       "home": {
         "name": "JS Kairouanaise",
         "logo": "https://media.api-sports.io/football/teams/993.png",
-        "goals": 1
+        "goals": 2
       },
       "away": {
         "name": "Redeyef",
@@ -1119,8 +1119,8 @@
     {
       "id": 1655368,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "HT",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 828,
         "name": "Ligue 2",
@@ -1129,7 +1129,7 @@
       "home": {
         "name": "AS Kasserine",
         "logo": "https://media.api-sports.io/football/teams/10615.png",
-        "goals": 1
+        "goals": 3
       },
       "away": {
         "name": "Ksour Essef",
@@ -1140,8 +1140,8 @@
     {
       "id": 1655369,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "1H",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 828,
         "name": "Ligue 2",
@@ -1155,14 +1155,14 @@
       "away": {
         "name": "Korba",
         "logo": "https://media.api-sports.io/football/teams/10617.png",
-        "goals": 1
+        "goals": 2
       }
     },
     {
       "id": 1655370,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "1H",
-      "elapsed": 45,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 828,
         "name": "Ligue 2",
@@ -1176,14 +1176,14 @@
       "away": {
         "name": "Jendouba Sport",
         "logo": "https://media.api-sports.io/football/teams/10611.png",
-        "goals": 0
+        "goals": 2
       }
     },
     {
       "id": 1657487,
       "kickoff": "2026-12-15T13:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 10,
         "name": "Friendlies",
@@ -1192,19 +1192,19 @@
       "home": {
         "name": "Uruguay U20",
         "logo": "https://media.api-sports.io/football/teams/10307.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Chile U20",
         "logo": "https://media.api-sports.io/football/teams/16201.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1619214,
       "kickoff": "2026-12-15T13:15:00+00:00",
-      "status": "1H",
-      "elapsed": 34,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 703,
         "name": "Professional Development League",
@@ -1213,19 +1213,19 @@
       "home": {
         "name": "Queens Park Rangers U21",
         "logo": "https://media.api-sports.io/football/teams/20085.png",
-        "goals": 0
+        "goals": 1
       },
       "away": {
         "name": "Swansea City U21",
         "logo": "https://media.api-sports.io/football/teams/11912.png",
-        "goals": 1
+        "goals": 4
       }
     },
     {
       "id": 1653291,
       "kickoff": "2026-12-15T13:15:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 402,
         "name": "Sudani Premier League",
@@ -1234,19 +1234,19 @@
       "home": {
         "name": "Merreikh Kosti",
         "logo": "https://media.api-sports.io/football/teams/5545.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Al Merreikh El Obeid",
         "logo": "https://media.api-sports.io/football/teams/25521.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1627801,
       "kickoff": "2026-12-15T13:30:00+00:00",
-      "status": "1H",
-      "elapsed": 20,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 289,
         "name": "1st Division",
@@ -1255,19 +1255,19 @@
       "home": {
         "name": "Gomora United FC",
         "logo": "https://media.api-sports.io/football/teams/26396.png",
-        "goals": 0
+        "goals": 1
       },
       "away": {
         "name": "NWU FC",
         "logo": "https://media.api-sports.io/football/teams/28236.png",
-        "goals": 0
+        "goals": 1
       }
     },
     {
       "id": 1627802,
       "kickoff": "2026-12-15T13:30:00+00:00",
-      "status": "1H",
-      "elapsed": 20,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 289,
         "name": "1st Division",
@@ -1281,14 +1281,14 @@
       "away": {
         "name": "Casric Stars",
         "logo": "https://media.api-sports.io/football/teams/19997.png",
-        "goals": 0
+        "goals": 2
       }
     },
     {
       "id": 1627803,
       "kickoff": "2026-12-15T13:30:00+00:00",
-      "status": "1H",
-      "elapsed": 20,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 289,
         "name": "1st Division",
@@ -1297,7 +1297,7 @@
       "home": {
         "name": "Upington City",
         "logo": "https://media.api-sports.io/football/teams/22235.png",
-        "goals": 0
+        "goals": 2
       },
       "away": {
         "name": "Leicesterfield",
@@ -1308,8 +1308,8 @@
     {
       "id": 1627804,
       "kickoff": "2026-12-15T13:30:00+00:00",
-      "status": "1H",
-      "elapsed": 20,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 289,
         "name": "1st Division",
@@ -1318,7 +1318,7 @@
       "home": {
         "name": "Venda FC",
         "logo": "https://media.api-sports.io/football/teams/17357.png",
-        "goals": 0
+        "goals": 1
       },
       "away": {
         "name": "Hope FC",
@@ -1329,8 +1329,8 @@
     {
       "id": 1598774,
       "kickoff": "2026-12-15T14:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 701,
         "name": "Liga Revelação U23",
@@ -1339,19 +1339,19 @@
       "home": {
         "name": "Benfica U23",
         "logo": "https://media.api-sports.io/football/teams/15460.png",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "name": "Portimonense U23",
         "logo": "https://media.api-sports.io/football/teams/15467.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1644971,
       "kickoff": "2026-12-15T14:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 424,
         "name": "Ligue 1",
@@ -1360,19 +1360,19 @@
       "home": {
         "name": "Simba",
         "logo": "https://media.api-sports.io/football/teams/8572.png",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "name": "Blessing",
         "logo": "https://media.api-sports.io/football/teams/15285.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1627355,
       "kickoff": "2026-12-15T14:30:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 397,
         "name": "Girabola",
@@ -1381,19 +1381,19 @@
       "home": {
         "name": "Bravos do Maquis FC",
         "logo": "https://media.api-sports.io/football/teams/4921.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "1º de Agosto",
         "logo": "https://media.api-sports.io/football/teams/4913.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1621702,
       "kickoff": "2026-12-15T14:45:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1402,19 +1402,19 @@
       "home": {
         "name": "Hapoel Hadera",
         "logo": "https://media.api-sports.io/football/teams/4500.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "FC Jerusalem",
         "logo": "https://media.api-sports.io/football/teams/17996.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1603110,
       "kickoff": "2026-12-15T14:50:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "league": {
         "id": 307,
         "name": "Pro League",
@@ -1423,19 +1423,19 @@
       "home": {
         "name": "Al-Hazm",
         "logo": "https://media.api-sports.io/football/teams/2945.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Al-Qadisiyah FC",
         "logo": "https://media.api-sports.io/football/teams/2933.png",
-        "goals": null
+        "goals": 6
       }
     },
     {
       "id": 1621703,
       "kickoff": "2026-12-15T14:50:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 90,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1444,19 +1444,19 @@
       "home": {
         "name": "Hapoel Marmorek",
         "logo": "https://media.api-sports.io/football/teams/4498.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Dimona",
         "logo": "https://media.api-sports.io/football/teams/6142.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1621424,
       "kickoff": "2026-12-15T14:55:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 90,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1465,19 +1465,19 @@
       "home": {
         "name": "Tira",
         "logo": "https://media.api-sports.io/football/teams/6210.png",
-        "goals": null
+        "goals": 6
       },
       "away": {
         "name": "Hapoel Ironi Karmiel",
         "logo": "https://media.api-sports.io/football/teams/20101.png",
-        "goals": null
+        "goals": 3
       }
     },
     {
       "id": 1598773,
       "kickoff": "2026-12-15T15:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 84,
       "league": {
         "id": 701,
         "name": "Liga Revelação U23",
@@ -1486,19 +1486,19 @@
       "home": {
         "name": "Academico Viseu U23",
         "logo": "https://media.api-sports.io/football/teams/21718.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Rio Ave U23",
         "logo": "https://media.api-sports.io/football/teams/15468.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1598775,
       "kickoff": "2026-12-15T15:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 86,
       "league": {
         "id": 701,
         "name": "Liga Revelação U23",
@@ -1507,19 +1507,19 @@
       "home": {
         "name": "Estrela U23",
         "logo": "https://media.api-sports.io/football/teams/19824.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Gil Vicente U23",
         "logo": "https://media.api-sports.io/football/teams/19825.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1598777,
       "kickoff": "2026-12-15T15:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 84,
       "league": {
         "id": 701,
         "name": "Liga Revelação U23",
@@ -1528,19 +1528,19 @@
       "home": {
         "name": "Leixões U23",
         "logo": "https://media.api-sports.io/football/teams/15465.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Santa Clara U23",
         "logo": "https://media.api-sports.io/football/teams/21719.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1598778,
       "kickoff": "2026-12-15T15:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 86,
       "league": {
         "id": 701,
         "name": "Liga Revelação U23",
@@ -1549,19 +1549,19 @@
       "home": {
         "name": "Marítimo U23",
         "logo": "https://media.api-sports.io/football/teams/15466.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Estoril U23",
         "logo": "https://media.api-sports.io/football/teams/15463.png",
-        "goals": null
+        "goals": 4
       }
     },
     {
       "id": 1598782,
       "kickoff": "2026-12-15T15:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 88,
       "league": {
         "id": 701,
         "name": "Liga Revelação U23",
@@ -1570,19 +1570,19 @@
       "home": {
         "name": "Vizela U23",
         "logo": "https://media.api-sports.io/football/teams/17475.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Moreirense U23",
         "logo": "https://media.api-sports.io/football/teams/28014.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1612303,
       "kickoff": "2026-12-15T15:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 80,
       "league": {
         "id": 233,
         "name": "Premier League",
@@ -1591,19 +1591,19 @@
       "home": {
         "name": "El Gouna FC",
         "logo": "https://media.api-sports.io/football/teams/1574.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Abu Qair Semad",
         "logo": "https://media.api-sports.io/football/teams/15731.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1628393,
       "kickoff": "2026-12-15T15:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 88,
       "league": {
         "id": 311,
         "name": "1st Division",
@@ -1612,19 +1612,19 @@
       "home": {
         "name": "Flamurtari",
         "logo": "https://media.api-sports.io/football/teams/3317.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "Besa Kavajë",
         "logo": "https://media.api-sports.io/football/teams/3322.png",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": 1576559,
       "kickoff": "2026-12-15T15:30:00+00:00",
-      "status": "INT",
-      "elapsed": null,
+      "status": "2H",
+      "elapsed": 72,
       "league": {
         "id": 95,
         "name": "Segunda Liga",
@@ -1644,8 +1644,8 @@
     {
       "id": 1621418,
       "kickoff": "2026-12-15T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 45,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1654,19 +1654,19 @@
       "home": {
         "name": "Hapoel Bnei Musmus",
         "logo": "https://media.api-sports.io/football/teams/6149.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Hapoel Beit Shean",
         "logo": "https://media.api-sports.io/football/teams/6330.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1621420,
       "kickoff": "2026-12-15T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 45,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1675,19 +1675,19 @@
       "home": {
         "name": "Ironi Nesher",
         "logo": "https://media.api-sports.io/football/teams/4502.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Hapoel Umm al-Fahm",
         "logo": "https://media.api-sports.io/football/teams/4492.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1621421,
       "kickoff": "2026-12-15T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 45,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1696,19 +1696,19 @@
       "home": {
         "name": "Maccabi Neve Sha'anan",
         "logo": "https://media.api-sports.io/football/teams/6197.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Hapoel Tirat HaCarmel",
         "logo": "https://media.api-sports.io/football/teams/6169.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1621708,
       "kickoff": "2026-12-15T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 45,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1717,19 +1717,19 @@
       "home": {
         "name": "Nordia Jerusalem",
         "logo": "https://media.api-sports.io/football/teams/6201.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Maccabi Kiryat Malachi",
         "logo": "https://media.api-sports.io/football/teams/6195.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": 1635366,
       "kickoff": "2026-12-15T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 45,
       "league": {
         "id": 585,
         "name": "Premier League",
@@ -1738,19 +1738,19 @@
       "home": {
         "name": "Express",
         "logo": "https://media.api-sports.io/football/teams/12452.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "URA",
         "logo": "https://media.api-sports.io/football/teams/12459.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1638251,
       "kickoff": "2026-12-15T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 45,
       "league": {
         "id": 405,
         "name": "National Soccer League",
@@ -1759,19 +1759,19 @@
       "home": {
         "name": "Rayon Sports",
         "logo": "https://media.api-sports.io/football/teams/5323.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Al Merreikh",
         "logo": "https://media.api-sports.io/football/teams/5239.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1648214,
       "kickoff": "2026-12-15T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 45,
       "league": {
         "id": 174,
         "name": "Cup",
@@ -1780,12 +1780,12 @@
       "home": {
         "name": "Levski Sofia",
         "logo": "https://media.api-sports.io/football/teams/646.png",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "name": "Ludogorets",
         "logo": "https://media.api-sports.io/football/teams/566.png",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -1812,8 +1812,8 @@
     {
       "id": 1656695,
       "kickoff": "2026-12-15T16:00:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 45,
       "league": {
         "id": 762,
         "name": "Premier League",
@@ -1822,12 +1822,12 @@
       "home": {
         "name": "Nouadhibou",
         "logo": "https://media.api-sports.io/football/teams/6427.png",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "name": "N'Zidane",
         "logo": "https://media.api-sports.io/football/teams/24798.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -1875,8 +1875,8 @@
     {
       "id": 1621704,
       "kickoff": "2026-12-15T16:35:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 5,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1885,19 +1885,19 @@
       "home": {
         "name": "Holon Yermiyahu",
         "logo": "https://media.api-sports.io/football/teams/6171.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Hapoel Herzliya",
         "logo": "https://media.api-sports.io/football/teams/6153.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": 1621706,
       "kickoff": "2026-12-15T16:35:00+00:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "1H",
+      "elapsed": 10,
       "league": {
         "id": 496,
         "name": "Liga Alef",
@@ -1906,12 +1906,12 @@
       "home": {
         "name": "Maccabi Yavne",
         "logo": "https://media.api-sports.io/football/teams/6200.png",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "name": "Tzeirey Tira",
         "logo": "https://media.api-sports.io/football/teams/7609.png",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -2589,7 +2589,7 @@
     {
       "id": 1585297,
       "kickoff": "2026-12-15T19:45:00+00:00",
-      "status": "SUSP",
+      "status": "PST",
       "elapsed": null,
       "league": {
         "id": 43,
@@ -2599,12 +2599,12 @@
       "home": {
         "name": "Barrow",
         "logo": "https://media.api-sports.io/football/teams/1819.png",
-        "goals": 1
+        "goals": null
       },
       "away": {
         "name": "Forest Green",
         "logo": "https://media.api-sports.io/football/teams/1378.png",
-        "goals": 0
+        "goals": null
       }
     },
     {
