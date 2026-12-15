@@ -1,8 +1,113 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-15T08:04:04.077405+00:00",
-  "total": 9766,
+  "updated_at": "2026-12-15T10:53:36.415025+00:00",
+  "total": 9771,
   "matches": [
+    {
+      "id": 1593685,
+      "kickoff": "2026-12-15T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 188,
+        "name": "A-League",
+        "country": "Australia"
+      },
+      "home": {
+        "name": "Adelaide United",
+        "logo": "https://media.api-sports.io/football/teams/948.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Brisbane Roar",
+        "logo": "https://media.api-sports.io/football/teams/947.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1640241,
+      "kickoff": "2026-12-15T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 811,
+        "name": "Federation Cup",
+        "country": "Bangladesh"
+      },
+      "home": {
+        "name": "Dhaka Wanderers",
+        "logo": "https://media.api-sports.io/football/teams/25415.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Bangladesh Police",
+        "logo": "https://media.api-sports.io/football/teams/10106.png",
+        "goals": 6
+      }
+    },
+    {
+      "id": 1640243,
+      "kickoff": "2026-12-15T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 811,
+        "name": "Federation Cup",
+        "country": "Bangladesh"
+      },
+      "home": {
+        "name": "PWD Sports Club",
+        "logo": "https://media.api-sports.io/football/teams/26882.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Arambagh",
+        "logo": "https://media.api-sports.io/football/teams/5011.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1648233,
+      "kickoff": "2026-12-15T08:00:00+00:00",
+      "status": "PEN",
+      "elapsed": 120,
+      "league": {
+        "id": 298,
+        "name": "FA Cup",
+        "country": "Thailand"
+      },
+      "home": {
+        "name": "Udon Banjan United",
+        "logo": "https://media.api-sports.io/football/teams/27279.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Phitsanulok",
+        "logo": "https://media.api-sports.io/football/teams/6583.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1654441,
+      "kickoff": "2026-12-15T02:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World"
+      },
+      "home": {
+        "name": "Bahamas W",
+        "logo": "https://media.api-sports.io/football/teams/22712.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "British Virgin Islands W",
+        "logo": "https://media.api-sports.io/football/teams/19140.png",
+        "goals": 1
+      }
+    },
     {
       "id": 1655319,
       "kickoff": "2026-12-15T01:00:00+00:00",
