@@ -1,8 +1,365 @@
 {
   "source": "API-Football",
-  "updated_at": "2026-12-18T05:15:45.533399+00:00",
-  "total": 10064,
+  "updated_at": "2026-12-18T12:38:48.331608+00:00",
+  "total": 10081,
   "matches": [
+    {
+      "id": 1621718,
+      "kickoff": "2026-12-18T10:20:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Dimona",
+        "logo": "https://media.api-sports.io/football/teams/6142.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Shimshon Tel Aviv",
+        "logo": "https://media.api-sports.io/football/teams/6208.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1621430,
+      "kickoff": "2026-12-18T10:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Beitar Nahariya",
+        "logo": "https://media.api-sports.io/football/teams/6134.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Tira",
+        "logo": "https://media.api-sports.io/football/teams/6210.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1621713,
+      "kickoff": "2026-12-18T10:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Hapoel Sderot",
+        "logo": "https://media.api-sports.io/football/teams/6167.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Maccabi Ashdod",
+        "logo": "https://media.api-sports.io/football/teams/6184.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1628910,
+      "kickoff": "2026-12-18T10:15:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "Ironi Beit Shemesh",
+        "logo": "https://media.api-sports.io/football/teams/22856.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Hapoel Hadera",
+        "logo": "https://media.api-sports.io/football/teams/4500.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1621717,
+      "kickoff": "2026-12-18T10:10:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel"
+      },
+      "home": {
+        "name": "FC Jerusalem",
+        "logo": "https://media.api-sports.io/football/teams/17996.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Holon Yermiyahu",
+        "logo": "https://media.api-sports.io/football/teams/6171.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1629518,
+      "kickoff": "2026-12-18T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 1240,
+        "name": "U19 league",
+        "country": "Turkey"
+      },
+      "home": {
+        "name": "Amedspor U19",
+        "logo": "https://media.api-sports.io/football/teams/28241.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Goztepe U19",
+        "logo": "https://media.api-sports.io/football/teams/28248.png",
+        "goals": 3
+      }
+    },
+    {
+      "id": 1635047,
+      "kickoff": "2026-12-18T10:00:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 637,
+        "name": "V.League 2",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Dong Thap",
+        "logo": "https://media.api-sports.io/football/teams/9164.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Pho Hien",
+        "logo": "https://media.api-sports.io/football/teams/9166.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1601181,
+      "kickoff": "2026-12-18T09:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 278,
+        "name": "Super League",
+        "country": "Malaysia"
+      },
+      "home": {
+        "name": "Johor Darul Takzim FC",
+        "logo": "https://media.api-sports.io/football/teams/2523.png",
+        "goals": 4
+      },
+      "away": {
+        "name": "Sabah FA",
+        "logo": "https://media.api-sports.io/football/teams/2505.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1593720,
+      "kickoff": "2026-12-18T08:40:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 188,
+        "name": "A-League",
+        "country": "Australia"
+      },
+      "home": {
+        "name": "Sydney",
+        "logo": "https://media.api-sports.io/football/teams/943.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Perth Glory",
+        "logo": "https://media.api-sports.io/football/teams/940.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1622883,
+      "kickoff": "2026-12-18T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 274,
+        "name": "Liga 1",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "Persik Kediri",
+        "logo": "https://media.api-sports.io/football/teams/4241.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Java United",
+        "logo": "https://media.api-sports.io/football/teams/22409.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1622884,
+      "kickoff": "2026-12-18T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 274,
+        "name": "Liga 1",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "PSS Sleman",
+        "logo": "https://media.api-sports.io/football/teams/3882.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "Persijap",
+        "logo": "https://media.api-sports.io/football/teams/11132.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1635046,
+      "kickoff": "2026-12-18T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 637,
+        "name": "V.League 2",
+        "country": "Vietnam"
+      },
+      "home": {
+        "name": "Lam Dong",
+        "logo": "https://media.api-sports.io/football/teams/28215.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Thai Nguyen",
+        "logo": "https://media.api-sports.io/football/teams/28216.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1637750,
+      "kickoff": "2026-12-18T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 275,
+        "name": "Liga 2",
+        "country": "Indonesia"
+      },
+      "home": {
+        "name": "RANS Nusantara",
+        "logo": "https://media.api-sports.io/football/teams/4229.png",
+        "goals": 3
+      },
+      "away": {
+        "name": "Persis Solo",
+        "logo": "https://media.api-sports.io/football/teams/4243.png",
+        "goals": 1
+      }
+    },
+    {
+      "id": 1640143,
+      "kickoff": "2026-12-18T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 398,
+        "name": "Premier League",
+        "country": "Bangladesh"
+      },
+      "home": {
+        "name": "Brothers Union",
+        "logo": "https://media.api-sports.io/football/teams/5013.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Bashundhara Kings",
+        "logo": "https://media.api-sports.io/football/teams/5012.png",
+        "goals": 8
+      }
+    },
+    {
+      "id": 1640144,
+      "kickoff": "2026-12-18T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 398,
+        "name": "Premier League",
+        "country": "Bangladesh"
+      },
+      "home": {
+        "name": "Chattogram",
+        "logo": "https://media.api-sports.io/football/teams/28428.png",
+        "goals": 0
+      },
+      "away": {
+        "name": "Rahmatgonj MFS",
+        "logo": "https://media.api-sports.io/football/teams/5017.png",
+        "goals": 2
+      }
+    },
+    {
+      "id": 1640145,
+      "kickoff": "2026-12-18T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 398,
+        "name": "Premier League",
+        "country": "Bangladesh"
+      },
+      "home": {
+        "name": "Fortis",
+        "logo": "https://media.api-sports.io/football/teams/20780.png",
+        "goals": 2
+      },
+      "away": {
+        "name": "PWD Sports Club",
+        "logo": "https://media.api-sports.io/football/teams/26882.png",
+        "goals": 0
+      }
+    },
+    {
+      "id": 1640147,
+      "kickoff": "2026-12-18T08:30:00+00:00",
+      "status": "FT",
+      "elapsed": 90,
+      "league": {
+        "id": 398,
+        "name": "Premier League",
+        "country": "Bangladesh"
+      },
+      "home": {
+        "name": "Arambagh",
+        "logo": "https://media.api-sports.io/football/teams/5011.png",
+        "goals": 1
+      },
+      "away": {
+        "name": "Fakirerpool",
+        "logo": "https://media.api-sports.io/football/teams/25416.png",
+        "goals": 1
+      }
+    },
     {
       "id": 1563913,
       "kickoff": "2026-12-17T20:00:00+00:00",
