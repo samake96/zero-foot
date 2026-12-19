@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-18T13:55:03.665716+00:00",
+  "created_at": "2026-12-19T13:15:23.125459+00:00",
   "historical_by_competition": {
     "PD": 541,
     "FL1": 431,
@@ -8,23 +8,25 @@
     "SA": 528
   },
   "invalid_historical_rows": 0,
-  "fixture_count": 39,
-  "predictions_count": 24,
-  "excluded_count": 15,
+  "fixture_count": 43,
+  "predictions_count": 22,
+  "excluded_count": 21,
   "exclusion_reasons": {
-    "unmatched_team": 15
+    "not_scheduled": 2,
+    "unmatched_team": 13,
+    "outside_next_7_days": 6
   },
   "exclusions": [
     {
-      "match_id": 1550241,
-      "reason": "unmatched_team",
-      "league_id": 135,
-      "home": "Frosinone",
-      "away": "Lazio"
+      "match_id": 1557519,
+      "reason": "not_scheduled",
+      "league_id": 39,
+      "home": "Brentford",
+      "away": "Newcastle"
     },
     {
       "match_id": 1570501,
-      "reason": "unmatched_team",
+      "reason": "not_scheduled",
       "league_id": 140,
       "home": "Sevilla",
       "away": "Racing Santander"
@@ -119,6 +121,48 @@
       "league_id": 140,
       "home": "Deportivo La Coruna",
       "away": "Real Madrid"
+    },
+    {
+      "match_id": 1557530,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Everton",
+      "away": "Sunderland"
+    },
+    {
+      "match_id": 1557531,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Fulham",
+      "away": "Brighton"
+    },
+    {
+      "match_id": 1557533,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Ipswich",
+      "away": "Brentford"
+    },
+    {
+      "match_id": 1557536,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Tottenham",
+      "away": "Bournemouth"
+    },
+    {
+      "match_id": 1557532,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Hull City",
+      "away": "Liverpool"
+    },
+    {
+      "match_id": 1557535,
+      "reason": "outside_next_7_days",
+      "league_id": 39,
+      "home": "Newcastle",
+      "away": "Manchester City"
     }
   ]
 }

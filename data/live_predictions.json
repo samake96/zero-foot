@@ -1,159 +1,17 @@
 {
   "source": "ZEROFOOT",
-  "created_at": "2026-12-18T13:55:03.665716+00:00",
+  "created_at": "2026-12-19T13:15:23.125459+00:00",
   "model": "poisson_v33_prototype",
   "warning": "Experimental forecasts based on available historical data, not validated for future betting or guaranteed returns.",
-  "input_matches": 39,
+  "input_matches": 43,
   "historical_matches": 2452,
-  "predictions_count": 24,
+  "predictions_count": 22,
   "skipped": {
-    "unmatched_team": 15
+    "not_scheduled": 2,
+    "unmatched_team": 13,
+    "outside_next_7_days": 6
   },
   "predictions": [
-    {
-      "match_id": 1575257,
-      "kickoff": "2026-12-18T19:30:00+00:00",
-      "competition": "BL1",
-      "league": "Bundesliga",
-      "home": "Bayern München",
-      "away": "Werder Bremen",
-      "probabilities_1x2": {
-        "home": 0.8157,
-        "draw": 0.111,
-        "away": 0.0734
-      },
-      "expected_goals": {
-        "home": 3.278,
-        "away": 0.961
-      },
-      "historical_samples": {
-        "home": 23,
-        "away": 23
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Bayern München",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 3.278,
-            "away": 0.961,
-            "text_fr": "Buts attendus selon le modele : 3.28 pour Bayern München, 0.96 pour Werder Bremen.",
-            "text_en": "Model expected goals: Bayern München 3.28, Werder Bremen 0.96."
-          },
-          {
-            "type": "historical_samples",
-            "home": 23,
-            "away": 23,
-            "text_fr": "Base statistique : 23 matchs a domicile de Bayern München et 23 matchs a l'exterieur de Werder Bremen.",
-            "text_en": "Statistical sample: 23 home games for Bayern München and 23 away games for Werder Bremen."
-          }
-        ],
-        "opinion_fr": "Notre avis : Bayern München. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Bayern München to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1550243,
-      "kickoff": "2026-12-18T19:45:00+00:00",
-      "competition": "SA",
-      "league": "Serie A",
-      "home": "Lecce",
-      "away": "Inter",
-      "probabilities_1x2": {
-        "home": 0.1204,
-        "draw": 0.1784,
-        "away": 0.7012
-      },
-      "expected_goals": {
-        "home": 0.827,
-        "away": 2.279
-      },
-      "historical_samples": {
-        "home": 26,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "away",
-        "pick_label": "Inter",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 0.827,
-            "away": 2.279,
-            "text_fr": "Buts attendus selon le modele : 0.83 pour Lecce, 2.28 pour Inter.",
-            "text_en": "Model expected goals: Lecce 0.83, Inter 2.28."
-          },
-          {
-            "type": "historical_samples",
-            "home": 26,
-            "away": 26,
-            "text_fr": "Base statistique : 26 matchs a domicile de Lecce et 26 matchs a l'exterieur de Inter.",
-            "text_en": "Statistical sample: 26 home games for Lecce and 26 away games for Inter."
-          }
-        ],
-        "opinion_fr": "Notre avis : Inter. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Inter to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
-    {
-      "match_id": 1557519,
-      "kickoff": "2026-12-19T12:30:00+00:00",
-      "competition": "PL",
-      "league": "Premier League",
-      "home": "Brentford",
-      "away": "Newcastle",
-      "probabilities_1x2": {
-        "home": 0.5198,
-        "draw": 0.2552,
-        "away": 0.2249
-      },
-      "expected_goals": {
-        "home": 1.554,
-        "away": 0.926
-      },
-      "historical_samples": {
-        "home": 27,
-        "away": 26
-      },
-      "analysis": {
-        "pick": "home",
-        "pick_label": "Brentford",
-        "confidence": "moderee",
-        "reasons": [
-          {
-            "type": "expected_goals",
-            "home": 1.554,
-            "away": 0.926,
-            "text_fr": "Buts attendus selon le modele : 1.55 pour Brentford, 0.93 pour Newcastle.",
-            "text_en": "Model expected goals: Brentford 1.55, Newcastle 0.93."
-          },
-          {
-            "type": "historical_samples",
-            "home": 27,
-            "away": 26,
-            "text_fr": "Base statistique : 27 matchs a domicile de Brentford et 26 matchs a l'exterieur de Newcastle.",
-            "text_en": "Statistical sample: 27 home games for Brentford and 26 away games for Newcastle."
-          }
-        ],
-        "opinion_fr": "Notre avis : Brentford. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
-        "opinion_en": "Our view: Brentford to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
-        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
-        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
-      },
-      "model": "poisson_v33_prototype",
-      "experimental": true
-    },
     {
       "match_id": 1575259,
       "kickoff": "2026-12-19T14:30:00+00:00",
@@ -1156,6 +1014,54 @@
         ],
         "opinion_fr": "Notre avis : Athletic Club. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste limite, et une surprise demeure possible.",
         "opinion_en": "Our view: Athletic Club to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is narrow, and an upset remains possible.",
+        "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
+        "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
+      },
+      "model": "poisson_v33_prototype",
+      "experimental": true
+    },
+    {
+      "match_id": 1557527,
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "competition": "PL",
+      "league": "Premier League",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "probabilities_1x2": {
+        "home": 0.5086,
+        "draw": 0.2471,
+        "away": 0.2443
+      },
+      "expected_goals": {
+        "home": 1.626,
+        "away": 1.047
+      },
+      "historical_samples": {
+        "home": 27,
+        "away": 27
+      },
+      "analysis": {
+        "pick": "home",
+        "pick_label": "Aston Villa",
+        "confidence": "moderee",
+        "reasons": [
+          {
+            "type": "expected_goals",
+            "home": 1.626,
+            "away": 1.047,
+            "text_fr": "Buts attendus selon le modele : 1.63 pour Aston Villa, 1.05 pour Leeds.",
+            "text_en": "Model expected goals: Aston Villa 1.63, Leeds 1.05."
+          },
+          {
+            "type": "historical_samples",
+            "home": 27,
+            "away": 27,
+            "text_fr": "Base statistique : 27 matchs a domicile de Aston Villa et 27 matchs a l'exterieur de Leeds.",
+            "text_en": "Statistical sample: 27 home games for Aston Villa and 27 away games for Leeds."
+          }
+        ],
+        "opinion_fr": "Notre avis : Aston Villa. Cette orientation repose sur les buts attendus et les performances historiques domicile/exterieur. L'ecart entre les scenarios reste notable, et une surprise demeure possible.",
+        "opinion_en": "Our view: Aston Villa to win. This opinion uses expected goals and historical home/away performance. The gap between outcomes is meaningful, and an upset remains possible.",
         "limitations_fr": "Avis statistique, sans prise en compte confirmee des blessures, compositions ou informations de derniere minute. Aucun resultat garanti.",
         "limitations_en": "Statistical opinion; injuries, lineups and late news have not been verified. No outcome is guaranteed."
       },
