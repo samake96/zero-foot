@@ -2461,6 +2461,12 @@
       "home": 0.5423,
       "draw": 0.2503,
       "away": 0.2075
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 1,
+      "away_goals": 4,
+      "outcome_1x2": "away"
     }
   },
   {
@@ -2475,6 +2481,12 @@
       "home": 0.6388,
       "draw": 0.1736,
       "away": 0.1876
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 4,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2489,6 +2501,12 @@
       "home": 0.5169,
       "draw": 0.2491,
       "away": 0.234
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 3,
+      "away_goals": 2,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2503,6 +2521,12 @@
       "home": 0.5346,
       "draw": 0.2623,
       "away": 0.2031
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 3,
+      "away_goals": 0,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2517,6 +2541,12 @@
       "home": 0.5823,
       "draw": 0.2254,
       "away": 0.1923
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 2,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2531,6 +2561,12 @@
       "home": 0.329,
       "draw": 0.2671,
       "away": 0.4039
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 0,
+      "away_goals": 2,
+      "outcome_1x2": "away"
     }
   },
   {
@@ -2545,6 +2581,12 @@
       "home": 0.3214,
       "draw": 0.2613,
       "away": 0.4173
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 1,
+      "away_goals": 1,
+      "outcome_1x2": "draw"
     }
   },
   {
@@ -2559,6 +2601,12 @@
       "home": 0.4427,
       "draw": 0.2652,
       "away": 0.2921
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 2,
+      "away_goals": 1,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2573,6 +2621,12 @@
       "home": 0.4487,
       "draw": 0.2424,
       "away": 0.3088
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 2,
+      "away_goals": 0,
+      "outcome_1x2": "home"
     }
   },
   {
@@ -2587,6 +2641,12 @@
       "home": 0.5788,
       "draw": 0.2459,
       "away": 0.1753
+    },
+    "result": {
+      "status": "final",
+      "home_goals": 0,
+      "away_goals": 3,
+      "outcome_1x2": "away"
     }
   },
   {
@@ -2769,6 +2829,76 @@
       "home": 0.5086,
       "draw": 0.2471,
       "away": 0.2443
+    }
+  },
+  {
+    "match_id": 1557530,
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "recorded_at": "2026-12-20T13:21:46.515158+00:00",
+    "competition": "PL",
+    "home": "Everton",
+    "away": "Sunderland",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.47,
+      "draw": 0.2592,
+      "away": 0.2709
+    }
+  },
+  {
+    "match_id": 1557531,
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "recorded_at": "2026-12-20T13:21:46.515158+00:00",
+    "competition": "PL",
+    "home": "Fulham",
+    "away": "Brighton",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.377,
+      "draw": 0.27,
+      "away": 0.353
+    }
+  },
+  {
+    "match_id": 1557536,
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "recorded_at": "2026-12-20T13:21:46.515158+00:00",
+    "competition": "PL",
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.3462,
+      "draw": 0.2327,
+      "away": 0.4211
+    }
+  },
+  {
+    "match_id": 1557532,
+    "kickoff": "2026-12-26T17:30:00+00:00",
+    "recorded_at": "2026-12-20T13:21:46.515158+00:00",
+    "competition": "PL",
+    "home": "Hull City",
+    "away": "Liverpool",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.4328,
+      "draw": 0.2517,
+      "away": 0.3155
+    }
+  },
+  {
+    "match_id": 1557535,
+    "kickoff": "2026-12-26T20:00:00+00:00",
+    "recorded_at": "2026-12-20T13:21:46.515158+00:00",
+    "competition": "PL",
+    "home": "Newcastle",
+    "away": "Manchester City",
+    "model": "poisson_v33_prototype",
+    "probabilities_1x2": {
+      "home": 0.2722,
+      "draw": 0.2231,
+      "away": 0.5046
     }
   }
 ]

@@ -1,149 +1,7 @@
 {
-  "total_unmatched": 13,
+  "total_unmatched": 7,
   "potentially_resolved": 0,
   "diagnosis": [
-    {
-      "match_id": 1550244,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Sassuolo",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Parma",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Parma Calcio 1913"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1575264,
-      "competition": "BL1",
-      "home": {
-        "fixture_name": "SV Elversberg",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Hamburger SV",
-        "exact_normalized_matches": [
-          "Hamburger SV"
-        ],
-        "model_identity_matches": [
-          "Hamburger SV"
-        ],
-        "found_exact": true,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1575265,
-      "competition": "BL1",
-      "home": {
-        "fixture_name": "FSV Mainz 05",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "1. FC Köln",
-        "exact_normalized_matches": [
-          "1. FC Köln"
-        ],
-        "model_identity_matches": [
-          "1. FC Köln"
-        ],
-        "found_exact": true,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1557518,
-      "competition": "PL",
-      "home": {
-        "fixture_name": "Bournemouth",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "AFC Bournemouth"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      },
-      "away": {
-        "fixture_name": "Coventry",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
-    {
-      "match_id": 1570499,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Osasuna",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Villarreal",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Villarreal CF"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1570495,
-      "competition": "PD",
-      "home": {
-        "fixture_name": "Barcelona",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Real Sociedad",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [
-          "Real Sociedad de Fútbol"
-        ],
-        "found_exact": false,
-        "found_by_model": true
-      }
-    },
-    {
-      "match_id": 1550240,
-      "competition": "SA",
-      "home": {
-        "fixture_name": "Fiorentina",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      },
-      "away": {
-        "fixture_name": "Bologna",
-        "exact_normalized_matches": [],
-        "model_identity_matches": [],
-        "found_exact": false,
-        "found_by_model": false
-      }
-    },
     {
       "match_id": 1550246,
       "competition": "SA",
@@ -257,6 +115,26 @@
         "exact_normalized_matches": [],
         "model_identity_matches": [
           "Real Madrid CF"
+        ],
+        "found_exact": false,
+        "found_by_model": true
+      }
+    },
+    {
+      "match_id": 1557533,
+      "competition": "PL",
+      "home": {
+        "fixture_name": "Ipswich",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [],
+        "found_exact": false,
+        "found_by_model": false
+      },
+      "away": {
+        "fixture_name": "Brentford",
+        "exact_normalized_matches": [],
+        "model_identity_matches": [
+          "Brentford FC"
         ],
         "found_exact": false,
         "found_by_model": true
