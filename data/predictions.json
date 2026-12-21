@@ -1,8 +1,79 @@
 {
   "source": "ZEROFOOT",
-  "updated_at": "2026-12-20T22:46:39.071581+00:00",
-  "matches_updated_at": "2026-12-20T21:33:10.237029+00:00",
-  "standings_updated_at": "2026-12-20T21:42:02.972204+00:00",
+  "updated_at": "2026-12-21T17:11:39.410039+00:00",
+  "matches_updated_at": "2026-12-21T05:31:52.541797+00:00",
+  "standings_updated_at": "2026-12-21T15:37:16.785844+00:00",
   "method": "Descriptive standings comparison; no prediction model validated",
-  "previews": []
+  "previews": [
+    {
+      "match_id": 1557521,
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "country": "England",
+      "home": {
+        "name": "Chelsea",
+        "logo": "https://media.api-sports.io/football/teams/49.png",
+        "stats": {
+          "rank": 9,
+          "played": 15,
+          "points": 23,
+          "win": 7,
+          "draw": 2,
+          "lose": 6,
+          "goals_for": 30,
+          "goals_against": 27,
+          "goal_diff": 3
+        }
+      },
+      "away": {
+        "name": "Aston Villa",
+        "logo": "https://media.api-sports.io/football/teams/66.png",
+        "stats": {
+          "rank": 11,
+          "played": 15,
+          "points": 22,
+          "win": 5,
+          "draw": 7,
+          "lose": 3,
+          "goals_for": 27,
+          "goals_against": 23,
+          "goal_diff": 4
+        }
+      },
+      "analysis_status": "standings_comparison",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    },
+    {
+      "match_id": 1570494,
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "league_id": 140,
+      "league": "La Liga",
+      "country": "Spain",
+      "home": {
+        "name": "Athletic Club",
+        "logo": "https://media.api-sports.io/football/teams/531.png",
+        "stats": {
+          "rank": 8,
+          "played": 16,
+          "points": 24,
+          "win": 6,
+          "draw": 6,
+          "lose": 4,
+          "goals_for": 26,
+          "goals_against": 17,
+          "goal_diff": 9
+        }
+      },
+      "away": {
+        "name": "Real Betis",
+        "logo": "https://media.api-sports.io/football/teams/543.png",
+        "stats": null
+      },
+      "analysis_status": "insufficient_data",
+      "probabilities": null,
+      "note": "Comparaison descriptive uniquement ; aucune probabilité validée."
+    }
+  ]
 }
